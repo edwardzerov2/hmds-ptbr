@@ -156,7 +156,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--rom", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--catalogo", type=Path, default=ROOT / "two-towns/tott-ptbr-etapa-8.json")
+    parser.add_argument("--catalogo", type=Path, default=ROOT / "two-towns/portugues.json")
     args = parser.parse_args()
     try:
         rom = bytearray(args.rom.read_bytes())
