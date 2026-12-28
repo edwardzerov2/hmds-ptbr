@@ -12,18 +12,27 @@ Estou utilizando ferramentas próprias e o auxílio de IA para a tradução brut
 
 ## Como andam as coisas?
 
-| Jogo | Entradas preenchidas | Catálogo | Estado |
-|---|---:|---:|---|
-| [The Tale of Two Towns](two-towns/) | 23.900 / 31.192 | 76,6% | Em revisão |
-| [Grand Bazaar](grand-bazaar/) | 6.774 / 10.944 | 61,9% | Em tradução |
-| [Island of Happiness](island-of-happiness/) | 0 / 13.083 | 0% | Em preparação |
-| [Sunshine Islands](sunshine-islands/) | 0 / 19.240 | 0% | Em preparação |
-| **Total** | **30.674 / 74.459** | **41,2%** | **Em desenvolvimento** |
+| Jogo | Total | Ignoradas | Traduzíveis | Tradução | Revisão |
+|---|---:|---:|---:|---:|---:|
+| [The Tale of Two Towns](two-towns/) | 31.192 | 7.292 | 23.900 | 100%* | — |
+| [Grand Bazaar](grand-bazaar/) | 10.944 | — | — | 60% | — |
+| [Island of Happiness](island-of-happiness/) | 13.083 | — | — | 0% | 0% |
+| [Sunshine Islands](sunshine-islands/) | 19.240 | — | — | 0% | 0% |
+| **Total** | **74.459** | **—** | **—** | **—** | **—** |
 
-Esses números representam o preenchimento dos catálogos, não necessariamente o progresso real das traduções.
+O progresso é calculado considerando apenas as entradas que realmente precisam de tradução, e não o tamanho bruto dos catálogos.
 
-Os bancos de mensagens também possuem registros vazios, textos repetidos, mensagens internas e outras entradas que podem não precisar de tradução. Pretendo separar esses registros para representar melhor o progresso de cada jogo.
+- **Total:** todas as entradas presentes nos bancos de mensagens.
+- **Ignoradas:** registros vazios, dummy e outros conteúdos que não precisam de tradução.
+- **Traduzíveis:** entradas que efetivamente precisam ser traduzidas.
+- **Tradução:** porcentagem dos textos traduzíveis que já foram traduzidos.
+- **Revisão:** porcentagem dos textos traduzíveis que já passaram pela revisão.
 
+A tradução bruta e a revisão são contabilizadas separadamente. Afinal, ter todos os textos em português não significa que a tradução esteja pronta.
+
+*Os valores marcados com `—` ainda estão sendo levantados. Os 100% de Two Towns são provisórios e consideram os textos traduzíveis identificados até o momento.*
+
+O histórico de desenvolvimento, as informações técnicas e as tarefas pendentes estão disponíveis nas seções individuais de cada jogo.
 ### Acompanhamento individual
 
 Para quem quiser acompanhar o desenvolvimento mais de perto, deixei o histórico, as informações técnicas e as tarefas de cada jogo nas seções abaixo.
