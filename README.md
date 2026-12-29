@@ -85,7 +85,7 @@ Sunshine Islands
 
 ## Quer ajudar?
 
-Se encontrar alguma tradução estranha, texto cortado ou alguma coisa que ainda esteja em inglês, pode abrir uma "issue" (../../issues).
+Se encontrar alguma tradução estranha, texto cortado ou alguma coisa que ainda esteja em inglês, pode abrir uma "issue".
 
 Não precisa saber programar para ajudar. Conhecer os personagens e perceber quando alguma coisa não faz sentido em um diálogo já ajuda bastante.
 
