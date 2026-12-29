@@ -6,7 +6,7 @@ Agora uma tradução de Harvest Moon virou quatro.
 
 Comecei pelo The Tale of Two Towns e, já que tinha feito boa parte do trabalho para extrair e traduzir os textos, resolvi aproveitar isso para os outros três Harvest Moon de Nintendo DS. A ideia é que mais gente possa conhecer esses jogos ou simplesmente jogar de novo, dessa vez em português brasileiro.
 
-Uso ferramentas próprias e IA para ajudar na tradução bruta. Isso adianta bastante o trabalho, mas ter todos os textos traduzidos não significa que a tradução esteja pronta. Ainda preciso jogar, ver o que faz sentido dentro do jogo e corrigir as coisas que ficaram estranhas pelo caminho.
+Uso ferramentas próprias para ajudar na tradução bruta. Isso adianta bastante o trabalho, mas ter todos os textos traduzidos não significa que a tradução esteja pronta. Ainda preciso jogar, ver o que faz sentido dentro do jogo e corrigir as coisas que ficaram estranhas pelo caminho.
 
 ## Progresso
 
