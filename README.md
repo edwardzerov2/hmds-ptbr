@@ -16,11 +16,11 @@ Estou utilizando ferramentas próprias e o auxílio de IA para a tradução brut
 |---|---:|---:|---|
 | [The Tale of Two Towns](two-towns/) | 100%¹ | — | Em revisão |
 | [Grand Bazaar](grand-bazaar/) | 100%¹ | — | Aguardando testes |
-| [Island of Happiness](island-of-happiness/) | 0% | — | Em preparação |
+| [Island of Happiness](island-of-happiness/) | 21,5% | — | Em tradução |
 | [Sunshine Islands](sunshine-islands/) | 0% | — | Em preparação |
-| **Total** | **51,4%** | **—** | **Em desenvolvimento** |
+| **Total** | **55,9%** | **—** | **Em desenvolvimento** |
 
-Os dois primeiros já chegaram ao fim da tradução bruta dos textos identificados. Agora vem a parte de jogar, revisar e descobrir tudo o que ainda precisa de um ajuste.
+Os dois primeiros já chegaram ao fim da tradução bruta dos textos identificados, e Island of Happiness já começou a ganhar textos em português. Enquanto isso, ainda falta jogar, revisar e descobrir tudo o que precisa de um ajuste nos jogos anteriores.
 
 ¹ A porcentagem considera apenas as entradas identificadas como traduzíveis. Ainda há textos a investigar e recursos fora dos bancos de mensagens. A revisão é acompanhada separadamente e ainda não possui uma contagem percentual.
 
@@ -31,9 +31,9 @@ Os dois primeiros já chegaram ao fim da tradução bruta dos textos identificad
 |---|---:|---:|---:|---:|---:|---:|
 | Two Towns | 31.192 | 23.826 | 23.826 | 0 | 6.739 | 627 |
 | Grand Bazaar | 10.944 | 7.606 | 7.606 | 0 | 3.182 | 156 |
-| Island of Happiness | 13.083 | 12.207 | 0 | 12.207 | 868 | 8 |
+| Island of Happiness | 13.083 | 11.962 | 2.569 | 9.393 | 1.112 | 9 |
 | Sunshine Islands | 19.240 | 17.473 | 0 | 17.473 | 1.638 | 129 |
-| **Total** | **74.459** | **61.112** | **31.432** | **29.680** | **12.427** | **920** |
+| **Total** | **74.459** | **60.867** | **34.001** | **26.866** | **12.671** | **921** |
 
 - **Total:** todas as entradas nos bancos extraídos, incluindo repetições.
 - **Traduzíveis:** entradas identificadas como textos destinados ao jogador e que precisam de tradução.
@@ -241,7 +241,7 @@ Até agora, tudo funcionando como deveria nos testes estruturais. Falta descobri
 </details>
 
 <details>
-<summary><strong>Island of Happiness — Em preparação</strong></summary>
+<summary><strong>Island of Happiness — Etapa 1 · Em tradução</strong></summary>
 
 ### Um pouco diferente dos anteriores
 
@@ -256,8 +256,23 @@ A ideia é desenvolver uma base de ferramentas que possa ser utilizada nos dois 
 | Total de entradas | 13.083 |
 | Entradas não vazias | 13.052 |
 | Textos distintos | 11.933 |
-| Entradas preenchidas | 0 |
-| Preenchimento do catálogo | 0% |
+| Entradas preenchidas | 2.569 |
+| Preenchimento do catálogo | 19,6% |
+| Entradas traduzíveis | 11.962 |
+| Progresso da tradução bruta | 21,5% |
+
+### Histórico de desenvolvimento
+
+**Etapa 1 — 21,5% dos textos traduzíveis**
+
+- 2.569 entradas traduzidas.
+- Textos iniciais, manejo dos animais e mensagens da fazenda.
+- Calendário, festivais, menus, escolhas de diálogo e rankings.
+- Itens, descrições, melhorias e fichas dos moradores.
+- Diálogos dos visitantes e moradores secundários.
+- Créditos e mensagens de conexão.
+
+Também revisei a classificação do catálogo: mais 244 registros são nomes ou textos que devem permanecer como estão, e mais um precisa de investigação. Eles não entram no progresso da tradução.
 
 ### Informações técnicas
 
@@ -266,9 +281,11 @@ A ideia é desenvolver uma base de ferramentas que possa ser utilizada nos dois 
 - Utilização de tabelas de caracteres personalizadas.
 - Possibilidade de compartilhar ferramentas com Sunshine Islands.
 
-Ainda preciso verificar as restrições de formatação dentro do jogo antes de iniciar a tradução.
+A análise dos textos originais e de uma captura do jogo confirmou o mesmo padrão adotado nos Harvest Moon anteriores: 30 caracteres visíveis por linha e três linhas por caixa de diálogo comum.
 
-Não quero descobrir depois de traduzir milhares de diálogos que o texto não cabe na caixa de diálogo.
+Nesta etapa, validei o limite de linha dos novos textos, a preservação dos comandos internos (como `@w` e `@p`) e as quebras de linha `@n`. Para as variáveis de nome, foi utilizada uma reserva estimada de oito caracteres. Fichas, menus e outros textos com layout próprio seguem a estrutura original.
+
+A reconstrução dos bancos e a exibição dos acentos ainda precisam de testes com a ROM; o catálogo não é uma versão jogável neste momento.
 
 ### O que falta?
 
@@ -276,11 +293,12 @@ Não quero descobrir depois de traduzir milhares de diálogos que o texto não c
 - [x] Organizar o catálogo.
 - [ ] Validar as restrições de formatação.
 - [ ] Validar as ferramentas de reconstrução.
-- [ ] Iniciar a tradução bruta.
+- [x] Iniciar a tradução bruta.
 - [ ] Concluir a tradução.
 - [ ] Testar no melonDS.
 - [ ] Revisar os textos.
-- [ ] Classificar as entradas que não precisam de tradução.
+- [x] Classificar inicialmente as entradas que não precisam de tradução.
+- [ ] Revisar a classificação e investigar os registros pendentes.
 - [ ] Disponibilizar uma versão para testes.
 - [ ] Preparar uma versão estável.
 
