@@ -12,27 +12,40 @@ Estou utilizando ferramentas próprias e o auxílio de IA para a tradução brut
 
 ## Como andam as coisas?
 
-| Jogo | Total | Ignoradas | Traduzíveis | Tradução | Revisão |
-|---|---:|---:|---:|---:|---:|
-| [The Tale of Two Towns](two-towns/) | 31.192 | 7.292 | 23.900 | 100%* | — |
-| [Grand Bazaar](grand-bazaar/) | 10.944 | — | — | 60% | — |
-| [Island of Happiness](island-of-happiness/) | 13.083 | — | — | 0% | 0% |
-| [Sunshine Islands](sunshine-islands/) | 19.240 | — | — | 0% | 0% |
-| **Total** | **74.459** | **—** | **—** | **—** | **—** |
+| Jogo | Tradução | Revisão | Status |
+|---|---:|---:|---|
+| [The Tale of Two Towns](two-towns/) | 100%¹ | — | Em revisão |
+| [Grand Bazaar](grand-bazaar/) | 100%¹ | — | Aguardando testes |
+| [Island of Happiness](island-of-happiness/) | 0% | — | Em preparação |
+| [Sunshine Islands](sunshine-islands/) | 0% | — | Em preparação |
+| **Total** | **51,4%** | **—** | **Em desenvolvimento** |
 
-O progresso é calculado considerando apenas as entradas que realmente precisam de tradução, e não o tamanho bruto dos catálogos.
+Os dois primeiros já chegaram ao fim da tradução bruta dos textos identificados. Agora vem a parte de jogar, revisar e descobrir tudo o que ainda precisa de um ajuste.
 
-- **Total:** todas as entradas presentes nos bancos de mensagens.
-- **Ignoradas:** registros vazios, dummy e outros conteúdos que não precisam de tradução.
-- **Traduzíveis:** entradas que efetivamente precisam ser traduzidas.
-- **Tradução:** porcentagem dos textos traduzíveis que já foram traduzidos.
-- **Revisão:** porcentagem dos textos traduzíveis que já passaram pela revisão.
+¹ A porcentagem considera apenas as entradas identificadas como traduzíveis. Ainda há textos a investigar e recursos fora dos bancos de mensagens. A revisão é acompanhada separadamente e ainda não possui uma contagem percentual.
 
-A tradução bruta e a revisão são contabilizadas separadamente. Afinal, ter todos os textos em português não significa que a tradução esteja pronta.
+<details>
+<summary><strong>Estatísticas dos catálogos</strong></summary>
 
-*Os valores marcados com `—` ainda estão sendo levantados. Os 100% de Two Towns são provisórios e consideram os textos traduzíveis identificados até o momento.*
+| Jogo | Total | Traduzíveis | Traduzidas | Restantes | Ignoráveis | A investigar |
+|---|---:|---:|---:|---:|---:|---:|
+| Two Towns | 31.192 | 23.826 | 23.826 | 0 | 6.739 | 627 |
+| Grand Bazaar | 10.944 | 7.606 | 7.606 | 0 | 3.182 | 156 |
+| Island of Happiness | 13.083 | 12.207 | 0 | 12.207 | 868 | 8 |
+| Sunshine Islands | 19.240 | 17.473 | 0 | 17.473 | 1.638 | 129 |
+| **Total** | **74.459** | **61.112** | **31.432** | **29.680** | **12.427** | **920** |
 
-O histórico de desenvolvimento, as informações técnicas e as tarefas pendentes estão disponíveis nas seções individuais de cada jogo.
+- **Total:** todas as entradas nos bancos extraídos, incluindo repetições.
+- **Traduzíveis:** entradas identificadas como textos destinados ao jogador e que precisam de tradução.
+- **Traduzidas:** entradas traduzíveis com `pt_BR` preenchido.
+- **Restantes:** entradas traduzíveis ainda sem tradução.
+- **Ignoráveis:** registros vazios, dummy, nomes próprios, símbolos e mensagens internas que não precisam de tradução.
+- **A investigar:** registros com códigos ou caracteres ainda não completamente decodificados.
+
+A contagem é por ID, não por texto distinto. A classificação é preliminar e pode mudar depois dos testes e da investigação dos registros restantes.
+
+</details>
+
 ### Acompanhamento individual
 
 Para quem quiser acompanhar o desenvolvimento mais de perto, deixei o histórico, as informações técnicas e as tarefas de cada jogo nas seções abaixo.
@@ -114,7 +127,8 @@ Por isso, além dos próprios comandos, é importante preservar a estrutura ao r
 - [ ] Conferir a reconstrução final dos bancos.
 - [ ] Investigar textos não decodificados.
 - [ ] Traduzir elementos da interface fora dos bancos de mensagens.
-- [ ] Classificar as entradas que não precisam de tradução.
+- [x] Classificar inicialmente as entradas que não precisam de tradução.
+- [ ] Revisar a classificação e investigar os registros pendentes.
 - [ ] Preparar uma versão estável.
 
 ### Como testar
@@ -138,7 +152,7 @@ Os testes estão sendo realizados no melonDS. Outros emuladores ainda não foram
 </details>
 
 <details>
-<summary><strong>Grand Bazaar — Etapa 2 · Em tradução</strong></summary>
+<summary><strong>Grand Bazaar — Etapa 3 · Aguardando testes</strong></summary>
 
 ### Aproveitando o trabalho anterior
 
@@ -153,8 +167,11 @@ Pelo menos dessa vez não precisei começar tudo do zero.
 | Total de entradas | 10.944 |
 | Entradas não vazias | 10.739 |
 | Textos distintos | 8.203 |
-| Entradas preenchidas | 6.774 |
-| Preenchimento do catálogo | 61,9% |
+| Entradas preenchidas | 7.624 |
+| Preenchimento do catálogo | 69,7% |
+| Entradas traduzíveis | 7.606 |
+| Entradas traduzíveis preenchidas | 7.606 |
+| Progresso da tradução bruta | 100%¹ |
 
 ### Histórico de desenvolvimento
 
@@ -184,6 +201,16 @@ Pelo menos dessa vez não precisei começar tudo do zero.
 
 A meta de 60% foi atingida.
 
+**Etapa 3 — Fim da tradução bruta**
+
+- 850 novas entradas traduzidas.
+- Diálogos restantes dos moradores, tutoriais e eventos.
+- Festivais, casamentos e créditos.
+- Validação dos comandos internos e do limite de 30 caracteres visíveis por linha.
+- Classificação dos registros vazios, dummy, internos e não decodificados.
+
+Agora falta testar a tradução no jogo e revisar os textos com calma. Os 100% representam os textos traduzíveis identificados, não uma versão final pronta para jogar.
+
 ### Informações técnicas
 
 Por enquanto, estou mantendo as mesmas restrições de formatação utilizadas em Two Towns:
@@ -192,7 +219,7 @@ Por enquanto, estou mantendo as mesmas restrições de formatação utilizadas e
 - Até três linhas por bloco de diálogo.
 - Preservação dos comandos e marcadores internos.
 
-Na etapa 2, a reconstrução sintética dos dois bancos de mensagens foi concluída sem erros.
+Nas etapas 2 e 3, a reconstrução sintética dos dois bancos de mensagens foi concluída sem erros. Na etapa 3, os 10.944 IDs foram conferidos novamente; todos os marcadores dos textos traduzidos foram preservados.
 
 Até agora, tudo funcionando como deveria nos testes estruturais. Falta descobrir se o jogo concorda comigo.
 
@@ -203,10 +230,11 @@ Até agora, tudo funcionando como deveria nos testes estruturais. Falta descobri
 - [x] Atingir 20% do catálogo.
 - [x] Atingir 60% do catálogo.
 - [x] Validar a reconstrução sintética dos bancos.
-- [ ] Concluir a tradução bruta.
+- [x] Concluir a tradução bruta dos textos identificados.
 - [ ] Testar a tradução no melonDS.
 - [ ] Revisar os diálogos e a formatação.
-- [ ] Classificar as entradas que não precisam de tradução.
+- [x] Classificar inicialmente as entradas que não precisam de tradução.
+- [ ] Investigar os 156 registros não decodificados.
 - [ ] Disponibilizar uma versão para testes.
 - [ ] Preparar uma versão estável.
 
@@ -361,7 +389,7 @@ A ideia é manter a aplicação da tradução o mais simples possível para quem
 
 ## Quero jogar, como faço?
 
-Por enquanto, apenas *The Tale of Two Towns* está disponível para testes.
+Por enquanto, apenas *The Tale of Two Towns* está disponível para testes pelo patcher deste repositório. Grand Bazaar já tem a tradução bruta do catálogo, mas ainda precisa de validação em uma ROM e de suporte no patcher distribuído.
 
 As instruções de instalação, os requisitos e as informações sobre a versão da ROM estão na seção correspondente ao jogo.
 
