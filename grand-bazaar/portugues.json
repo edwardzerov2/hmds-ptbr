@@ -26455,7 +26455,7 @@
     {
       "id": "event_mes_data.bin!947!text:11",
       "en": "<0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nI need to take some time\nto think this over.<PAGE>Thanks for listening\nto me, <0x232A>.<PAGE>I should head\nhome now.",
-      "pt_BR": "<0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nPreciso de um tempo para\npensar nisso.<PAGE>Obrigada por me ouvir,\n<0x232A>.<PAGE>Já vou para casa."
+      "pt_BR": "<0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nPreciso de um tempo pra\npensar.<PAGE>Obrigada por me ouvir,\n<0x232A>.<PAGE>Já vou para casa."
     },
     {
       "id": "event_mes_data.bin!948!text:0",
@@ -26465,7 +26465,7 @@
     {
       "id": "event_mes_data.bin!948!text:1",
       "en": "<0x1F40><0x1FAC><0x1F48><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nI'm just surprised.\nI'm not angry or anything.<PAGE><0x232D>.........<0x232C>Yes.\nI'll marry you.<PAGE>I want...<0x270B>\n<0x1F40><0x1FAC><0x1F4D><0x2135><0x21B1>to spend my life with you.",
-      "pt_BR": "<0x1F40><0x1FAC><0x1F48><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nSó me pegou de surpresa. Não\nestou brava nem nada.<PAGE><0x232D>.........<0x232C>Sim. Vou me casar com\nvocê.<PAGE>Quero...<0x270B>\n<0x1F40><0x1FAC><0x1F4D><0x2135><0x21B1>passar minha vida com você."
+      "pt_BR": "<0x1F40><0x1FAC><0x1F48><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nFoi só de surpresa. Não estou\nbrava nem nada.<PAGE><0x232D>.........<0x232C>Sim. Vou me casar com\nvocê.<PAGE>Quero...<0x270B>\n<0x1F40><0x1FAC><0x1F4D><0x2135><0x21B1>passar minha vida com você."
     },
     {
       "id": "event_mes_data.bin!948!text:2",
@@ -26480,12 +26480,12 @@
     {
       "id": "event_mes_data.bin!948!text:4",
       "en": "<0x1F41><0x1FB4><0x1F49><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\nSo when's the wedding?<PAGE><0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nWe were thinking maybe\na week from now.<PAGE><0x1F41><0x1FB4><0x1F49><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\n<0x2208>I see.\nSplendid.<PAGE><0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nIt'll be perfect.<PAGE><0x1F41><0x1FB4><0x1F48><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\nTake good care of my\ngirl, <0x232A>.",
-      "pt_BR": "<0x1F41><0x1FB4><0x1F49><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\nEntão, quando será o\ncasamento?<PAGE><0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nPensamos em talvez daqui\na uma semana.<PAGE><0x1F41><0x1FB4><0x1F49><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\n<0x2208>Entendo. Esplêndido.<PAGE><0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nSerá perfeito.<PAGE><0x1F41><0x1FB4><0x1F48><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\nCuide bem da minha menina,\n<0x232A>."
+      "pt_BR": "<0x1F41><0x1FB4><0x1F49><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\nEntão, quando será o\ncasamento?<PAGE><0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nPensamos em fazer daqui a uma\nsemana.<PAGE><0x1F41><0x1FB4><0x1F49><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\n<0x2208>Entendo. Esplêndido.<PAGE><0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\nSerá perfeito.<PAGE><0x1F41><0x1FB4><0x1F48><0x2136><0x232F><0x206E>Claude<0x206C><0x232C>\nCuide bem da minha menina,\n<0x232A>."
     },
     {
       "id": "event_mes_data.bin!949!text:0",
       "en": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!949!text:1",
@@ -26500,12 +26500,12 @@
     {
       "id": "event_mes_data.bin!949!text:3",
       "en": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!949!text:4",
       "en": "<0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\n<0x21B1>You'd better be good to me!",
-      "pt_BR": "<0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\n<0x21B1>É bom me tratar bem!"
+      "pt_BR": "<0x1F40><0x1FAC><0x1F49><0x2135><0x232F><0x206E>Antoinette<0x206C><0x232C>\n<0x21B1>É bom cuidar bem de mim!"
     },
     {
       "id": "event_mes_data.bin!949!text:5",
@@ -26535,7 +26535,7 @@
     {
       "id": "event_mes_data.bin!950!text:0",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nGood evening,\n<0x232A>.<PAGE>I was choosing which\ntea to drink with\ndinner tonight.<PAGE>Hey, <0x232A>.\nDo you come to\nthis café often?",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nBoa noite, <0x232A>.<PAGE>Eu estava escolhendo qual\nchá tomar no jantar de hoje.<PAGE>Ei, <0x232A>. Costuma vir a\neste café?"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nBoa noite, <0x232A>.<PAGE>Estava escolhendo um chá pra\nacompanhar o jantar.<PAGE>Ei, <0x232A>. Costuma vir a\neste café?"
     },
     {
       "id": "event_mes_data.bin!950!text:1",
@@ -26545,7 +26545,7 @@
     {
       "id": "event_mes_data.bin!950!text:2",
       "en": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Same here.\nI love this place.<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>After work in the city,\nI come here to eat and\nchat with people.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>It's a nice way to\nunwind at the end\nof the day.<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>I'm glad that you\nlike spending time\nhere too.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Eu também. Adoro este lugar.<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>Depois do trabalho na\ncidade, venho comer e\nconversar com o pessoal.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>É uma boa forma de relaxar\nno fim do dia.<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>Fico feliz que também goste\nde passar o tempo aqui."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Eu também. Adoro este lugar.<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>Depois do trabalho na\ncidade, venho comer e\nconversar com o pessoal.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>É um jeito gostoso de relaxar\nno fim do dia.<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>Fico feliz que também goste\nde passar o tempo aqui."
     },
     {
       "id": "event_mes_data.bin!950!text:3",
@@ -26555,12 +26555,12 @@
     {
       "id": "event_mes_data.bin!950!text:4",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nI see. Well,\nthis is a nice place.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Give it a chance.\nTheir selection of\ntea is excellent.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135><0x21B8>It was nice talking to\nyou. Bye, now!",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nEntendo. Bem, é um lugar\nagradável.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Dê uma chance. A seleção\nde chás é excelente.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135><0x21B8>Foi bom conversar com você.\nAté mais!"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nEntendo. Bem, é um lugar\nagradável.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Experimente. Os chás daqui são\nótimos.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135><0x21B8>Foi bom conversar com você.\nAté mais!"
     },
     {
       "id": "event_mes_data.bin!951!text:0",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nHello there.<PAGE>This place is\none of my favorite\nspots in town.<PAGE>On my days off,\nI come here to watch the\nriver and the windmills.<PAGE>Hey, let's go take a closer\nlook at the windmills\ntogether.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nOlá.<PAGE>Este é um dos meus lugares\nfavoritos na vila.<PAGE>Nos dias de folga, venho\nobservar o rio e os moinhos.<PAGE>Ei, vamos olhar os moinhos\nmais de perto juntos."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nOlá.<PAGE>Este é um dos meus lugares\nfavoritos na vila.<PAGE>Nos dias de folga, venho\nobservar o rio e os moinhos.<PAGE>Vamos ver os moinhos de perto?"
     },
     {
       "id": "event_mes_data.bin!951!text:1",
@@ -26590,17 +26590,17 @@
     {
       "id": "event_mes_data.bin!951!text:6",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nWow. You really know\na lot.<PAGE>Hm. Windmills just sit in\none spot and spin\nforever, right?<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135>I go to work, go to\nthe café, go to sleep,\nand then go back to work.<PAGE><0x21BE>...Sigh... Sometimes I feel\nlike I'm just spinning in\nthe same place too.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nNossa. Você sabe mesmo\nmuita coisa.<PAGE>Hum. Os moinhos ficam no\nmesmo lugar, girando para\nsempre, né?<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135>Vou trabalhar, vou ao café,\nvou dormir e depois volto\nao trabalho.<PAGE><0x21BE>...Suspiro... Às vezes\nsinto que também fico\ngirando no mesmo lugar."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nNossa. Você sabe mesmo\nmuita coisa.<PAGE>Hum. Os moinhos ficam no\nmesmo lugar, girando para\nsempre, né?<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135>Vou pro trabalho, passo no\ncafé, durmo... e tudo se\nrepete.<PAGE><0x21BE>...Suspiro... Às vezes parece\nque também fico girando sem\nsair do lugar."
     },
     {
       "id": "event_mes_data.bin!951!text:7",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nSorry to get all\nemo like this.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Talking about it makes\nme feel better, though.<PAGE><0x21B9>I almost can't\nremember what I was so\ndown about.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nDesculpe ficar tão\nmelancólica assim.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Mas falar disso me faz\nsentir melhor.<PAGE><0x21B9>Já quase não lembro por\nque estava tão triste."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nDesculpe ficar falando de\ncoisas tão tristes.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Mas falar disso me faz\nsentir melhor.<PAGE><0x21B9>Já quase não lembro por\nque estava tão triste."
     },
     {
       "id": "event_mes_data.bin!951!text:8",
       "en": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nThanks for listening.\nI appreciate it.<PAGE>You're a really good\nfriend, you know?",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nObrigada por me ouvir.\nAgradeço de verdade.<PAGE>Você é um grande amigo,\nsabia?"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nObrigada por me ouvir. De\ncoração.<PAGE>Você é um grande amigo,\nsabia?"
     },
     {
       "id": "event_mes_data.bin!951!text:9",
@@ -26615,7 +26615,7 @@
     {
       "id": "event_mes_data.bin!951!text:11",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nWell, it's no use moping\nabout it.<PAGE>I should just look it up\nif I want to know.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nBem, não adianta ficar\nlamentando.<PAGE>Se quero saber, basta\npesquisar."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nBem, não adianta ficar\nlamentando.<PAGE>Se quero descobrir, é só\npesquisar."
     },
     {
       "id": "event_mes_data.bin!951!text:12",
@@ -26625,7 +26625,7 @@
     {
       "id": "event_mes_data.bin!952!text:0",
       "en": "<0x1F41><0x1FAD><0x1F49><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>It seems quiet in here\ntoday.<PAGE><0x1F40><0x1FB8><0x1F48><0x2135><0x232F><0x206E>Marian<0x206C><0x232C>\nWhat do you mean?<PAGE><0x1F41><0x1FAD><0x1F48><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21BC>I don't know. It just feels\nlike...something's missing.<PAGE><0x1F40><0x1FB8><0x1F48><0x2135><0x232F><0x206E>Marian<0x206C><0x232C>\nOh? Are you thinking of\na certain someone?<PAGE><0x1F41><0x1FAD><0x1F49><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Hee hee.<PAGE>That might be it...",
-      "pt_BR": "<0x1F41><0x1FAD><0x1F49><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Está bem quieto aqui hoje.<PAGE><0x1F40><0x1FB8><0x1F48><0x2135><0x232F><0x206E>Marian<0x206C><0x232C>\nComo assim?<PAGE><0x1F41><0x1FAD><0x1F48><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21BC>Não sei. Só parece que...\nestá faltando algo.<PAGE><0x1F40><0x1FB8><0x1F48><0x2135><0x232F><0x206E>Marian<0x206C><0x232C>\nAh? Está pensando em alguém\nem especial?<PAGE><0x1F41><0x1FAD><0x1F49><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>He, he.<PAGE>Deve ser isso..."
+      "pt_BR": "<0x1F41><0x1FAD><0x1F49><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Está tão quieto aqui hoje...<PAGE><0x1F40><0x1FB8><0x1F48><0x2135><0x232F><0x206E>Marian<0x206C><0x232C>\nComo assim?<PAGE><0x1F41><0x1FAD><0x1F48><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21BC>Não sei. Só parece que...\nestá faltando algo.<PAGE><0x1F40><0x1FB8><0x1F48><0x2135><0x232F><0x206E>Marian<0x206C><0x232C>\nAh? Está pensando em alguém\nem especial?<PAGE><0x1F41><0x1FAD><0x1F49><0x2136><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>He, he.<PAGE>Deve ser isso..."
     },
     {
       "id": "event_mes_data.bin!952!text:1",
@@ -26675,12 +26675,12 @@
     {
       "id": "event_mes_data.bin!952!text:10",
       "en": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nRight now, my job\nis going really well.<PAGE>I think I'm even going\nto get a promotion soon!<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135><0x232D>......<0x232C>Um......\nSorry. That isn't what I\nreally wanted to talk about.<PAGE><0x21BE>But...\nI don't know how to\nbegin to say this.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nMeus dias no trabalho\nestão indo muito bem.<PAGE>Acho até que vou receber\numa promoção em breve!<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135><0x232D>......<0x232C>Hum...... Desculpe. Não\nera disso que eu queria\nfalar.<PAGE><0x21BE>Mas... Não sei como começar\na dizer isso."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nAs coisas estão indo muito bem\nno trabalho.<PAGE>Acho até que vou receber\numa promoção em breve!<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135><0x232D>......<0x232C>Hum...... Desculpe. Não\nera disso que eu queria\nfalar.<PAGE><0x21BE>Mas... nem sei por onde\ncomeçar."
     },
     {
       "id": "event_mes_data.bin!952!text:11",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>It's strange, you know?\nWe're just talking here.<PAGE>But I get so happy,\nand so shy.\nIt's...<0x270A>weird.<PAGE>Let's talk again soon, OK?\nMaybe next time I'll\nbe able to say what I mean.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>So I'll see you soon,\n<0x232A>.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>É estranho, sabe? Só\nestamos conversando aqui.<PAGE>Mas fico tão feliz e tão\ntímida. É...<0x270A>estranho.<PAGE>Vamos conversar de novo\nlogo, tá? Talvez consiga\nme expressar melhor.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Então, até breve, <0x232A>."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>É estranho, sabe? Só\nestamos conversando aqui.<PAGE>Mas fico tão feliz e sem\njeito. É...<0x270A> estranho.<PAGE>Vamos conversar de novo logo?\nTalvez eu consiga achar as\npalavras certas.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Então, até breve, <0x232A>."
     },
     {
       "id": "event_mes_data.bin!953!text:0",
@@ -26695,7 +26695,7 @@
     {
       "id": "event_mes_data.bin!953!text:2",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nIt's a little weird, but...<PAGE>I kind of like it when my\njob gets really tough.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>That's when I really feel\nlike my skills are being\nput to the test!",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nÉ meio estranho, mas...<PAGE>Até gosto quando meu\ntrabalho fica bem difícil.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>É quando realmente sinto\nque minhas habilidades são\npostas à prova!"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nÉ meio estranho, mas...<PAGE>Até gosto quando meu\ntrabalho fica bem difícil.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>É quando sinto que posso pôr\nminhas habilidades à prova!"
     },
     {
       "id": "event_mes_data.bin!953!text:3",
@@ -26705,12 +26705,12 @@
     {
       "id": "event_mes_data.bin!953!text:4",
       "en": "<0x1F41><0x1FA4><0x1F48><0x2332> Yes, it's a fun challenge.\n Sometimes it's too hard.",
-      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Sim, é um desafio legal.\n Às vezes é difícil demais."
+      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Sim, gosto de desafios.\n Às vezes é difícil demais."
     },
     {
       "id": "event_mes_data.bin!953!text:5",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Oh yeah?\nFun, huh?<PAGE>I've always imagined\nthat it must be a lot\nof hard work.<PAGE>But it sounds like you're\nup to the challenge, huh?",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>É mesmo? Divertido, né?<PAGE>Sempre imaginei que devesse\ndar muito trabalho.<PAGE>Mas parece que você está\nà altura do desafio, né?"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>É mesmo? Divertido, né?<PAGE>Sempre imaginei que devesse\ndar muito trabalho.<PAGE>Mas parece que você tira de\nletra, né?"
     },
     {
       "id": "event_mes_data.bin!953!text:6",
@@ -26720,7 +26720,7 @@
     {
       "id": "event_mes_data.bin!953!text:7",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Heh! I guess we both like\nto be challenged.<PAGE>I hope I never stop growing\nand learning new things.<PAGE>I don't ever want to feel\nlike I'm just complacently\ntreading water.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>He! Acho que nós dois\ngostamos de desafios.<PAGE>Espero nunca parar de\ncrescer e aprender coisas\nnovas.<PAGE>Nunca quero sentir que\nestou acomodada, sem sair\ndo lugar."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>He! Acho que nós dois\ngostamos de desafios.<PAGE>Quero continuar crescendo e\naprendendo coisas novas.<PAGE>Não quero me acomodar nem\nficar parada no tempo."
     },
     {
       "id": "event_mes_data.bin!953!text:8",
@@ -26730,7 +26730,7 @@
     {
       "id": "event_mes_data.bin!953!text:9",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nYeah. I could see\nthat, I guess.<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135>But you know, you\nhave to keep trying.<PAGE>I wanted you to show\nme some confidence.\nOh well...",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nÉ. Acho que dá para\nentender.<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135>Mas sabe, você precisa\ncontinuar tentando.<PAGE>Queria que demonstrasse um\npouco de confiança.\nFazer o quê..."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nÉ. Acho que dá para\nentender.<PAGE><0x1F40><0x1FAD><0x1F4B><0x2135>Mas sabe, você precisa\ncontinuar tentando.<PAGE>Queria que confiasse um pouco\nmais em si. Mas enfim..."
     },
     {
       "id": "event_mes_data.bin!953!text:10",
@@ -26740,7 +26740,7 @@
     {
       "id": "event_mes_data.bin!954!text:0",
       "en": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21BD>Gosh, this is so\nsudden. I'm just surprised.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21BD>Nossa, foi tão de repente.\nEstou surpresa."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F48><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21BD>Nossa, não esperava por isso!"
     },
     {
       "id": "event_mes_data.bin!954!text:1",
@@ -26750,17 +26750,17 @@
     {
       "id": "event_mes_data.bin!954!text:2",
       "en": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>Heh, I'm\nso happy right now!<PAGE>I've actually been\nhoping that you\nmight propose.<PAGE><0x1F40><0x1FAD><0x1F4D><0x2135>I just can't believe\nthat it really happened!",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>He, estou tão feliz agora!<PAGE>Eu estava mesmo torcendo\npara que me pedisse em\ncasamento.<PAGE><0x1F40><0x1FAD><0x1F4D><0x2135>Não acredito que aconteceu\nde verdade!"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B8>He, he! Estou tão feliz!<PAGE>Eu estava mesmo torcendo\npara que me pedisse em\ncasamento.<PAGE><0x1F40><0x1FAD><0x1F4D><0x2135>Não acredito que aconteceu\nde verdade!"
     },
     {
       "id": "event_mes_data.bin!954!text:3",
       "en": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nWe've got a wedding to plan!<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>It'll take a little time...\n<0x270A>Hmm...\nWe need a week, I think.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>It'll be the start of our\nlife together!<PAGE>I can't wait!",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nTemos um casamento para\nplanejar!<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>Levará um tempinho... <0x270A>Hmm...\nAcho que precisamos de uma\nsemana.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Será o começo da nossa\nvida juntos!<PAGE>Mal posso esperar!"
+      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\nTemos um casamento para\nplanejar!<PAGE><0x1F40><0x1FAD><0x1F48><0x2135>Vai levar um tempinho...\n<0x270A>Hmm... Acho que uma semana.<PAGE><0x1F40><0x1FAD><0x1F49><0x2135>Será o começo da nossa\nvida juntos!<PAGE>Mal posso esperar!"
     },
     {
       "id": "event_mes_data.bin!955!text:0",
       "en": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!955!text:1",
@@ -26775,7 +26775,7 @@
     {
       "id": "event_mes_data.bin!955!text:3",
       "en": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!955!text:4",
@@ -26800,7 +26800,7 @@
     {
       "id": "event_mes_data.bin!955!text:8",
       "en": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B9>It's settled, then.<PAGE>We're husband and wife.<0x270B>\n<0x1F40><0x1FAD><0x1F4D><0x2135>I'm so happy, <0x2391>.",
-      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B9>Resolvido, então.<PAGE>Somos marido e mulher.<0x270B> <0x1F40><0x1FAD><0x1F4D><0x2135>Estou\ntão feliz, <0x2391>."
+      "pt_BR": "<0x1F40><0x1FAD><0x1F49><0x2135><0x232F><0x206E>Freya<0x206C><0x232C>\n<0x21B9>Combinado, então.<PAGE>Somos marido e mulher.<0x270B> <0x1F40><0x1FAD><0x1F4D><0x2135>Estou\ntão feliz, <0x2391>."
     },
     {
       "id": "event_mes_data.bin!955!text:9",
@@ -26815,12 +26815,12 @@
     {
       "id": "event_mes_data.bin!956!text:1",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nOh, I was just\nwatching the fish.<PAGE>I've been reading a lot\nabout fish, so I wanted\nto observe some.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nAh, estava só observando\nos peixes.<PAGE>Tenho lido muito sobre\npeixes, então quis observar\nalguns."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nAh, estava só observando\nos peixes.<PAGE>Ando lendo sobre peixes e quis\nobservá-los de perto."
     },
     {
       "id": "event_mes_data.bin!956!text:2",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nAre you interested in fish,\n<0x232A>?",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nTem interesse em peixes,\n<0x232A>?"
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nGosta de peixes,\n<0x232A>?"
     },
     {
       "id": "event_mes_data.bin!956!text:3",
@@ -26835,7 +26835,7 @@
     {
       "id": "event_mes_data.bin!956!text:5",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D4>It's OK. Everybody\nhas different interests.<PAGE>There are many types\nof fish in this\nriver, though.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135>If you ever develop an\ninterest, it'd be a good\nspot for fishing.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D4>Tudo bem. Cada um tem\nseus interesses.<PAGE>Mas saiba que há muitos\ntipos de peixe neste rio.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135>Se algum dia tiver\ninteresse, é um bom lugar\npara pescar."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D4>Tudo bem. Cada um tem seus\ngostos.<PAGE>Mas saiba que há muitos\ntipos de peixe neste rio.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135>Se um dia quiser pescar, este\né um ótimo lugar."
     },
     {
       "id": "event_mes_data.bin!957!text:0",
@@ -26850,17 +26850,17 @@
     {
       "id": "event_mes_data.bin!957!text:2",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk doesn't read\ntoo often,<PAGE>so I read them all,\nand tell Dirk what\nthey're about.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk não lê com muita\nfrequência,<PAGE>então leio todos e conto\na Dirk sobre o que são."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk não tem muito costume de\nler,<PAGE>então eu leio e conto a ele o\nque aprendi."
     },
     {
       "id": "event_mes_data.bin!957!text:3",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nI'm his older brother, but\nI also have to raise him.<PAGE>I'm all he's got,\nsince our parents\nare gone...",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nSou o irmão mais velho, mas\ntambém tenho que criá-lo.<PAGE>Sou tudo o que ele tem,\ndesde que nossos pais\nse foram..."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nSou o irmão mais velho, mas\ntambém precisei criá-lo.<PAGE>Sou tudo o que ele tem,\ndesde que nossos pais\nse foram..."
     },
     {
       "id": "event_mes_data.bin!957!text:4",
       "en": "<0x1F40><0x1FA6><0x1F4B><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D5>We...We should talk about\nsomething else, I guess.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F4B><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D5>Nós... Acho que devemos\nmudar de assunto."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F4B><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D5>Ah... Acho melhor mudarmos de\nassunto."
     },
     {
       "id": "event_mes_data.bin!957!text:5",
@@ -26885,7 +26885,7 @@
     {
       "id": "event_mes_data.bin!957!text:9",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk had even less time\nwith our parents than I did.<PAGE>That's why I want to make\nsure that he grows\nup right.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135><0x21D0>We're all the family\nwe've got!",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk teve ainda menos\ntempo com nossos pais que\neu.<PAGE>Por isso, quero garantir\nque ele cresça bem.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135><0x21D0>Somos a única família um\ndo outro!"
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk teve ainda menos\ntempo com nossos pais que\neu.<PAGE>Por isso, quero cuidar bem\ndele enquanto cresce.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135><0x21D0>Só temos um ao outro!"
     },
     {
       "id": "event_mes_data.bin!958!text:0",
@@ -26895,22 +26895,22 @@
     {
       "id": "event_mes_data.bin!958!text:1",
       "en": "<0x1F40><0x1FA6><0x1F4C><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nUm...<0x270A>I scolded\nDirk the other day...<PAGE>I really lost my temper,\nand I was much harsher\nthan I should have been.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F4C><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nHum...<0x270A>dei uma bronca em Dirk\noutro dia...<PAGE>Perdi mesmo a paciência e\nfui muito mais duro do\nque deveria."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F4C><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nHum...<0x270A>dei uma bronca em Dirk\noutro dia...<PAGE>Perdi a paciência e acabei\npegando pesado com ele."
     },
     {
       "id": "event_mes_data.bin!958!text:2",
       "en": "<0x1F40><0x1FA6><0x1F4B><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nSigh... I feel terrible.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F4B><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nSuspiro... Me sinto péssimo."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F4B><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nSuspiro... Estou me sentindo\npéssimo."
     },
     {
       "id": "event_mes_data.bin!958!text:3",
       "en": "<0x1F41><0x1FA4><0x1F48><0x2332> You should feel bad.\n Sometimes it happens.",
-      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Tem razão de se sentir mal.\n Às vezes acontece."
+      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Você tem razão de se sentir\nmal.\n Às vezes acontece."
     },
     {
       "id": "event_mes_data.bin!958!text:4",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D6>Yeah, I know.<PAGE>I wanted to correct him,\nbut my emotions got\nthe best of me.<PAGE><0x1F40><0x1FA6><0x1F4B><0x2135>Sigh...<0x270A>\nI'm a bad brother...",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D6>Sim, eu sei.<PAGE>Queria corrigi-lo, mas\nminhas emoções falaram\nmais alto.<PAGE><0x1F40><0x1FA6><0x1F4B><0x2135>Suspiro...<0x270A> Sou um péssimo\nirmão..."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D6>Sim, eu sei.<PAGE>Queria ensinar o que era\ncerto, mas perdi a cabeça.<PAGE><0x1F40><0x1FA6><0x1F4B><0x2135>Suspiro...<0x270A> Sou um péssimo\nirmão..."
     },
     {
       "id": "event_mes_data.bin!958!text:5",
@@ -26920,7 +26920,7 @@
     {
       "id": "event_mes_data.bin!958!text:6",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>You're right.<PAGE>Everyone loses their temper\nfrom time to time.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135>But the fact remains that\nI was too harsh.<PAGE>I'll apologize to\nDirk.",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>Tem razão.<PAGE>Todo mundo perde a\npaciência de vez em quando.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135>Mas o fato é que fui duro\ndemais.<PAGE>Vou pedir desculpas a Dirk."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>Tem razão.<PAGE>Todo mundo perde a\npaciência de vez em quando.<PAGE><0x1F40><0x1FA6><0x1F49><0x2135>Mas eu peguei pesado demais.<PAGE>Vou pedir desculpas a Dirk."
     },
     {
       "id": "event_mes_data.bin!958!text:7",
@@ -26935,12 +26935,12 @@
     {
       "id": "event_mes_data.bin!959!text:1",
       "en": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nThese are Dirk's favorite,\nCream croquettes.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>I think they'll make a nice\napology for our argument.",
-      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nÉ o prato favorito de Dirk,\ncroquetes de creme.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Acho que vai ser um bom\npedido de desculpas pela\nnossa briga."
+      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nÉ o prato favorito de Dirk,\ncroquetes de creme.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Acho que é um bom jeito de\npedir desculpas pela briga."
     },
     {
       "id": "event_mes_data.bin!959!text:2",
       "en": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nOur mom was a\nvery good cook.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>I want to make sure Dirk\ngets to enjoy someone\ncooking for him like that.",
-      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nNossa mãe cozinhava muito\nbem.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Quero que Dirk tenha alguém\nque cozinhe para ele assim."
+      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nNossa mãe cozinhava muito\nbem.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Quero que Dirk também tenha\nalguém que cozinhe para ele\ndesse jeito."
     },
     {
       "id": "event_mes_data.bin!959!text:3",
@@ -26955,7 +26955,7 @@
     {
       "id": "event_mes_data.bin!959!text:5",
       "en": "<0x1F41><0x1FA6><0x1F4C><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D6>Hmm...<PAGE>You think maybe I'm\nacting too much like\na parent to Dirk?",
-      "pt_BR": "<0x1F41><0x1FA6><0x1F4C><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D6>Hmm...<PAGE>Acha que talvez eu esteja\nagindo demais como pai\ndo Dirk?"
+      "pt_BR": "<0x1F41><0x1FA6><0x1F4C><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D6>Hmm...<PAGE>Acha que estou tentando ser\nmais pai do que irmão do Dirk?"
     },
     {
       "id": "event_mes_data.bin!959!text:6",
@@ -26965,7 +26965,7 @@
     {
       "id": "event_mes_data.bin!959!text:7",
       "en": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nHe needs someone\nwho is an equal...<PAGE>...someone he can share his\nthoughts and problems with.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>That's something\nthat only a brother\ncan do.",
-      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nEle precisa de alguém\nque o trate de igual\npara igual...<PAGE>...alguém com quem possa\ndividir seus pensamentos\ne problemas.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Isso é algo que só um\nirmão pode fazer."
+      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nEle precisa de alguém\nque o trate de igual\npara igual...<PAGE>...alguém com quem possa falar\nsobre o que pensa e sente.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Isso é algo que só um\nirmão pode fazer."
     },
     {
       "id": "event_mes_data.bin!959!text:8",
@@ -26985,7 +26985,7 @@
     {
       "id": "event_mes_data.bin!960!text:1",
       "en": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nI...I'm honored that you\nthink of me that way.<PAGE><0x1F41><0x1FA6><0x1F4D><0x2136>Yes, I...\n<0x270A><0x270A>...I accept!",
-      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nEu... Fico honrado por\npensar assim de mim.<PAGE><0x1F41><0x1FA6><0x1F4D><0x2136>Sim, eu... <0x270A><0x270A>...aceito!"
+      "pt_BR": "<0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nEu... Fico honrado por você\nsentir isso por mim.<PAGE><0x1F41><0x1FA6><0x1F4D><0x2136>Sim, eu... <0x270A><0x270A>...aceito!"
     },
     {
       "id": "event_mes_data.bin!960!text:2",
@@ -26995,22 +26995,22 @@
     {
       "id": "event_mes_data.bin!960!text:3",
       "en": "<0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nWould you like to come\nwith me to tell Dirk?<PAGE><0x1F41><0x1FA6><0x1F4D><0x2136>I'd like to explain\nthe situation to him.",
-      "pt_BR": "<0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nQuer vir comigo contar\nao Dirk?<PAGE><0x1F41><0x1FA6><0x1F4D><0x2136>Gostaria de explicar a\nsituação para ele."
+      "pt_BR": "<0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nQuer vir comigo contar\nao Dirk?<PAGE><0x1F41><0x1FA6><0x1F4D><0x2136>Quero contar a novidade a ele."
     },
     {
       "id": "event_mes_data.bin!960!text:4",
       "en": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21D9>Way to go, Ivan!\nYou're the man!<PAGE><0x1F40><0x1FA7><0x1F49><0x2135>You really lucked out to\nfind someone as special\nas <0x232A>!<PAGE><0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>Really?\nThanks, Dirk.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136>So we're thinking of\ndoing the wedding\nnext week.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nCool! We'd better\nstart getting ready!",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21D9>Boa, Ivan! Você é o cara!<PAGE><0x1F40><0x1FA7><0x1F49><0x2135>Teve muita sorte de achar\nalguém tão especial como\n<0x232A>!<PAGE><0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>É mesmo? Obrigado, Dirk.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136>Estamos pensando em fazer\no casamento na semana que vem.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nLegal! É bom começarmos\nos preparativos!"
+      "pt_BR": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21D9>Boa, Ivan! Você é o cara!<PAGE><0x1F40><0x1FA7><0x1F49><0x2135>Que sorte encontrar alguém tão\nespecial como <0x232A>!<PAGE><0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>É mesmo? Obrigado, Dirk.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136>Estamos pensando em fazer\no casamento na semana que vem.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nLegal! É bom começarmos\nos preparativos!"
     },
     {
       "id": "event_mes_data.bin!960!text:5",
       "en": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIvan...\nCan we talk?<PAGE>I've wanted to say this,<0x270A>\nbut I just never got\naround to it, I guess.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nYes?\nWhat is it?<PAGE><0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nYou've worked so hard<0x270A>\nsince Mom and Dad...<PAGE><0x1F40><0x1FA7><0x1F4B><0x2135>And you...<0x270A>you've really been\nthe one who raised me.<0x270B>\n<0x1F40><0x1FA7><0x1F49><0x2135>Thank you, Ivan.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk...<PAGE>I couldn't have\nasked for a\nbetter brother.<PAGE>You've helped me at least\nas much as I've helped you.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>So <0x270A>thank you\ntoo, Dirk.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIvan...<PAGE><0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>C'mon, lets start preparing.\nYou can help me, right?<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nYeah, of course!\n...You're my brother!",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIvan... Podemos conversar?<PAGE>Queria dizer isso,<0x270A> mas\nnunca encontrei a hora\ncerta, acho.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nSim? O que foi?<PAGE><0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nVocê se esforçou tanto<0x270A>\ndesde que mamãe e papai...<PAGE><0x1F40><0x1FA7><0x1F4B><0x2135>E você...<0x270A>foi quem me criou\nde verdade.<0x270B> <0x1F40><0x1FA7><0x1F49><0x2135>Obrigado, Ivan.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk...<PAGE>Não poderia pedir um irmão\nmelhor.<PAGE>Você me ajudou tanto quanto\neu ajudei você.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Então, <0x270A>obrigado também, Dirk.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIvan...<PAGE><0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>Vamos começar os\npreparativos. Pode me\najudar, né?<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nSim, claro! ...Você é\nmeu irmão!"
+      "pt_BR": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIvan... Podemos conversar?<PAGE>Queria dizer isso,<0x270A> mas\nnunca encontrei a hora\ncerta, acho.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nSim? O que foi?<PAGE><0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nVocê se esforçou tanto<0x270A>\ndesde que mamãe e papai...<PAGE><0x1F40><0x1FA7><0x1F4B><0x2135>E você...<0x270A>foi quem me criou\nde verdade.<0x270B> <0x1F40><0x1FA7><0x1F49><0x2135>Obrigado, Ivan.<PAGE><0x1F41><0x1FA6><0x1F48><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\nDirk...<PAGE>Não poderia ter um irmão\nmelhor.<PAGE>Você me ajudou tanto quanto\neu ajudei você.<PAGE><0x1F41><0x1FA6><0x1F49><0x2136>Então... <0x270A>eu também te\nagradeço, Dirk.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIvan...<PAGE><0x1F41><0x1FA6><0x1F49><0x2136><0x232F><0x206E>Ivan<0x206C><0x232C>\n<0x21D0>Vamos começar os preparativos.\nPosso contar com sua ajuda?<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nSim, claro! ...Você é\nmeu irmão!"
     },
     {
       "id": "event_mes_data.bin!961!text:0",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!961!text:1",
@@ -27025,7 +27025,7 @@
     {
       "id": "event_mes_data.bin!961!text:3",
       "en": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!961!text:4",
@@ -27070,7 +27070,7 @@
     {
       "id": "event_mes_data.bin!962!text:2",
       "en": "<0x1F40><0x1FAE><0x1F48><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nMy family lives out in\nthe city, but...<PAGE><0x1F40><0x1FAE><0x1F49><0x2135>I fell in love with this\ntown, so I moved to this\nhotel and got a job here.<PAGE>I love the crisp air, and\nthe windmills are so\npretty!",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F48><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nMinha família mora lá na\ncidade, mas...<PAGE><0x1F40><0x1FAE><0x1F49><0x2135>Me apaixonei por esta vila,\nentão vim morar neste hotel\ne consegui emprego aqui.<PAGE>Adoro o ar fresco e os\nmoinhos são tão lindos!"
+      "pt_BR": "<0x1F40><0x1FAE><0x1F48><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nMinha família mora lá na\ncidade, mas...<PAGE><0x1F40><0x1FAE><0x1F49><0x2135>Me apaixonei pela vila, vim\nmorar no hotel e consegui um\nemprego aqui.<PAGE>Adoro o ar fresco e os\nmoinhos são tão lindos!"
     },
     {
       "id": "event_mes_data.bin!962!text:3",
@@ -27080,7 +27080,7 @@
     {
       "id": "event_mes_data.bin!962!text:4",
       "en": "<0x1F41><0x1FA4><0x1F48><0x2332> I think it's nice.\n It's okay, I guess.",
-      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Acho agradável.\n É aceitável, acho."
+      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Adorei.\n É até legal, eu acho."
     },
     {
       "id": "event_mes_data.bin!962!text:5",
@@ -27090,22 +27090,22 @@
     {
       "id": "event_mes_data.bin!962!text:6",
       "en": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>I see...<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Well, maybe you just\nneed to meet more\npeople.<PAGE><0x1F40><0x1FAE><0x1F49><0x2135>I'm sure you'll learn\nto like this town if\nyou try!",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>Entendo...<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Bem, talvez só precise\nconhecer mais pessoas.<PAGE><0x1F40><0x1FAE><0x1F49><0x2135>Tenho certeza de que vai\ngostar daqui se tentar!"
+      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>Entendo...<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Bem, talvez só precise\nconhecer mais pessoas.<PAGE><0x1F40><0x1FAE><0x1F49><0x2135>Se der uma chance, aposto que\nvai gostar daqui!"
     },
     {
       "id": "event_mes_data.bin!963!text:0",
       "en": "<0x1F40><0x1FAE><0x1F48><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nThese cookies are\nvery tasty.<PAGE><0x1F40><0x1FAE><0x1F49><0x2135><0x21C5>They're a little crunchy\nand a little chewy!<PAGE><0x1F41><0x1FA9><0x1F49><0x2136><0x232F><0x206E>Angelo<0x206C><0x232C>\n<0x21E8>Yeah, they're great!\nThey're from the city, huh?<PAGE>They make some great\nfood there.",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F48><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nEstes biscoitos são ótimos.<PAGE><0x1F40><0x1FAE><0x1F49><0x2135><0x21C5>São crocantes e macios!<PAGE><0x1F41><0x1FA9><0x1F49><0x2136><0x232F><0x206E>Angelo<0x206C><0x232C>\n<0x21E8>Sim, são ótimos! Vieram da\ncidade, né?<PAGE>Fazem ótimas comidas lá."
+      "pt_BR": "<0x1F40><0x1FAE><0x1F48><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nEstes biscoitos são ótimos.<PAGE><0x1F40><0x1FAE><0x1F49><0x2135><0x21C5>São crocantes e macios!<PAGE><0x1F41><0x1FA9><0x1F49><0x2136><0x232F><0x206E>Angelo<0x206C><0x232C>\n<0x21E8>Sim, são ótimos! Vieram da\ncidade, né?<PAGE>A comida de lá é uma delícia."
     },
     {
       "id": "event_mes_data.bin!963!text:1",
       "en": "<0x1F40><0x1FAE><0x1F4C><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>I wish we had another person\nto share these with.<PAGE>...<0x270A>They're too good to\nkeep just to ourselves!",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F4C><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>Queria mais alguém para\ndividir isto.<PAGE>...<0x270A>São bons demais para\nficarem só com a gente!"
+      "pt_BR": "<0x1F40><0x1FAE><0x1F4C><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>Podia ter mais alguém pra\ndividir com a gente.<PAGE>...<0x270A>São bons demais para\nficarem só com a gente!"
     },
     {
       "id": "event_mes_data.bin!963!text:2",
       "en": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nHi, <0x232A>!<0x0051><PAGE><0x1F41><0x1FA9><0x1F48><0x2136><0x232F><0x206E>Angelo<0x206C><0x232C>\nGood evening,\n<0x232A>.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nWe were just eating some\ncookies I got as a gift.<PAGE>Angelo and I both\nlike sweets, so we usually\nshare them with each other.",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nOi, <0x232A>!<0x0051><PAGE><0x1F41><0x1FA9><0x1F48><0x2136><0x232F><0x206E>Angelo<0x206C><0x232C>\nBoa noite, <0x232A>.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nEstávamos comendo biscoitos\nque ganhei de presente.<PAGE>Angelo e eu gostamos de doces,\nentão sempre os dividimos."
+      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nOi, <0x232A>!<0x0051><PAGE><0x1F41><0x1FA9><0x1F48><0x2136><0x232F><0x206E>Angelo<0x206C><0x232C>\nBoa noite, <0x232A>.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nEstávamos comendo biscoitos\nque ganhei de presente.<PAGE>Angelo e eu adoramos doces,\nentão sempre dividimos."
     },
     {
       "id": "event_mes_data.bin!963!text:3",
@@ -27120,12 +27120,12 @@
     {
       "id": "event_mes_data.bin!963!text:5",
       "en": "<0x1F41><0x1FAE><0x1F4D><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C5>Really? We have so\nmuch in common!<0x0051><PAGE><0x1F41><0x1FAE><0x1F49><0x2136>Well then, <0x232A>,\nI'll give you half of\nmy cookie.",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F4D><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C5>Sério? Temos tanto em comum!<0x0051><PAGE><0x1F41><0x1FAE><0x1F49><0x2136>Então, <0x232A>, vou dar\nmetade do meu biscoito a você."
+      "pt_BR": "<0x1F41><0x1FAE><0x1F4D><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C5>Sério? A gente tem tanto em\ncomum!<0x0051><PAGE><0x1F41><0x1FAE><0x1F49><0x2136>Então, <0x232A>, vou dar\nmetade do meu biscoito a você."
     },
     {
       "id": "event_mes_data.bin!963!text:6",
       "en": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nSweet people have sweet\ntastes, right?<0x0051><PAGE><0x1F41><0x1FAE><0x1F4D><0x2136><0x21C1>And cookies always taste\nbetter when you share them!",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nPessoas doces gostam de\ndoces, né?<0x0051><PAGE><0x1F41><0x1FAE><0x1F4D><0x2136><0x21C1>E biscoitos ficam melhores\nquando são compartilhados!"
+      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nPessoas doces gostam de\ndoces, né?<0x0051><PAGE><0x1F41><0x1FAE><0x1F4D><0x2136><0x21C1>E biscoito é mais gostoso\nquando a gente divide!"
     },
     {
       "id": "event_mes_data.bin!963!text:7",
@@ -27140,7 +27140,7 @@
     {
       "id": "event_mes_data.bin!964!text:0",
       "en": "<0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nHotels are all about\ncustomer service.<PAGE>We want our hotel to\nbe sparkling clean.<PAGE><0x1F40><0x1FB6><0x1F4B><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2211>Of course, dear.\nI'm already on it.<PAGE><0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220C>Ho, ho, ho.\nI should have known.",
-      "pt_BR": "<0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nHotéis dependem do bom\natendimento ao cliente.<PAGE>Queremos que nosso hotel\nesteja brilhando.<PAGE><0x1F40><0x1FB6><0x1F4B><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2211>Claro, querido. Já estou\ncuidando disso.<PAGE><0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220C>Ho, ho, ho. Devia ter\nimaginado."
+      "pt_BR": "<0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nNum hotel, o mais importante é\nreceber bem os hóspedes.<PAGE>Queremos que nosso hotel\nesteja brilhando.<PAGE><0x1F40><0x1FB6><0x1F4B><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2211>Claro, querido. Já estou\ncuidando disso.<PAGE><0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220C>Ho, ho, ho. Devia ter\nimaginado."
     },
     {
       "id": "event_mes_data.bin!964!text:1",
@@ -27170,12 +27170,12 @@
     {
       "id": "event_mes_data.bin!964!text:6",
       "en": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nSometimes I get carried\naway when I'm dusting.<PAGE><0x1F41><0x1FAE><0x1F49><0x2136><0x21C1>I just get so excited\nabout getting things\nclean!<PAGE><0x1F41><0x1FAE><0x1F4C><0x2136><0x224C>But I need to be careful.\nSometimes I knock things\nover and break them.",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nÀs vezes me empolgo quando\ntiro o pó.<PAGE><0x1F41><0x1FAE><0x1F49><0x2136><0x21C1>Fico tão animada limpando\nas coisas!<PAGE><0x1F41><0x1FAE><0x1F4C><0x2136><0x224C>Mas preciso ter cuidado.\nÀs vezes derrubo e quebro\ncoisas."
+      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nÀs vezes me empolgo demais\ntirando o pó.<PAGE><0x1F41><0x1FAE><0x1F49><0x2136><0x21C1>Fico tão animada limpando\nas coisas!<PAGE><0x1F41><0x1FAE><0x1F4C><0x2136><0x224C>Mas preciso ter cuidado.\nÀs vezes derrubo e quebro\ncoisas."
     },
     {
       "id": "event_mes_data.bin!964!text:7",
       "en": "<0x1F41><0x1FAE><0x1F4B><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x224B>Yes...it's fine.\nThe picture is safe.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136>Thank you for asking.\nI appreciate it.<PAGE>I have to get back\nto work now.",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F4B><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x224B>Sim... Está tudo bem.\nO quadro está inteiro.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136>Obrigada por perguntar.\nAgradeço muito.<PAGE>Preciso voltar ao trabalho."
+      "pt_BR": "<0x1F41><0x1FAE><0x1F4B><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x224B>Sim... Está tudo bem.\nO quadro não quebrou.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136>Obrigada por perguntar, de\nverdade.<PAGE>Preciso voltar ao trabalho."
     },
     {
       "id": "event_mes_data.bin!965!text:0",
@@ -27185,17 +27185,17 @@
     {
       "id": "event_mes_data.bin!965!text:1",
       "en": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C6>Sigh...<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>I accidentally broke\none of Grandpa's\nfavorite vases...<PAGE>But he didn't get\nangry with me or\nscold me...<PAGE><0x1F40><0x1FAE><0x1F4B><0x2135>In fact, he asked\nif I was OK, and made\nsure that I wasn't hurt.",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C6>*suspiro*<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Quebrei sem querer um vaso\nfavorito do vovô...<PAGE>Mas ele não ficou bravo\nnem me deu bronca...<PAGE><0x1F40><0x1FAE><0x1F4B><0x2135>Na verdade, perguntou se\neu estava bem e se não\ntinha me machucado."
+      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C6>*suspiro*<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Quebrei sem querer um dos\nvasos preferidos do vovô...<PAGE>Mas ele não ficou bravo\nnem me deu bronca...<PAGE><0x1F40><0x1FAE><0x1F4B><0x2135>Na verdade, perguntou se\neu estava bem e se não\ntinha me machucado."
     },
     {
       "id": "event_mes_data.bin!965!text:2",
       "en": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nI...\nI feel so bad about it...<PAGE>I know how much that\nvase meant to him.<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>But he was still only\nworried about me.",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nEu... Me sinto tão mal...<PAGE>Sei como aquele vaso era\nimportante para ele.<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Mas só se preocupou comigo."
+      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\nEu... estou me sentindo tão\nmal...<PAGE>Sei como aquele vaso era\nimportante para ele.<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Mas só se preocupou comigo."
     },
     {
       "id": "event_mes_data.bin!965!text:3",
       "en": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>How could I be so careless?\nI'm so mad at myself!",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>Como pude ser tão descuidada?\nEstou com raiva de mim!"
+      "pt_BR": "<0x1F40><0x1FAE><0x1F4B><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C3>Como pude ser tão descuidada?\nEstou tão brava comigo mesma!"
     },
     {
       "id": "event_mes_data.bin!965!text:4",
@@ -27220,7 +27220,7 @@
     {
       "id": "event_mes_data.bin!965!text:8",
       "en": "<0x1F40><0x1FAE><0x1F49><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C0>I'm not going to let\nthis mistake stop me!<PAGE><0x1F40><0x1FAE><0x1F4D><0x2135>You always know\nwhat to say,\n<0x232A>!<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>I don't know\nhow to thank you...",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F49><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C0>Não vou deixar este erro\nme impedir!<PAGE><0x1F40><0x1FAE><0x1F4D><0x2135>Você sempre sabe o que\ndizer, <0x232A>!<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Não sei como agradecer..."
+      "pt_BR": "<0x1F40><0x1FAE><0x1F49><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C0>Não vou deixar esse erro me\ndesanimar!<PAGE><0x1F40><0x1FAE><0x1F4D><0x2135>Você sempre sabe o que\ndizer, <0x232A>!<PAGE><0x1F40><0x1FAE><0x1F4C><0x2135>Não sei como agradecer..."
     },
     {
       "id": "event_mes_data.bin!966!text:0",
@@ -27245,12 +27245,12 @@
     {
       "id": "event_mes_data.bin!966!text:4",
       "en": "<0x1F41><0x1FB5><0x1F4B><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220F>Hmm...\nI see...<PAGE>I'm a little sad to\nsee you get married\nand move out.<PAGE><0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2212>Oh, dear.\nDon't say that.<PAGE><0x1F40><0x1FB6><0x1F49><0x2135>Daisy is going to be happily\nmarried! What's sad\nabout that?<PAGE><0x1F41><0x1FB5><0x1F4B><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nI know, but...<PAGE>she's been like a real\ngrandchild to us.",
-      "pt_BR": "<0x1F41><0x1FB5><0x1F4B><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220F>Hmm... Entendo...<PAGE>Fico um pouco triste por\nver você casar e se mudar.<PAGE><0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2212>Ah, querido. Não diga isso.<PAGE><0x1F40><0x1FB6><0x1F49><0x2135>Daisy vai ter um casamento\nfeliz! O que há de triste?<PAGE><0x1F41><0x1FB5><0x1F4B><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nEu sei, mas...<PAGE>ela foi como uma neta para\nnós."
+      "pt_BR": "<0x1F41><0x1FB5><0x1F4B><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220F>Hmm... Entendo...<PAGE>Fico um pouco triste por\nver você casar e se mudar.<PAGE><0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2212>Ah, querido. Não diga isso.<PAGE><0x1F40><0x1FB6><0x1F49><0x2135>Daisy vai ser muito feliz\ncasada! O que há de triste?<PAGE><0x1F41><0x1FB5><0x1F4B><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nEu sei, mas...<PAGE>ela foi como uma neta para\nnós."
     },
     {
       "id": "event_mes_data.bin!966!text:5",
       "en": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nGrandpa, please don't\nbe sad.<PAGE><0x1F41><0x1FAE><0x1F49><0x2136>I'm going to be\nliving really close.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136>So I can come visit\nany time!\n<0x1F41><0x1FAE><0x1F49><0x2136>Don't worry!<PAGE><0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2210>Heh, heh.\nShe's right, dear.<PAGE>It's time for her to start\nher own family here.",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nVovô, por favor, não fique\ntriste.<PAGE><0x1F41><0x1FAE><0x1F49><0x2136>Vou morar bem pertinho.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136>Posso visitar vocês quando\nquiser! <0x1F41><0x1FAE><0x1F49><0x2136>Não se preocupe!<PAGE><0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2210>He, he. Ela tem razão,\nquerido.<PAGE>É hora de ela formar a\nprópria família aqui."
+      "pt_BR": "<0x1F41><0x1FAE><0x1F48><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\nVovô, por favor, não fique\ntriste.<PAGE><0x1F41><0x1FAE><0x1F49><0x2136>Vou morar bem pertinho.<PAGE><0x1F41><0x1FAE><0x1F48><0x2136>Posso visitar vocês quando\nquiser! <0x1F41><0x1FAE><0x1F49><0x2136>Não se preocupe!<PAGE><0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\n<0x2210>He, he. Ela tem razão,\nquerido.<PAGE>Chegou a hora de ela ter a\nprópria família."
     },
     {
       "id": "event_mes_data.bin!966!text:6",
@@ -27265,12 +27265,12 @@
     {
       "id": "event_mes_data.bin!966!text:8",
       "en": "<0x1F41><0x1FAE><0x1F49><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C0>Thanks so much,\nyou two!<PAGE><0x21C1>I feel like I really belong\nhere now!",
-      "pt_BR": "<0x1F41><0x1FAE><0x1F49><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C0>Muito obrigada aos dois!<PAGE><0x21C1>Agora sinto que realmente\npertenço a este lugar!"
+      "pt_BR": "<0x1F41><0x1FAE><0x1F49><0x2136><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C0>Muito obrigada aos dois!<PAGE><0x21C1>Agora sinto que aqui é mesmo o\nmeu lar!"
     },
     {
       "id": "event_mes_data.bin!967!text:0",
       "en": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!967!text:1",
@@ -27285,7 +27285,7 @@
     {
       "id": "event_mes_data.bin!967!text:3",
       "en": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F41><0x1FB3><0x1F4A><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!967!text:4",
@@ -27310,7 +27310,7 @@
     {
       "id": "event_mes_data.bin!967!text:8",
       "en": "<0x1F40><0x1FAE><0x1F49><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C1>It's settled.<PAGE>I'm overjoyed right now.<0x270B>\n<0x1F40><0x1FAE><0x1F4D><0x2135>Thank you, <0x2391>.",
-      "pt_BR": "<0x1F40><0x1FAE><0x1F49><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C1>Resolvido.<PAGE>Estou radiante agora.<0x270B> <0x1F40><0x1FAE><0x1F4D><0x2135>\nObrigada, <0x2391>."
+      "pt_BR": "<0x1F40><0x1FAE><0x1F49><0x2135><0x232F><0x206E>Daisy<0x206C><0x232C>\n<0x21C1>Combinado.<PAGE>Estou radiante agora.<0x270B> <0x1F40><0x1FAE><0x1F4D><0x2135>\nObrigada, <0x2391>."
     },
     {
       "id": "event_mes_data.bin!967!text:9",
@@ -27320,7 +27320,7 @@
     {
       "id": "event_mes_data.bin!968!text:0",
       "en": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>???<0x206C><0x232C>\nOh, a visitor?\nHow unusual.<PAGE>I'm <0x206E>Emiko<0x206C>.\nWhat's your name?",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>???<0x206C><0x232C>\nAh, uma visita? Que incomum.<PAGE>Sou <0x206E>Emiko<0x206C>. Qual é seu nome?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>???<0x206C><0x232C>\nAh, uma visita? Que raro.<PAGE>Sou <0x206E>Emiko<0x206C>. Qual é seu nome?"
     },
     {
       "id": "event_mes_data.bin!968!text:1",
@@ -27340,27 +27340,27 @@
     {
       "id": "event_mes_data.bin!969!text:2",
       "en": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nYou often give me\ngifts and such...<PAGE>Are you a person of\ngreat wealth?",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nVocê costuma me dar\npresentes e tal...<PAGE>Você é uma pessoa de\ngrande riqueza?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nVocê costuma me trazer\npresentes...<PAGE>Você possui muitas riquezas?"
     },
     {
       "id": "event_mes_data.bin!969!text:3",
       "en": "<0x1F41><0x1FA4><0x1F48><0x2332> You bet. I'm loaded!\n No, but I like to give.",
-      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Sim. Sou rico!\n Não, mas gosto de dar."
+      "pt_BR": "<0x1F41><0x1FA4><0x1F48><0x2332> Sim. Sou rico!\n Não, mas gosto de presentear."
     },
     {
       "id": "event_mes_data.bin!969!text:4",
       "en": "<0x1F40><0x1FAF><0x1F4C><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CF>I, <0x270A>I see...<PAGE>You can get anything\nyou want in the world,\nhuh?",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F4C><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CF>Eu, <0x270A>entendo...<PAGE>Você pode ter tudo que\ndeseja no mundo, né?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F4C><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CF>Ah... <0x270A>entendo...<PAGE>Você pode ter tudo que\ndeseja no mundo, né?"
     },
     {
       "id": "event_mes_data.bin!969!text:5",
       "en": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nEvery object has a\nspirit within it.<PAGE><0x1F40><0x1FAF><0x1F4C><0x2135>When you have too many\nthings, you can't connect\nwith their spirits.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Perhaps one day,\nyou'll become a person\nwho understands this.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nTodo objeto possui um\nespírito.<PAGE><0x1F40><0x1FAF><0x1F4C><0x2135>Quando tem coisas demais,\nnão pode se conectar aos\nespíritos delas.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Talvez um dia você se\ntorne alguém que entenda\nisso."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nTodo objeto possui um\nespírito.<PAGE><0x1F40><0x1FAF><0x1F4C><0x2135>Quando se têm coisas demais, é\ndifícil sentir o espírito de\ncada uma.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Talvez um dia você se\ntorne alguém que entenda\nisso."
     },
     {
       "id": "event_mes_data.bin!969!text:6",
       "en": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nAh.<PAGE>I can see that you value\nthe spirit of each item\nyou give.<PAGE><0x1F40><0x1FAF><0x1F49><0x2135><0x21C8>Thank you.\nI'd like to know more about\nwhere these gifts come from.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nAh.<PAGE>Vejo que valoriza o espírito\nde cada item que me dá.<PAGE><0x1F40><0x1FAF><0x1F49><0x2135><0x21C8>Obrigada. Gostaria de\nsaber de onde vêm esses\npresentes."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nAh.<PAGE>Vejo que dá valor ao espírito\nde cada coisa que me traz.<PAGE><0x1F40><0x1FAF><0x1F49><0x2135><0x21C8>Obrigada. Gostaria de\nsaber de onde vêm esses\npresentes."
     },
     {
       "id": "event_mes_data.bin!969!text:7",
@@ -27375,7 +27375,7 @@
     {
       "id": "event_mes_data.bin!970!text:1",
       "en": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nI've been wondering...<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>You give off a\ngentle aura.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>What is it that\nyou do?",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nEstive pensando...<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>Você emana uma aura gentil.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Com o que você trabalha?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F48><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nEstive pensando...<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>Você tem uma aura tão serena.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Com o que você trabalha?"
     },
     {
       "id": "event_mes_data.bin!970!text:2",
@@ -27390,7 +27390,7 @@
     {
       "id": "event_mes_data.bin!970!text:4",
       "en": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C8>I see.<PAGE>Yes, that explains your\naura.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>But it must be tough to be\nresponsible for the lives of\nso many animals.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C8>Entendo.<PAGE>Sim, isso explica sua aura.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Mas deve ser difícil cuidar\nda vida de tantos animais."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C8>Entendo.<PAGE>Sim, isso explica sua aura.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Mas deve ser difícil cuidar de\ntantos seres vivos."
     },
     {
       "id": "event_mes_data.bin!970!text:5",
@@ -27400,17 +27400,17 @@
     {
       "id": "event_mes_data.bin!970!text:6",
       "en": "<0x1F40><0x1FAF><0x1F4C><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CD>I...<0x270A>see...<PAGE><0x1F40><0x1FAF><0x1F4B><0x2135>Then what you take\ncare of must feel the\nsame way about you.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F4C><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CD>Eu...<0x270A>entendo...<PAGE><0x1F40><0x1FAF><0x1F4B><0x2135>Então os que você cuida\ndevem sentir o mesmo por\nvocê."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F4C><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CD>Eu...<0x270A>entendo...<PAGE><0x1F40><0x1FAF><0x1F4B><0x2135>Então os seres de quem você\ncuida devem sentir o mesmo por\nvocê."
     },
     {
       "id": "event_mes_data.bin!970!text:7",
       "en": "<0x1F40><0x1FAF><0x1F4A><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CF>Perhaps you should take\na more caring attitude.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>The things you raise can\nsense your spirit, you know.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F4A><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CF>Talvez deva ter uma\natitude mais carinhosa.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Os seres que cria podem\nsentir seu espírito, sabe?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F4A><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CF>Talvez deva tratá-los com mais\ncarinho.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Os seres de quem cuida sentem\nseu espírito, sabia?"
     },
     {
       "id": "event_mes_data.bin!970!text:8",
       "en": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CE>I see.\nThat is a positive attitude.<PAGE>Your animals are lucky to\nhave an owner like you.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CE>Entendo. É uma atitude\npositiva.<PAGE>Seus animais têm sorte de\nter um dono como você."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CE>Entendo. É uma bela maneira de\npensar.<PAGE>Seus animais têm sorte de\nter um dono como você."
     },
     {
       "id": "event_mes_data.bin!970!text:9",
@@ -27455,7 +27455,7 @@
     {
       "id": "event_mes_data.bin!971!text:7",
       "en": "<0x1F41><0x1FAF><0x1F49><0x2136><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C9>Thank you.<PAGE>I will have to explore\nthis more soon.",
-      "pt_BR": "<0x1F41><0x1FAF><0x1F49><0x2136><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C9>Obrigada.<PAGE>Tenho de explorar mais\nisto em breve."
+      "pt_BR": "<0x1F41><0x1FAF><0x1F49><0x2136><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C9>Obrigada.<PAGE>Quero conhecer melhor este\nlugar em breve."
     },
     {
       "id": "event_mes_data.bin!971!text:8",
@@ -27475,12 +27475,12 @@
     {
       "id": "event_mes_data.bin!972!text:1",
       "en": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C9>You really are\nfull of surprises.<PAGE><0x1F40><0x1FAF><0x1F4D><0x2135>But I was also thinking...<0x270A>\nof how much I cherish your\nspirit and your company.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C9>Você é mesmo cheio de\nsurpresas.<PAGE><0x1F40><0x1FAF><0x1F4D><0x2135>Mas também pensava...<0x270A> no\nquanto valorizo seu\nespírito e sua companhia."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C9>Você sempre me surpreende.<PAGE><0x1F40><0x1FAF><0x1F4D><0x2135>Mas eu também vinha\npensando...<0x270A> no quanto sua\npresença significa para mim."
     },
     {
       "id": "event_mes_data.bin!972!text:2",
       "en": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C8>Yes.\nI accept your proposal.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Next is a wedding.\nI will prepare the ceremony.\nLet's see...<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>I think a week's time\nwould be perfect.\nIs that acceptable to you?",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C8>Sim. Aceito seu pedido.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Agora vem o casamento. Vou\npreparar a cerimônia.\nVejamos...<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>Acho que uma semana seria\nperfeito. Está de acordo?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21C8>Sim. Aceito seu pedido.<PAGE><0x1F40><0x1FAF><0x1F48><0x2135>Agora devemos nos preparar\npara o casamento. Vou preparar\na cerimônia. Vejamos...<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>Creio que uma semana seja\nsuficiente. Está de acordo?"
     },
     {
       "id": "event_mes_data.bin!972!text:3",
@@ -27510,7 +27510,7 @@
     {
       "id": "event_mes_data.bin!973!text:4",
       "en": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CE>My love for you came as\nsuch a surprise in my life.",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CE>Meu amor por você foi uma\ngrande surpresa em minha\nvida."
+      "pt_BR": "<0x1F40><0x1FAF><0x1F49><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\n<0x21CE>Nunca imaginei que me\napaixonaria por você."
     },
     {
       "id": "event_mes_data.bin!973!text:5",
@@ -27530,7 +27530,7 @@
     {
       "id": "event_mes_data.bin!973!text:8",
       "en": "<0x1F40><0x1FAF><0x1F4D><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nOur new life\nbegins here today.<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>By the way, I heard that\nspouses often call each\nother by nicknames.<PAGE>Should we partake\nin this tradition?<PAGE><0x270A><0x1F40><0x1FAF><0x1F4D><0x2135>What would you like me\nto call you?",
-      "pt_BR": "<0x1F40><0x1FAF><0x1F4D><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nNossa nova vida começa\naqui hoje.<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>Aliás, ouvi dizer que\ncônjuges costumam se chamar\npor apelidos.<PAGE>Devemos seguir essa\ntradição?<PAGE><0x270A><0x1F40><0x1FAF><0x1F4D><0x2135>Como gostaria que eu\nchamasse você?"
+      "pt_BR": "<0x1F40><0x1FAF><0x1F4D><0x2135><0x232F><0x206E>Emiko<0x206C><0x232C>\nNossa nova vida começa\naqui hoje.<PAGE><0x1F40><0x1FAF><0x1F49><0x2135>Aliás, ouvi dizer que marido e\nmulher costumam usar apelidos\ncarinhosos.<PAGE>Devemos seguir essa\ntradição?<PAGE><0x270A><0x1F40><0x1FAF><0x1F4D><0x2135>Como gostaria que eu\nchamasse você?"
     },
     {
       "id": "event_mes_data.bin!973!text:9",
@@ -27570,7 +27570,7 @@
     {
       "id": "event_mes_data.bin!974!text:3",
       "en": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nHello there,\nClaire and Nellie.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Oh, Claire.\nThank you for the\ncake the other day.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135><0x21A9>It was very tasty.<PAGE><0x1F41><0x1FBA><0x1F49><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\n<0x2224>You're welcome, dear.<PAGE>I'm glad you liked it.\nI'll have to bring\nyou some more.<PAGE><0x1F44><0x1F40><0x1FC1><0x1F49><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\n<0x2230>Oh, it's always so good.\nBring me some too.<PAGE><0x1F41><0x1FBA><0x1F49><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\nSure thing.<PAGE><0x1F40><0x1FC1><0x1F48><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\nWell, take care,\nSherry.<PAGE><0x1F41><0x1FBA><0x1F48><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\nGoodbye.<PAGE><0x1F44><0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nYes, I'll see you\ntwo later.",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nOlá, Claire e Nellie.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Ah, Claire. Obrigada pelo\nbolo do outro dia.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135><0x21A9>Estava uma delícia.<PAGE><0x1F41><0x1FBA><0x1F49><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\n<0x2224>De nada, querida.<PAGE>Que bom que gostou. Vou\ntrazer mais para você.<PAGE><0x1F44><0x1F40><0x1FC1><0x1F49><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\n<0x2230>Ah, é sempre tão gostoso.\nTraga um pouco para mim.<PAGE><0x1F41><0x1FBA><0x1F49><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\nPode deixar.<PAGE><0x1F40><0x1FC1><0x1F48><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\nBem, cuide-se, Sherry.<PAGE><0x1F41><0x1FBA><0x1F48><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\nAdeus.<PAGE><0x1F44><0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nSim, até mais."
+      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nOlá, Claire e Nellie.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Ah, Claire. Obrigada pelo\nbolo do outro dia.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135><0x21A9>Estava uma delícia.<PAGE><0x1F41><0x1FBA><0x1F49><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\n<0x2224>De nada, querida.<PAGE>Que bom que gostou. Vou\ntrazer mais para você.<PAGE><0x1F44><0x1F40><0x1FC1><0x1F49><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\n<0x2230>Ah, o seu bolo é sempre uma\ndelícia. Traga um pouco para\nmim.<PAGE><0x1F41><0x1FBA><0x1F49><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\nPode deixar.<PAGE><0x1F40><0x1FC1><0x1F48><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\nBem, cuide-se, Sherry.<PAGE><0x1F41><0x1FBA><0x1F48><0x2136><0x232F><0x206E>Claire<0x206C><0x232C>\nAdeus.<PAGE><0x1F44><0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nSim, até mais."
     },
     {
       "id": "event_mes_data.bin!974!text:4",
@@ -27580,7 +27580,7 @@
     {
       "id": "event_mes_data.bin!974!text:5",
       "en": "<0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\nSee, dear?<PAGE>Just as I said,\nIt's Sherry.<PAGE><0x1F41><0x1FB5><0x1F49><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220C>Ho ho ho.<PAGE>Your eyes are sharper than\nmine. I couldn't tell!",
-      "pt_BR": "<0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\nEstá vendo, querido?<PAGE>Como eu disse, é Sherry.<PAGE><0x1F41><0x1FB5><0x1F49><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220C>Ho ho ho.<PAGE>Seus olhos são melhores que\nos meus. Não consegui ver!"
+      "pt_BR": "<0x1F40><0x1FB6><0x1F48><0x2135><0x232F><0x206E>Ethel<0x206C><0x232C>\nEstá vendo, querido?<PAGE>Como eu disse, é Sherry.<PAGE><0x1F41><0x1FB5><0x1F49><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\n<0x220C>Ho ho ho.<PAGE>Você enxerga melhor do que eu.\nNem consegui ver!"
     },
     {
       "id": "event_mes_data.bin!974!text:6",
@@ -27625,7 +27625,7 @@
     {
       "id": "event_mes_data.bin!974!text:14",
       "en": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21A8>I've been here for a while.<PAGE>You'll know everybody\nsoon enough.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Everybody here is very\nnice. I'm sure you'll get\nalong with everyone.<PAGE><0x1F40><0x1FAB><0x1F4C><0x2135>...<0x21AD>Oh, I'm sorry.\nI didn't mean to keep you.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>You have lots of\nwork to do, don't you?<PAGE>When you have free time,\nlet's chat again.\nGoodbye for now.",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21A8>Estou aqui há um tempo.<PAGE>Logo vai conhecer todos.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Todos aqui são muito legais.\nSei que vai se dar bem\ncom eles.<PAGE><0x1F40><0x1FAB><0x1F4C><0x2135>...<0x21AD>Ah, desculpe. Não queria\ntomar seu tempo.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Tem muito trabalho para\nfazer, né?<PAGE>Quando tiver tempo livre,\nvamos conversar de novo.\nAté mais."
+      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21A8>Estou aqui há um tempo.<PAGE>Logo vai conhecer todos.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>O pessoal daqui é muito\ngentil. Tenho certeza de que\nvai se dar bem com todos.<PAGE><0x1F40><0x1FAB><0x1F4C><0x2135>...<0x21AD>Ah, desculpe. Não queria\ntomar seu tempo.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Tem muito trabalho para\nfazer, né?<PAGE>Quando tiver tempo livre,\nvamos conversar de novo.\nAté mais."
     },
     {
       "id": "event_mes_data.bin!975!text:0",
@@ -27640,12 +27640,12 @@
     {
       "id": "event_mes_data.bin!975!text:2",
       "en": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nOh, I'm just relaxing.<PAGE>I finally finished doing\nall of my chores.\nIt takes a while.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135><0x21A8>Do you want to stay here\nwith me for a minute,\n<0x232A>?",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nAh, só estou relaxando.<PAGE>Finalmente terminei todas\nas tarefas. Demora um pouco.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135><0x21A8>Quer ficar aqui comigo um\npouquinho, <0x232A>?"
+      "pt_BR": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nAh, só estou relaxando.<PAGE>Finalmente terminei as tarefas\nde casa. Dá um pouco de\ntrabalho.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135><0x21A8>Quer ficar aqui comigo um\npouquinho, <0x232A>?"
     },
     {
       "id": "event_mes_data.bin!975!text:3",
       "en": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x232A>, you're\na farm owner, right?<PAGE>I think that's a fantastic\njob to have.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135>Some day I'll be buying\nyour milk and vegetables\nat the bazaar.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>I hope that you'll\ngive me a discount.",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x232A>, você tem uma\nfazenda, né?<PAGE>Acho um trabalho fantástico.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135>Um dia vou comprar seu\nleite e seus vegetais no\nbazar.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Espero que me dê um\ndesconto."
+      "pt_BR": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x232A>, você tem uma\nfazenda, né?<PAGE>Acho um trabalho fantástico.<PAGE><0x1F40><0x1FAB><0x1F49><0x2135>Um dia vou comprar seu\nleite e seus legumes no\nbazar.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Espero que me dê um\ndesconto."
     },
     {
       "id": "event_mes_data.bin!975!text:4",
@@ -27665,7 +27665,7 @@
     {
       "id": "event_mes_data.bin!976!text:0",
       "en": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\n<0x2207>Hey, uh...<PAGE>You know how much I\nappreciate everything you\ndo, right, Sherry?<PAGE><0x1F41><0x1FAB><0x1F48><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nWhat's gotten into you?\nAre you OK?<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWell, I'm always having\nyou take care of the<PAGE>chores, is all.<PAGE><0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21A8>You're worried about\nthat? You're the mayor!<PAGE>You have a whole\ntown to look after!<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\n<0x225A>Well, yes, but...\numm...",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\n<0x2207>Ei, hum...<PAGE>Sabe o quanto agradeço\npor tudo que faz, né,\nSherry?<PAGE><0x1F41><0x1FAB><0x1F48><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nO que deu em você?\nEstá bem?<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nBem, sempre deixo você\ncuidar das<PAGE>tarefas de casa, só isso.<PAGE><0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21A8>Está preocupado com isso?\nVocê é o prefeito!<PAGE>Tem uma vila inteira para\ncuidar!<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\n<0x225A>Bem, sim, mas... hum..."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\n<0x2207>Ei, hum...<PAGE>Você sabe como sou grato por\ntudo que faz, né, Sherry?<PAGE><0x1F41><0x1FAB><0x1F48><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nO que deu em você?\nEstá bem?<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nBem, sempre deixo você\ncuidar das<PAGE>tarefas de casa, só isso.<PAGE><0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21A8>Está preocupado com isso?\nVocê é o prefeito!<PAGE>Tem uma vila inteira para\ncuidar!<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\n<0x225A>Bem, sim, mas... hum..."
     },
     {
       "id": "event_mes_data.bin!976!text:1",
@@ -27695,12 +27695,12 @@
     {
       "id": "event_mes_data.bin!976!text:6",
       "en": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nSherry's mom passed away\nsoon after Sherry was born.<PAGE>Since then, I've\nbeen raising her alone.<PAGE>I'm no good at chores,\nso Sherry naturally\ntook them over.<PAGE>But I feel terrible that\nshe's spent so much time\ndoing chores.<PAGE>I feel like I never gave her\nthe free time to be a\nnormal young woman.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nA mãe de Sherry faleceu\npouco depois de ela nascer.<PAGE>Desde então, crio ela\nsozinho.<PAGE>Não sou bom nas tarefas,\ne Sherry acabou assumindo.<PAGE>Mas me sinto mal por ela\npassar tanto tempo fazendo\nas tarefas.<PAGE>Sinto que nunca dei tempo\nlivre para ela ser uma\njovem normal."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nA mãe de Sherry faleceu\npouco depois de ela nascer.<PAGE>Criei minha filha sozinho\ndesde então.<PAGE>Não levo jeito com as tarefas\nde casa, e Sherry acabou\ncuidando de tudo.<PAGE>Mas me sinto mal por ela\npassar tanto tempo fazendo\nas tarefas.<PAGE>Acho que nunca deixei que\naproveitasse a juventude como\nas outras moças."
     },
     {
       "id": "event_mes_data.bin!976!text:7",
       "en": "<0x1F40><0x1FAB><0x1F4B><0x2135><0x232F><0x206E>Sherry <0x206C><0x232C>\n<0x21AF>You don't have to\nworry about that.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>I don't mind at all.<PAGE>Besides, when I'm married,\nI'll have to do my share of\nthe chores.",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F4B><0x2135><0x232F><0x206E>Sherry <0x206C><0x232C>\n<0x21AF>Não precisa se preocupar\ncom isso.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Não me importo.<PAGE>Além disso, quando me\ncasar, terei de fazer minha\nparte das tarefas."
+      "pt_BR": "<0x1F40><0x1FAB><0x1F4B><0x2135><0x232F><0x206E>Sherry <0x206C><0x232C>\n<0x21AF>Não precisa se preocupar\ncom isso.<PAGE><0x1F40><0x1FAB><0x1F48><0x2135>Não me importo.<PAGE>E, quando eu me casar, vou ter\nque ajudar nas tarefas de casa\nmesmo."
     },
     {
       "id": "event_mes_data.bin!976!text:8",
@@ -27725,7 +27725,7 @@
     {
       "id": "event_mes_data.bin!977!text:1",
       "en": "<0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AF>You're really hard to catch\nup to, <0x232A>.",
-      "pt_BR": "<0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AF>É mesmo difícil alcançar\nvocê, <0x232A>."
+      "pt_BR": "<0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AF>Foi difícil te alcançar,\n<0x232A>."
     },
     {
       "id": "event_mes_data.bin!977!text:2",
@@ -27745,17 +27745,17 @@
     {
       "id": "event_mes_data.bin!977!text:5",
       "en": "<0x1F41><0x1FAB><0x1F4B><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AD>Oh my...\nHow do I say this...?<PAGE><0x1F41><0x1FAB><0x1F4C><0x2136>No, try hard, Sherry!\nYou can do it!",
-      "pt_BR": "<0x1F41><0x1FAB><0x1F4B><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AD>Nossa... Como vou dizer\nisso...?<PAGE><0x1F41><0x1FAB><0x1F4C><0x2136>Não, se esforce, Sherry!\nVocê consegue!"
+      "pt_BR": "<0x1F41><0x1FAB><0x1F4B><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AD>Nossa... Como vou dizer\nisso...?<PAGE><0x1F41><0x1FAB><0x1F4C><0x2136>Vamos, Sherry! Você consegue!"
     },
     {
       "id": "event_mes_data.bin!977!text:6",
       "en": "<0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nUm...\nIt's about my father.<PAGE>He really can't do\nany chores at all.<PAGE><0x1F41><0x1FAB><0x1F48><0x2136>So now I'm wondering...\nThis is theoretical...<PAGE>If I get married, is\nhe going to be OK?",
-      "pt_BR": "<0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nHum... É sobre meu pai.<PAGE>Ele não sabe fazer nenhuma\ntarefa de casa.<PAGE><0x1F41><0x1FAB><0x1F48><0x2136>Então me pergunto...\nÉ só uma hipótese...<PAGE>Se eu me casar, será que\nele ficará bem?"
+      "pt_BR": "<0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nHum... É sobre meu pai.<PAGE>Ele não sabe fazer nenhuma\ntarefa de casa.<PAGE><0x1F41><0x1FAB><0x1F48><0x2136>Então fico pensando... É só\numa suposição...<PAGE>Se eu me casar, será que\nele ficará bem?"
     },
     {
       "id": "event_mes_data.bin!977!text:7",
       "en": "<0x1F41><0x1FAB><0x1F4D><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AA>I'm just wondering.<PAGE><0x1F41><0x1FAB><0x1F48><0x2136>What do you think,\n<0x232A>?",
-      "pt_BR": "<0x1F41><0x1FAB><0x1F4D><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AA>Só estou me perguntando.<PAGE><0x1F41><0x1FAB><0x1F48><0x2136>O que acha, <0x232A>?"
+      "pt_BR": "<0x1F41><0x1FAB><0x1F4D><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AA>É só uma coisa que fiquei\npensando.<PAGE><0x1F41><0x1FAB><0x1F48><0x2136>O que acha, <0x232A>?"
     },
     {
       "id": "event_mes_data.bin!977!text:8",
@@ -27770,7 +27770,7 @@
     {
       "id": "event_mes_data.bin!977!text:10",
       "en": "<0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nYes, you're right!<PAGE>He's a grown man,\nso he'll be OK.<PAGE><0x1F41><0x1FAB><0x1F4D><0x2136>Yes...he'll be fine.\n<0x21A9>I feel better now.<0x206D><0x0052><0x206C>",
-      "pt_BR": "<0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nSim, tem razão!<PAGE>Ele é um homem adulto,\nentão ficará bem.<PAGE><0x1F41><0x1FAB><0x1F4D><0x2136>Sim... Ele ficará bem. <0x21A9>\nJá me sinto melhor.<0x206D><0x0052><0x206C>"
+      "pt_BR": "<0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nSim, tem razão!<PAGE>Ele já é adulto, vai se virar.<PAGE><0x1F41><0x1FAB><0x1F4D><0x2136>Sim... Ele ficará bem. <0x21A9>\nJá me sinto melhor.<0x206D><0x0052><0x206C>"
     },
     {
       "id": "event_mes_data.bin!977!text:11",
@@ -27785,7 +27785,7 @@
     {
       "id": "event_mes_data.bin!978!text:1",
       "en": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x223C>Um...I'm...\nI'm really happy...<PAGE>I've been drawn to you\nsince the first day\nI met you, <0x232A>.",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x223C>Hum... Estou... Muito feliz...<PAGE>Sinto algo por você desde\no primeiro dia em que nos\nconhecemos, <0x232A>."
+      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x223C>Hum... Estou... Muito feliz...<PAGE>Tenho sentimentos por você\ndesde o dia em que te conheci,\n<0x232A>."
     },
     {
       "id": "event_mes_data.bin!978!text:2",
@@ -27815,12 +27815,12 @@
     {
       "id": "event_mes_data.bin!978!text:7",
       "en": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nUm...er...uh...\nHmmm...<PAGE><0x1F41><0x1FA8><0x1F48><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\nGive up, mayor.<PAGE>If you fight it, \nshe may elope and\nleave town, you know...",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nHum... Er... Ah... Hmmm...<PAGE><0x1F41><0x1FA8><0x1F48><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\nDesista, prefeito.<PAGE>Se resistir, ela pode\nfugir para casar e deixar\na vila..."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nHum... Er... Ah... Hmmm...<PAGE><0x1F41><0x1FA8><0x1F48><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\nDesista, prefeito.<PAGE>Se continuar assim, ela pode\nfugir da vila pra se casar..."
     },
     {
       "id": "event_mes_data.bin!978!text:8",
       "en": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nEl...Elope...?<PAGE><0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AD>Uh...yes.\nWe just might do that.<PAGE><0x1F45><0x1F41><0x1FA8><0x1F49><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\nSee? There's no\nuse fighting it.<PAGE><0x232A> is a\ngreat guy anyway.<PAGE>And his farm is nearby,\nso you can visit often.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nFu... Fugir...?<PAGE><0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AD>Hum... Sim. Talvez façamos\nisso mesmo.<PAGE><0x1F45><0x1F41><0x1FA8><0x1F49><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\nViu? Não adianta resistir.<PAGE>Além disso, <0x232A> é um\nótimo rapaz.<PAGE>E a fazenda é pertinho.\nPode visitar com frequência."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nFu... Fugir...?<PAGE><0x1F41><0x1FAB><0x1F4C><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\n<0x21AD>Hum... Sim. Talvez façamos\nisso mesmo.<PAGE><0x1F45><0x1F41><0x1FA8><0x1F49><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\nViu? Não adianta ficar contra.<PAGE>Além disso, <0x232A> é um\nótimo rapaz.<PAGE>E a fazenda é pertinho.\nPode visitar com frequência."
     },
     {
       "id": "event_mes_data.bin!978!text:9",
@@ -27830,12 +27830,12 @@
     {
       "id": "event_mes_data.bin!978!text:10",
       "en": "<0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nThank you, Father.\nThank you, Lloyd.<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWhen is the\nceremony<0x0008><PAGE><0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nWe were thinking\na week from now.<PAGE><0x1F40><0x1FB3><0x1F49><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nOK. Well, we're going to\ndo this right, then!<PAGE><0x1F45><0x1F41><0x1FA8><0x1F49><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\n<0x21E0>You'd better treat Sherry\nright, <0x232A>.<PAGE>Otherwise, you'll have\nto deal with Felix.",
-      "pt_BR": "<0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nObrigada, papai.\nObrigado, Lloyd.<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nQuando será a cerimônia<0x0008><PAGE><0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nPensávamos daqui a uma\nsemana.<PAGE><0x1F40><0x1FB3><0x1F49><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nCerto. Vamos fazer isso\ndireito, então!<PAGE><0x1F45><0x1F41><0x1FA8><0x1F49><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\n<0x21E0>Trate bem a Sherry, <0x232A>.<PAGE>Senão, terá de lidar com\nFelix."
+      "pt_BR": "<0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nObrigada, papai. Obrigada,\nLloyd.<PAGE><0x1F40><0x1FB3><0x1F4B><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nQuando será a cerimônia?<0x0008><PAGE><0x1F41><0x1FAB><0x1F49><0x2136><0x232F><0x206E>Sherry<0x206C><0x232C>\nPensávamos daqui a uma\nsemana.<PAGE><0x1F40><0x1FB3><0x1F49><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nCerto. Vamos fazer isso\ndireito, então!<PAGE><0x1F45><0x1F41><0x1FA8><0x1F49><0x2136><0x232F><0x206E>Lloyd<0x206C><0x232C>\n<0x21E0>Trate bem a Sherry, <0x232A>.<PAGE>Senão, terá de lidar com\nFelix."
     },
     {
       "id": "event_mes_data.bin!979!text:0",
       "en": "<0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>In place of the mayor, I,\nStuart will be handling\nthe proceedings.",
-      "pt_BR": "<0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>No lugar do prefeito, eu,\nStuart, conduzirei a\ncerimônia."
+      "pt_BR": "<0x1F41><0x1FB5><0x1F48><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Hoje, eu, Stuart, terei a\nhonra de celebrar o casamento\nno lugar do prefeito."
     },
     {
       "id": "event_mes_data.bin!979!text:1",
@@ -27850,7 +27850,7 @@
     {
       "id": "event_mes_data.bin!979!text:3",
       "en": "<0x1F41><0x1FB5><0x1F4A><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F41><0x1FB5><0x1F4A><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F41><0x1FB5><0x1F4A><0x2136><0x232F><0x206E>Stuart<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!979!text:4",
@@ -27895,12 +27895,12 @@
     {
       "id": "event_mes_data.bin!980!text:2",
       "en": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21DC>Dang, Sherry...\nI mean, it's true.<PAGE>But you don't have\nto be so blunt\nabout it.",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21DC>Poxa, Sherry... É verdade,\nmas...<PAGE>Não precisa falar tão na\ncara."
+      "pt_BR": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21DC>Poxa, Sherry... É verdade,\nmas...<PAGE>Não precisava falar assim na\ncara."
     },
     {
       "id": "event_mes_data.bin!980!text:3",
       "en": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nI was working at the café\nwhen a cat wandered in.<PAGE>I tried to get him to come\nto me, but he just ran from\nme no matter what I did.<PAGE><0x1F40><0x1FA7><0x1F4C><0x2135>Then Marian calls him,\nand the cat practically\njumps right into her arms!<PAGE><0x1F40><0x1FA7><0x1F4A><0x2135>And I was being so nice!\nWhat gives?<PAGE><0x1F40><0x1FA7><0x1F48><0x2135><0x232A>,\ndo you like cats?",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nEstava no café trabalhando\nquando entrou um gato.<PAGE>Tentei chamar o gato, mas\nele fugia de mim, não\nimporta o que eu fizesse.<PAGE><0x1F40><0x1FA7><0x1F4C><0x2135>Aí Marian chamou e o gato\nquase pulou nos braços\ndela!<PAGE><0x1F40><0x1FA7><0x1F4A><0x2135>E eu estava sendo tão legal!\nPor quê?<PAGE><0x1F40><0x1FA7><0x1F48><0x2135><0x232A>, gosta de gatos?"
+      "pt_BR": "<0x1F40><0x1FA7><0x1F48><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nEstava no café trabalhando\nquando entrou um gato.<PAGE>Tentei chamar o gato, mas\nele fugia de mim, não\nimporta o que eu fizesse.<PAGE><0x1F40><0x1FA7><0x1F4C><0x2135>Aí Marian chamou e o gato\nquase pulou nos braços\ndela!<PAGE><0x1F40><0x1FA7><0x1F4A><0x2135>E eu estava tratando ele tão\nbem! Por quê?<PAGE><0x1F40><0x1FA7><0x1F48><0x2135><0x232A>, gosta de gatos?"
     },
     {
       "id": "event_mes_data.bin!980!text:4",
@@ -27920,7 +27920,7 @@
     {
       "id": "event_mes_data.bin!980!text:7",
       "en": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nThat makes me kinda sad,\n<0x232A>.<PAGE>You don't know the\ntrue cuteness of\nkitty cats.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x21D8>It's not just looks!\nThey act all cute and stuff\ntoo, you know!",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIsso me deixa meio triste,\n<0x232A>.<PAGE>Você não conhece a verdadeira\nfofura dos gatinhos.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x21D8>Não é só aparência! O jeito\ndeles também é fofo, sabe?"
+      "pt_BR": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nIsso me deixa meio triste,\n<0x232A>.<PAGE>Você não sabe como os gatinhos\nsão fofos!<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x21D8>Não é só a aparência! Até o\njeitinho deles é fofo, sabe?"
     },
     {
       "id": "event_mes_data.bin!981!text:0",
@@ -27930,12 +27930,12 @@
     {
       "id": "event_mes_data.bin!981!text:1",
       "en": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nI'm gonna give Kevin a\ncool bug to pull pranks.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x21D9>Uh, never mind.\nYou didn't hear that.",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nVou dar um inseto legal\npara Kevin fazer travessuras.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x21D9>Ah, esquece. Você não ouviu."
+      "pt_BR": "<0x1F40><0x1FA7><0x1F4C><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nVou dar um inseto legal\npara Kevin fazer travessuras.<PAGE><0x1F40><0x1FA7><0x1F49><0x2135><0x21D9>Ah, esquece. Não ouviu nada."
     },
     {
       "id": "event_mes_data.bin!981!text:2",
       "en": "<0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nI'm friends with Kevin.\nWe hang out together.<PAGE>It's like he's my younger\nbrother. It's cool!<PAGE><0x1F40><0x1FA7><0x1F48><0x2135>I used to play with my\nolder brother a lot, so\nI guess this is how he felt.",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nSou amigo do Kevin. A gente\nanda junto.<PAGE>É como se fosse meu irmão\nmais novo. É legal!<PAGE><0x1F40><0x1FA7><0x1F48><0x2135>Brincava muito com meu\nirmão mais velho. Deve ser\nassim que ele se sentia."
+      "pt_BR": "<0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\nSou amigo do Kevin. A gente\nanda junto.<PAGE>Ele é tipo um irmãozinho pra\nmim. É legal!<PAGE><0x1F40><0x1FA7><0x1F48><0x2135>Brincava muito com meu\nirmão mais velho. Deve ser\nassim que ele se sentia."
     },
     {
       "id": "event_mes_data.bin!981!text:3",
@@ -27950,7 +27950,7 @@
     {
       "id": "event_mes_data.bin!981!text:5",
       "en": "<0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21DF>You'll help? Really? Wow!<PAGE>Find a good gross one with\nbig eyes. Or lots of legs!\nThose are the best!",
-      "pt_BR": "<0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21DF>Vai ajudar? Sério? Uau!<PAGE>Ache um bem nojento com\nolhos enormes. Ou muitas\npernas! São os melhores!"
+      "pt_BR": "<0x1F40><0x1FA7><0x1F49><0x2135><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21DF>Vai ajudar? Sério? Boa!<PAGE>Ache um bem nojento com\nolhos enormes. Ou muitas\npernas! São os melhores!"
     },
     {
       "id": "event_mes_data.bin!981!text:6",
@@ -27970,7 +27970,7 @@
     {
       "id": "event_mes_data.bin!982!text:1",
       "en": "<0x1F41><0x1FB8><0x1F48><0x2136><0x232F><0x206E>Marian<0x206C><0x232C>\nLet me try a little.\n<0x1F41><0x1FB8><0x1F49><0x2136><0x221E>Hey! Not bad.<0x0051><PAGE><0x1F40><0x1FC2><0x1F49><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\n<0x2219>Oh my.<0x0051>\nI must be a good teacher.<PAGE><0x1F41><0x1FA7><0x1F49><0x2136><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21D9>Well, I think\nit's mostly my skills!",
-      "pt_BR": "<0x1F41><0x1FB8><0x1F48><0x2136><0x232F><0x206E>Marian<0x206C><0x232C>\nDeixe-me provar um pouco.\n<0x1F41><0x1FB8><0x1F49><0x2136><0x221E>Ei! Nada mal.<0x0051><PAGE><0x1F40><0x1FC2><0x1F49><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\n<0x2219>Nossa.<0x0051> Devo ser uma boa\nprofessora.<PAGE><0x1F41><0x1FA7><0x1F49><0x2136><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21D9>Bem, acho que é mais meu\ntalento!"
+      "pt_BR": "<0x1F41><0x1FB8><0x1F48><0x2136><0x232F><0x206E>Marian<0x206C><0x232C>\nDeixe-me provar um pouco.\n<0x1F41><0x1FB8><0x1F49><0x2136><0x221E>Ei! Nada mal.<0x0051><PAGE><0x1F40><0x1FC2><0x1F49><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\n<0x2219>Nossa!<0x0051> Devo ensinar muito\nbem.<PAGE><0x1F41><0x1FA7><0x1F49><0x2136><0x232F><0x206E>Dirk<0x206C><0x232C>\n<0x21D9>Bem, acho que é mais meu\ntalento!"
     },
     {
       "id": "event_mes_data.bin!982!text:2",
@@ -28115,7 +28115,7 @@
     {
       "id": "event_mes_data.bin!985!text:0",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!985!text:1",
@@ -28130,7 +28130,7 @@
     {
       "id": "event_mes_data.bin!985!text:3",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!985!text:4",
@@ -28370,7 +28370,7 @@
     {
       "id": "event_mes_data.bin!991!text:0",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!991!text:1",
@@ -28385,7 +28385,7 @@
     {
       "id": "event_mes_data.bin!991!text:3",
       "en": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!991!text:4",
@@ -28620,7 +28620,7 @@
     {
       "id": "event_mes_data.bin!997!text:0",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nI'm glad to be with you\nall on this beautiful day.<PAGE>As the mayor, I,\nFelix, have the honor of\npresiding over this wedding.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ um prazer reunir todos\nvocês neste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nQue alegria ter todos aqui\nneste belo dia.<PAGE>Como prefeito, eu, Felix,\ntenho a honra de celebrar\neste casamento."
     },
     {
       "id": "event_mes_data.bin!997!text:1",
@@ -28635,7 +28635,7 @@
     {
       "id": "event_mes_data.bin!997!text:3",
       "en": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWonderful!<PAGE>I now pronounce you\nhusband and wife!!!",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu agora os declaro marido\ne mulher!!!"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nMaravilhoso!<PAGE>Eu os declaro marido e\nmulher!!!"
     },
     {
       "id": "event_mes_data.bin!997!text:4",
