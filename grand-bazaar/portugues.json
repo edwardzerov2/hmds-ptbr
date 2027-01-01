@@ -23665,7 +23665,7 @@
     {
       "id": "event_mes_data.bin!494!text:4",
       "en": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nYou can use this area\nto grow crops.<PAGE>It's indoors, so you don't\nhave to worry about weather.<PAGE>You can't use <0x206D>fertilizer<0x206C>\nin the basement, though.<PAGE><0x1F40><0x1FB9><0x1F49><0x2135>You can adjust the season\nsettings by using the\n<0x206D>sun machine<0x206C>.",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nPode usar esta área\npara cultivar plantas.<PAGE>É coberto, então não precisa\nse preocupar com o tempo.<PAGE>Porém, não pode usar\n<0x206D>fertilizante<0x206C> no porão.<PAGE><0x1F40><0x1FB9><0x1F49><0x2135>Pode escolher a estação\nusando a <0x206D>máquina solar<0x206C>."
+      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nPode usar esta área\npara cultivar plantas.<PAGE>É coberto, então não precisa\nse preocupar com o tempo.<PAGE>Porém, não pode usar\n<0x206D>adubo<0x206C> no porão.<PAGE><0x1F40><0x1FB9><0x1F49><0x2135>Pode escolher a estação\nusando a <0x206D>máquina solar<0x206C>."
     },
     {
       "id": "event_mes_data.bin!494!text:5",
@@ -23760,7 +23760,7 @@
     {
       "id": "event_mes_data.bin!496!text:9",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nAnd this is some <0x206D>fertilizer<0x206C>\nfor you to use.<PAGE>Spread it on your crops\n<0x206D>while they're growing<0x206C>\nto raise their quality.",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nE isto é um pouco de\n<0x206D>fertilizante<0x206C> para usar.<PAGE>Passe nas plantas\n<0x206D>enquanto estiverem crescendo<0x206C>\npara melhorar a qualidade."
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nE isto é um pouco de\n<0x206D>adubo<0x206C> para usar.<PAGE>Passe nas plantas\n<0x206D>enquanto estiverem crescendo<0x206C>\npara melhorar a qualidade."
     },
     {
       "id": "event_mes_data.bin!496!text:10",
@@ -23875,7 +23875,7 @@
     {
       "id": "event_mes_data.bin!496!text:32",
       "en": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nIt's best to water your\ncrops early in the morning.<PAGE>That way, by the evening,\nyour crops will be dry\nagain!<PAGE>Then you can water the crops\na second time, and they'll\ngrow even faster!<PAGE><0x1F41><0x1FB3><0x1F4A><0x2136>Also, once your crops\nstart growing, <0x206D>don't\nwalk or run over them<0x206C>!<PAGE>Stepping on your crops will\ndamage them, lowering their\n<0x206D>quality<0x206C>.<PAGE>You can tell the quality\nof your crops by the amount\nof <0x206D>yellow stars<0x206C> they have.<PAGE><0x1F41><0x1FB3><0x1F48><0x2136>To improve the <0x206D>quality<0x206C> of\nyour crops, use <0x206D>fertilizer<0x206C>\non them.<PAGE>To use fertilizer, equip it,\nthen press the <0x206D>B Button<0x206C>\nwhen you're near a crop.<PAGE>Spread it on your crops\n<0x206D>while they're growing<0x206C>\nto raise their quality.<PAGE>Here, let me give you\nsome fertilizer.\nUse it well!",
-      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ melhor regar as plantas\nde manhã cedo.<PAGE>Assim, à noite, as plantas\nestarão secas de novo!<PAGE>Pode então regar uma\nsegunda vez, e crescerão\nmais rápido!<PAGE><0x1F41><0x1FB3><0x1F4A><0x2136>E quando começarem a crescer,\n<0x206D>não ande nem corra\npor cima delas<0x206C>!<PAGE>Pisar nas plantas vai\ndanificá-las e reduzir\nsua <0x206D>qualidade<0x206C>.<PAGE>A qualidade das plantas\ndepende do número de <0x206D>estrelas\namarelas<0x206C>.<PAGE><0x1F41><0x1FB3><0x1F48><0x2136>Para melhorar a <0x206D>qualidade<0x206C>\ndas plantas, use\n<0x206D>fertilizante<0x206C> nelas.<PAGE>Equipe o fertilizante e\naperte o <0x206D>botão B<0x206C> quando\nestiver perto de uma planta.<PAGE>Passe nas plantas\n<0x206D>enquanto estiverem crescendo<0x206C>\npara melhorar a qualidade.<PAGE>Aqui, vou dar um pouco\nde fertilizante. Use bem!"
+      "pt_BR": "<0x1F41><0x1FB3><0x1F48><0x2136><0x232F><0x206E>Felix<0x206C><0x232C>\nÉ melhor regar as plantas\nde manhã cedo.<PAGE>Assim, à noite, as plantas\nestarão secas de novo!<PAGE>Pode então regar uma\nsegunda vez, e crescerão\nmais rápido!<PAGE><0x1F41><0x1FB3><0x1F4A><0x2136>E quando começarem a crescer,\n<0x206D>não ande nem corra\npor cima delas<0x206C>!<PAGE>Pisar nas plantas vai\ndanificá-las e reduzir\nsua <0x206D>qualidade<0x206C>.<PAGE>A qualidade das plantas\ndepende do número de <0x206D>estrelas\namarelas<0x206C>.<PAGE><0x1F41><0x1FB3><0x1F48><0x2136>Para melhorar a <0x206D>qualidade<0x206C>\ndas plantas, use\n<0x206D>adubo<0x206C> nelas.<PAGE>Equipe o adubo e\naperte o <0x206D>botão B<0x206C> quando\nestiver perto de uma planta.<PAGE>Passe nas plantas\n<0x206D>enquanto estiverem crescendo<0x206C>\npara melhorar a qualidade.<PAGE>Aqui, vou dar um pouco\nde adubo. Use bem!"
     },
     {
       "id": "event_mes_data.bin!496!text:33",
@@ -24495,7 +24495,7 @@
     {
       "id": "event_mes_data.bin!504!text:5",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nNow, here's how you\nuse your snowboard.<PAGE>First, equip your board,\nthen press the <0x206D>B Button<0x206C>\nto ride it!<PAGE>Press the <0x206D>B Button<0x206C> to brake,\nand press it again when\nyou're stopped to get off.<PAGE><0x1F40><0x1FB3><0x1F4A><0x2135>We just finished our\nsnowboard course, so\nfeel free to practice!<PAGE>Here's where the course is!",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nVeja como usar a prancha de\nneve.<PAGE>Primeiro, equipe a prancha e\naperte o <0x206D>botão B<0x206C>\npara subir nela!<PAGE>Aperte o <0x206D>botão B<0x206C> para frear.\nAperte de novo quando parar\npara descer.<PAGE><0x1F40><0x1FB3><0x1F4A><0x2135>Acabamos de terminar a pista\nde snowboard. Pratique à\nvontade!<PAGE>A pista fica aqui!"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nVeja como usar a snowboard.<PAGE>Primeiro, equipe a prancha e\naperte o <0x206D>botão B<0x206C>\npara subir nela!<PAGE>Aperte o <0x206D>botão B<0x206C> para frear.\nAperte de novo quando parar\npara descer.<PAGE><0x1F40><0x1FB3><0x1F4A><0x2135>Acabamos de terminar a pista\nde snowboard. Pratique à\nvontade!<PAGE>A pista fica aqui!"
     },
     {
       "id": "event_mes_data.bin!504!text:6",
@@ -24505,7 +24505,7 @@
     {
       "id": "event_mes_data.bin!504!text:7",
       "en": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nRemember, snowboards are\nonly useable in <0x206D>winter<0x206C>!<PAGE>You can use a <0x206D>skateboard<0x206C>\nduring <0x206D>other seasons<0x206C>!\nBuy one at the bazaar!<PAGE><0x1F40><0x1FB3><0x1F48><0x2135>Well, I'll be on my way now.\nYou understand how to ride\nyour snowboard, right?",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nLembre-se: pranchas de neve só\nfuncionam no <0x206D>inverno<0x206C>!<PAGE>Você pode usar um <0x206D>skate<0x206C>\nnas <0x206D>outras estações<0x206C>! Compre um\nno bazar!<PAGE><0x1F40><0x1FB3><0x1F48><0x2135>Bem, já vou indo. Entendeu\ncomo usar a prancha de neve?"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nLembre-se: pranchas de neve só\nfuncionam no <0x206D>inverno<0x206C>!<PAGE>Você pode usar um <0x206D>skate<0x206C>\nnas <0x206D>outras estações<0x206C>! Compre um\nno bazar!<PAGE><0x1F40><0x1FB3><0x1F48><0x2135>Bem, já vou indo. Entendeu\ncomo usar a snowboard?"
     },
     {
       "id": "event_mes_data.bin!504!text:8",
@@ -32580,12 +32580,12 @@
     {
       "id": "event_mes_data.bin!1559!text:51",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Have you been using\nfertilizer on your\ncrops?<PAGE>If you use fertilizer, your\ncrops will be higher quality\nwhen you harvest them.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Tem usado fertilizante nas\nsuas plantas?<PAGE>O fertilizante ajuda a\nmelhorar a qualidade da\ncolheita.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Tem usado adubo nas\nsuas plantas?<PAGE>O adubo ajuda a\nmelhorar a qualidade da\ncolheita.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:52",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Have you ever overeaten,\n<0x232A>? I do it all the\ntime, unfortunately...<PAGE>I always get yelled\nat by Nellie because\nof it...<PAGE>In the same way, too much\nfertilizer isn't good\nfor your crops.<PAGE><0x222F>Anyway, I think I need to\ncontrol my eating\nhabits better...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já comeu demais, <0x232A>?\nInfelizmente faço isso o tempo\ntodo...<PAGE>Nellie sempre briga comigo\npor isso...<PAGE>Com as plantas é parecido:\nfertilizante demais faz mal.<PAGE><0x222F>É... acho que preciso tomar\nmais cuidado com o que como...<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já comeu demais, <0x232A>?\nInfelizmente faço isso o tempo\ntodo...<PAGE>Nellie sempre briga comigo\npor isso...<PAGE>Com as plantas é parecido:\nadubo demais faz mal.<PAGE><0x222F>É... acho que preciso tomar\nmais cuidado com o que como...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:53",
@@ -40815,7 +40815,7 @@
     {
       "id": "mes_data.bin!11!text:24",
       "en": "Pasta Salad",
-      "pt_BR": "Salada de macarrão"
+      "pt_BR": "Salada de massa"
     },
     {
       "id": "mes_data.bin!11!text:25",
@@ -41040,7 +41040,7 @@
     {
       "id": "mes_data.bin!11!text:69",
       "en": "Roast P. Mushrooms",
-      "pt_BR": "Cogumelos P. assados"
+      "pt_BR": "Cog. venenoso assado"
     },
     {
       "id": "mes_data.bin!11!text:70",
@@ -41285,7 +41285,7 @@
     {
       "id": "mes_data.bin!11!text:118",
       "en": "Egg Rice Bowl",
-      "pt_BR": "Tigela de ovo"
+      "pt_BR": "Tigela de arroz e ovo"
     },
     {
       "id": "mes_data.bin!11!text:119",
@@ -41400,12 +41400,12 @@
     {
       "id": "mes_data.bin!11!text:141",
       "en": "Farmer's Breakfast",
-      "pt_BR": "Café da fazenda"
+      "pt_BR": "Café da manhã da fazenda"
     },
     {
       "id": "mes_data.bin!11!text:142",
       "en": "Macaroni & Cheese",
-      "pt_BR": "Massa com queijo"
+      "pt_BR": "Macarrão com queijo"
     },
     {
       "id": "mes_data.bin!11!text:143",
@@ -41525,7 +41525,7 @@
     {
       "id": "mes_data.bin!11!text:166",
       "en": "Herb Spaghetti",
-      "pt_BR": "Massa com ervas"
+      "pt_BR": "Espaguete com ervas"
     },
     {
       "id": "mes_data.bin!11!text:167",
@@ -41580,7 +41580,7 @@
     {
       "id": "mes_data.bin!11!text:177",
       "en": "Yam Dessert",
-      "pt_BR": "Doce de batata"
+      "pt_BR": "Doce de batata-doce"
     },
     {
       "id": "mes_data.bin!11!text:178",
@@ -41680,7 +41680,7 @@
     {
       "id": "mes_data.bin!11!text:197",
       "en": "Chocolate Cookies",
-      "pt_BR": "Biscoitos de choc."
+      "pt_BR": "Biscoitos de chocolate"
     },
     {
       "id": "mes_data.bin!11!text:198",
@@ -41720,12 +41720,12 @@
     {
       "id": "mes_data.bin!11!text:205",
       "en": "Choc. Party Cake",
-      "pt_BR": "Bolo festa choc."
+      "pt_BR": "Bolo festivo de choc."
     },
     {
       "id": "mes_data.bin!11!text:206",
       "en": "Party Cheesecake",
-      "pt_BR": "Torta festiva"
+      "pt_BR": "Torta de queijo festiva"
     },
     {
       "id": "mes_data.bin!11!text:207",
@@ -41745,7 +41745,7 @@
     {
       "id": "mes_data.bin!11!text:210",
       "en": "Chocolate Fondue",
-      "pt_BR": "Fondue de choc."
+      "pt_BR": "Fondue de chocolate"
     },
     {
       "id": "mes_data.bin!11!text:211",
@@ -41800,7 +41800,7 @@
     {
       "id": "mes_data.bin!11!text:221",
       "en": "Red Wine (Glass)",
-      "pt_BR": "Taça de tinto"
+      "pt_BR": "Vinho tinto (taça)"
     },
     {
       "id": "mes_data.bin!11!text:222",
@@ -41810,7 +41810,7 @@
     {
       "id": "mes_data.bin!11!text:223",
       "en": "Rose Wine (Glass)",
-      "pt_BR": "Taça de rosas"
+      "pt_BR": "Vinho rosé (taça)"
     },
     {
       "id": "mes_data.bin!11!text:224",
@@ -41830,7 +41830,7 @@
     {
       "id": "mes_data.bin!11!text:227",
       "en": "Chicha (Glass)",
-      "pt_BR": "Copo de chicha"
+      "pt_BR": "Chicha (copo)"
     },
     {
       "id": "mes_data.bin!11!text:228",
@@ -41870,37 +41870,37 @@
     {
       "id": "mes_data.bin!11!text:235",
       "en": "Beer (Glass)",
-      "pt_BR": "Copo de cerveja"
+      "pt_BR": "Cerveja (copo)"
     },
     {
       "id": "mes_data.bin!11!text:236",
       "en": "Honey Wine (Glass)",
-      "pt_BR": "Taça de hidromel"
+      "pt_BR": "Hidromel (taça)"
     },
     {
       "id": "mes_data.bin!11!text:237",
       "en": "Chestnut Wine Gls",
-      "pt_BR": "Taça de castanha"
+      "pt_BR": "Vinho de castanha (taça)"
     },
     {
       "id": "mes_data.bin!11!text:238",
       "en": "Spring Wine (Gls)",
-      "pt_BR": "Taça de primavera"
+      "pt_BR": "Vinho de primavera (taça)"
     },
     {
       "id": "mes_data.bin!11!text:239",
       "en": "Summer Wine (Gls)",
-      "pt_BR": "Taça de verão"
+      "pt_BR": "Vinho de verão (taça)"
     },
     {
       "id": "mes_data.bin!11!text:240",
       "en": "Fall Wine (Glass)",
-      "pt_BR": "Taça de outono"
+      "pt_BR": "Vinho de outono (taça)"
     },
     {
       "id": "mes_data.bin!11!text:241",
       "en": "4 Seasons Wine Gls",
-      "pt_BR": "Taça 4 estações"
+      "pt_BR": "Vinho 4 estações (taça)"
     },
     {
       "id": "mes_data.bin!11!text:242",
@@ -42130,12 +42130,12 @@
     {
       "id": "mes_data.bin!11!text:287",
       "en": "Good Herb Cheese",
-      "pt_BR": "Queijo ervas bom"
+      "pt_BR": "Queijo de ervas bom"
     },
     {
       "id": "mes_data.bin!11!text:288",
       "en": "Great Herb Cheese",
-      "pt_BR": "Queijo ervas ótimo"
+      "pt_BR": "Queijo de ervas ótimo"
     },
     {
       "id": "mes_data.bin!11!text:289",
@@ -42160,12 +42160,12 @@
     {
       "id": "mes_data.bin!11!text:293",
       "en": "Good Fruit Yogurt",
-      "pt_BR": "Iogurte fruta bom"
+      "pt_BR": "Iogurte de fruta bom"
     },
     {
       "id": "mes_data.bin!11!text:294",
       "en": "Great Fruit Yogurt",
-      "pt_BR": "Iogurte fruta ótimo"
+      "pt_BR": "Iogurte de fruta ótimo"
     },
     {
       "id": "mes_data.bin!11!text:295",
@@ -42190,12 +42190,12 @@
     {
       "id": "mes_data.bin!11!text:299",
       "en": "Good Herb Butter",
-      "pt_BR": "Mant. ervas boa"
+      "pt_BR": "Manteiga de ervas boa"
     },
     {
       "id": "mes_data.bin!11!text:300",
       "en": "Great Herb Butter",
-      "pt_BR": "Mant. ervas ótima"
+      "pt_BR": "Manteiga de ervas ótima"
     },
     {
       "id": "mes_data.bin!11!text:301",
@@ -42220,12 +42220,12 @@
     {
       "id": "mes_data.bin!11!text:305",
       "en": "Good Herb Mayo",
-      "pt_BR": "Maio. ervas boa"
+      "pt_BR": "Maionese de ervas boa"
     },
     {
       "id": "mes_data.bin!11!text:306",
       "en": "Great Herb Mayo",
-      "pt_BR": "Maio. ervas ótima"
+      "pt_BR": "Maionese de ervas ótima"
     },
     {
       "id": "mes_data.bin!11!text:307",
@@ -42245,7 +42245,7 @@
     {
       "id": "mes_data.bin!11!text:310",
       "en": "Rose Wine",
-      "pt_BR": "Vinho de rosas"
+      "pt_BR": "Vinho rosé"
     },
     {
       "id": "mes_data.bin!11!text:311",
@@ -42360,7 +42360,7 @@
     {
       "id": "mes_data.bin!11!text:333",
       "en": "Pickled Onion",
-      "pt_BR": "Picles de cebola"
+      "pt_BR": "Conserva de cebola"
     },
     {
       "id": "mes_data.bin!11!text:334",
@@ -42370,12 +42370,12 @@
     {
       "id": "mes_data.bin!11!text:335",
       "en": "Pickled Radish",
-      "pt_BR": "Picles de rabanete"
+      "pt_BR": "Conserva de rabanete"
     },
     {
       "id": "mes_data.bin!11!text:336",
       "en": "Pickled Carrot",
-      "pt_BR": "Picles de cenoura"
+      "pt_BR": "Conserva de cenoura"
     },
     {
       "id": "mes_data.bin!11!text:337",
@@ -42395,7 +42395,7 @@
     {
       "id": "mes_data.bin!11!text:340",
       "en": "Pickled Yam",
-      "pt_BR": "Conserva de inhame"
+      "pt_BR": "Conserva de batata-doce"
     },
     {
       "id": "mes_data.bin!11!text:341",
@@ -42415,32 +42415,32 @@
     {
       "id": "mes_data.bin!11!text:344",
       "en": "Mixed Pickles",
-      "pt_BR": "Picles mistos"
+      "pt_BR": "Conserva mista"
     },
     {
       "id": "mes_data.bin!11!text:345",
       "en": "Green Tea (Can)",
-      "pt_BR": "Lata de chá verde"
+      "pt_BR": "Chá verde (lata)"
     },
     {
       "id": "mes_data.bin!11!text:346",
       "en": "Matcha Tea (Can)",
-      "pt_BR": "Lata de matcha"
+      "pt_BR": "Chá matcha (lata)"
     },
     {
       "id": "mes_data.bin!11!text:347",
       "en": "Sencha Tea (Can)",
-      "pt_BR": "Lata de sencha"
+      "pt_BR": "Chá sencha (lata)"
     },
     {
       "id": "mes_data.bin!11!text:348",
       "en": "Puer Tea (Can)",
-      "pt_BR": "Lata de puer"
+      "pt_BR": "Chá puer (lata)"
     },
     {
       "id": "mes_data.bin!11!text:349",
       "en": "Oolong Tea (Can)",
-      "pt_BR": "Lata de oolong"
+      "pt_BR": "Chá oolong (lata)"
     },
     {
       "id": "mes_data.bin!11!text:350",
@@ -42515,22 +42515,22 @@
     {
       "id": "mes_data.bin!11!text:364",
       "en": "Spring Tea (Can)",
-      "pt_BR": "Lata chá primavera"
+      "pt_BR": "Chá de primavera (lata)"
     },
     {
       "id": "mes_data.bin!11!text:365",
       "en": "Summer Tea (Can)",
-      "pt_BR": "Lata chá de verão"
+      "pt_BR": "Chá de verão (lata)"
     },
     {
       "id": "mes_data.bin!11!text:366",
       "en": "Fall Tea (Can)",
-      "pt_BR": "Lata chá de outono"
+      "pt_BR": "Chá de outono (lata)"
     },
     {
       "id": "mes_data.bin!11!text:367",
       "en": "Gold Tea (Can)",
-      "pt_BR": "Lata chá dourado"
+      "pt_BR": "Chá dourado (lata)"
     },
     {
       "id": "mes_data.bin!11!text:368",
@@ -42670,7 +42670,7 @@
     {
       "id": "mes_data.bin!11!text:395",
       "en": "Buckwheat Flour",
-      "pt_BR": "Farinha sarracena"
+      "pt_BR": "Farinha de trigo sarraceno"
     },
     {
       "id": "mes_data.bin!11!text:396",
@@ -42935,17 +42935,17 @@
     {
       "id": "mes_data.bin!11!text:448",
       "en": "Spring Tea Leaves",
-      "pt_BR": "Folhas de primavera"
+      "pt_BR": "Folhas de chá da primavera"
     },
     {
       "id": "mes_data.bin!11!text:449",
       "en": "Summer Tea Leaves",
-      "pt_BR": "Folhas de verão"
+      "pt_BR": "Folhas de chá do verão"
     },
     {
       "id": "mes_data.bin!11!text:450",
       "en": "Fall Tea Leaves",
-      "pt_BR": "Folhas de outono"
+      "pt_BR": "Folhas de chá do outono"
     },
     {
       "id": "mes_data.bin!11!text:451",
@@ -43065,7 +43065,7 @@
     {
       "id": "mes_data.bin!11!text:474",
       "en": "Magic Red Flower",
-      "pt_BR": "Flor mágica rubra"
+      "pt_BR": "Flor mágica vermelha"
     },
     {
       "id": "mes_data.bin!11!text:475",
@@ -43250,7 +43250,7 @@
     {
       "id": "mes_data.bin!11!text:511",
       "en": "Spring Cicada",
-      "pt_BR": "Cigarra primaveril"
+      "pt_BR": "Cigarra da primavera"
     },
     {
       "id": "mes_data.bin!11!text:512",
@@ -43310,7 +43310,7 @@
     {
       "id": "mes_data.bin!11!text:523",
       "en": "Big Pincer Beetle",
-      "pt_BR": "Besouro pinça G"
+      "pt_BR": "Besouro pinça grande"
     },
     {
       "id": "mes_data.bin!11!text:524",
@@ -43355,7 +43355,7 @@
     {
       "id": "mes_data.bin!11!text:532",
       "en": "White Giant Beetle",
-      "pt_BR": "Gigante branco"
+      "pt_BR": "Besouro gigante branco"
     },
     {
       "id": "mes_data.bin!11!text:533",
@@ -43505,7 +43505,7 @@
     {
       "id": "mes_data.bin!11!text:562",
       "en": "Red-eyed Tree Frog",
-      "pt_BR": "Perereca olho rubro"
+      "pt_BR": "Perereca-de-olhos-vermelhos"
     },
     {
       "id": "mes_data.bin!11!text:563",
@@ -43535,7 +43535,7 @@
     {
       "id": "mes_data.bin!11!text:568",
       "en": "White Swallowtail",
-      "pt_BR": "Cauda branca"
+      "pt_BR": "Cauda-andorinha branca"
     },
     {
       "id": "mes_data.bin!11!text:569",
@@ -43575,7 +43575,7 @@
     {
       "id": "mes_data.bin!11!text:576",
       "en": "Miyama Swallowtail",
-      "pt_BR": "Cauda Miyama"
+      "pt_BR": "Cauda-andorinha Miyama"
     },
     {
       "id": "mes_data.bin!11!text:577",
@@ -43585,7 +43585,7 @@
     {
       "id": "mes_data.bin!11!text:578",
       "en": "Velvet Brush-Foot",
-      "pt_BR": "Ninfalídea veludo"
+      "pt_BR": "Ninfalídea de veludo"
     },
     {
       "id": "mes_data.bin!11!text:579",
@@ -43765,7 +43765,7 @@
     {
       "id": "mes_data.bin!11!text:614",
       "en": "Large Eel",
-      "pt_BR": "Enguia G"
+      "pt_BR": "Enguia grande"
     },
     {
       "id": "mes_data.bin!11!text:615",
@@ -44080,7 +44080,7 @@
     {
       "id": "mes_data.bin!11!text:677",
       "en": "Animal Medicine",
-      "pt_BR": "Remédio animal"
+      "pt_BR": "Remédio para animais"
     },
     {
       "id": "mes_data.bin!11!text:678",
@@ -44090,7 +44090,7 @@
     {
       "id": "mes_data.bin!11!text:679",
       "en": "Pet Food",
-      "pt_BR": "Ração para pets"
+      "pt_BR": "Ração de cães e gatos"
     },
     {
       "id": "mes_data.bin!11!text:680",
@@ -44345,7 +44345,7 @@
     {
       "id": "mes_data.bin!11!text:730",
       "en": "Snowboard",
-      "pt_BR": "Prancha de neve"
+      "pt_BR": "Snowboard"
     },
     {
       "id": "mes_data.bin!11!text:731",
@@ -46100,22 +46100,22 @@
     {
       "id": "mes_data.bin!13!text:309",
       "en": "Light and tasty.\nPreserved and won't expire.\n",
-      "pt_BR": "Leve e saboroso.\nConservado, não estraga.\n"
+      "pt_BR": "Leve e saboroso.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:310",
       "en": "A mix of red and white.\nPreserved and won't expire.\n",
-      "pt_BR": "Mistura de tinto e branco.\nConservado, não estraga.\n"
+      "pt_BR": "Mistura de tinto e branco.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:311",
       "en": "A very sweet wine.\nPreserved and won't expire.\n",
-      "pt_BR": "Vinho muito doce.\nConservado, não estraga.\n"
+      "pt_BR": "Vinho muito doce.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:312",
       "en": "A very unusual wine.\nPreserved and won't expire.\n",
-      "pt_BR": "Vinho bem diferente.\nConservado, não estraga.\n"
+      "pt_BR": "Vinho bem diferente.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:313",
@@ -46125,37 +46125,37 @@
     {
       "id": "mes_data.bin!13!text:314",
       "en": "Refreshingly sour.\nPreserved and won't expire.\n",
-      "pt_BR": "Azedo e refrescante.\nConservado, não estraga.\n"
+      "pt_BR": "Azedo e refrescante.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:315",
       "en": "Has a soft, delicious taste.\nPreserved and won't expire.\n",
-      "pt_BR": "Tem um sabor suave e gostoso.\nConservado, não estraga.\n"
+      "pt_BR": "Tem um sabor suave e gostoso.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:316",
       "en": "Has a strong aroma.\nPreserved and won't expire.\n",
-      "pt_BR": "Tem um aroma forte.\nConservado, não estraga.\n"
+      "pt_BR": "Tem um aroma forte.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:317",
       "en": "Tangy flavor and aroma.\nPreserved and won't expire.\n",
-      "pt_BR": "Sabor e aroma cítricos.\nConservado, não estraga.\n"
+      "pt_BR": "Sabor e aroma cítricos.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:318",
       "en": "Tart and sweet.\nPreserved and won't expire.\n",
-      "pt_BR": "Doce e azedinho.\nConservado, não estraga.\n"
+      "pt_BR": "Doce e azedinho.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:319",
       "en": "Tastes sweet and appley.\nPreserved and won't expire.\n",
-      "pt_BR": "Doce, com sabor de maçã.\nConservado, não estraga.\n"
+      "pt_BR": "Doce, com sabor de maçã.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:320",
       "en": "Surprisingly sour.\nPreserved and won't expire.\n",
-      "pt_BR": "Surpreendentemente azedo.\nConservado, não estraga.\n"
+      "pt_BR": "Surpreendentemente azedo.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:321",
@@ -46195,7 +46195,7 @@
     {
       "id": "mes_data.bin!13!text:328",
       "en": "Bubbly and refreshing.\nPreserved and won't expire.\n",
-      "pt_BR": "Borbulhante e refrescante.\nConservado, não estraga.\n"
+      "pt_BR": "Borbulhante e refrescante.\nNão estraga.\n"
     },
     {
       "id": "mes_data.bin!13!text:329",
@@ -46255,7 +46255,7 @@
     {
       "id": "mes_data.bin!13!text:340",
       "en": "Sour and salty.\nSurprisingly sour.\n",
-      "pt_BR": "Azedo e salgado.\nSurpreendentemente ácido.\n"
+      "pt_BR": "Azedo e salgado.\nÉ azedo mesmo!\n"
     },
     {
       "id": "mes_data.bin!13!text:341",
@@ -46885,7 +46885,7 @@
     {
       "id": "mes_data.bin!13!text:466",
       "en": "Weed that grows everywhere.\nUsed in fertilizers.\n",
-      "pt_BR": "Mato que cresce por toda\nparte. Usado em fertilizantes."
+      "pt_BR": "Mato que cresce por toda\nparte. Usado em adubos."
     },
     {
       "id": "mes_data.bin!13!text:467",
@@ -48320,52 +48320,52 @@
     {
       "id": "mes_data.bin!13!text:753",
       "en": "Bears fruit in the spring.\nIt takes 2 months to mature.\nBears fruit every 2 days.",
-      "pt_BR": "Frutifica na primavera.\nAmadurece em 2 meses.\nDá frutos a cada 2 dias."
+      "pt_BR": "Dá frutos na primavera.\nLeva 2 meses para crescer.\nDá frutos a cada 2 dias."
     },
     {
       "id": "mes_data.bin!13!text:754",
       "en": "Bears fruit in the spring.\nIt takes 2 months to mature.\nBears fruit every 3 days.",
-      "pt_BR": "Frutifica na primavera.\nAmadurece em 2 meses.\nDá frutos a cada 3 dias."
+      "pt_BR": "Dá frutos na primavera.\nLeva 2 meses para crescer.\nDá frutos a cada 3 dias."
     },
     {
       "id": "mes_data.bin!13!text:755",
       "en": "Bears fruit in the summer.\nIt takes 2 months to mature.\nBears fruit every 2 days.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 2 meses.\nDá frutos a cada 2 dias."
+      "pt_BR": "Dá frutos no verão.\nLeva 2 meses para crescer.\nDá frutos a cada 2 dias."
     },
     {
       "id": "mes_data.bin!13!text:756",
       "en": "Bears fruit in the summer.\nIt takes 1 months to mature.\nBears fruit every 3 days.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 1 mês.\nDá frutos a cada 3 dias."
+      "pt_BR": "Dá frutos no verão.\nAmadurece em 1 mês.\nDá frutos a cada 3 dias."
     },
     {
       "id": "mes_data.bin!13!text:757",
       "en": "Bears fruit in the summer.\nIt takes 6 weeks to mature.\nBears fruit every 3 days.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 6 semanas.\nDá frutos a cada 3 dias."
+      "pt_BR": "Dá frutos no verão.\nAmadurece em 6 semanas.\nDá frutos a cada 3 dias."
     },
     {
       "id": "mes_data.bin!13!text:758",
       "en": "Bears fruit in the summer.\nIt takes 2 months to mature.\nBears fruit every 2 days.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 2 meses.\nDá frutos a cada 2 dias."
+      "pt_BR": "Dá frutos no verão.\nLeva 2 meses para crescer.\nDá frutos a cada 2 dias."
     },
     {
       "id": "mes_data.bin!13!text:759",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.\nBears fruit every 3 days.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses.\nDá frutos a cada 3 dias."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer.\nDá frutos a cada 3 dias."
     },
     {
       "id": "mes_data.bin!13!text:760",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.\nBears fruit every 2 days.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses.\nDá frutos a cada 2 dias."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer.\nDá frutos a cada 2 dias."
     },
     {
       "id": "mes_data.bin!13!text:761",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.\nBears fruit every 3 days.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses.\nDá frutos a cada 3 dias."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer.\nDá frutos a cada 3 dias."
     },
     {
       "id": "mes_data.bin!13!text:762",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.\nBears fruit every 2 days.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses.\nDá frutos a cada 2 dias."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer.\nDá frutos a cada 2 dias."
     },
     {
       "id": "mes_data.bin!13!text:763",
@@ -51285,22 +51285,22 @@
     {
       "id": "mes_data.bin!20!text:309",
       "en": "Light and tasty.\nPreserved and won't expire.",
-      "pt_BR": "Leve e saboroso.\nConservado, não estraga."
+      "pt_BR": "Leve e saboroso.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:310",
       "en": "A mix of red and white.\nPreserved and won't expire.",
-      "pt_BR": "Mistura de tinto e branco.\nConservado, não estraga."
+      "pt_BR": "Mistura de tinto e branco.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:311",
       "en": "A very sweet wine.\nPreserved and won't expire.",
-      "pt_BR": "Vinho muito doce.\nConservado, não estraga."
+      "pt_BR": "Vinho muito doce.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:312",
       "en": "A very unusual wine.\nPreserved and won't expire.",
-      "pt_BR": "Vinho bem diferente.\nConservado, não estraga."
+      "pt_BR": "Vinho bem diferente.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:313",
@@ -51310,37 +51310,37 @@
     {
       "id": "mes_data.bin!20!text:314",
       "en": "Refreshingly sour.\nPreserved and won't expire.",
-      "pt_BR": "Azedo e refrescante.\nConservado, não estraga."
+      "pt_BR": "Azedo e refrescante.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:315",
       "en": "Has a soft, delicious taste.\nPreserved and won't expire.",
-      "pt_BR": "Tem um sabor suave e gostoso.\nConservado, não estraga."
+      "pt_BR": "Tem um sabor suave e gostoso.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:316",
       "en": "Has a strong aroma.\nPreserved and won't expire.",
-      "pt_BR": "Tem um aroma forte.\nConservado, não estraga."
+      "pt_BR": "Tem um aroma forte.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:317",
       "en": "Tangy flavor and aroma.\nPreserved and won't expire.",
-      "pt_BR": "Sabor e aroma cítricos.\nConservado, não estraga."
+      "pt_BR": "Sabor e aroma cítricos.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:318",
       "en": "Tart and sweet.\nPreserved and won't expire.",
-      "pt_BR": "Doce e azedinho.\nConservado, não estraga."
+      "pt_BR": "Doce e azedinho.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:319",
       "en": "Tastes sweet and appley.\nPreserved and won't expire.",
-      "pt_BR": "Doce, com sabor de maçã.\nConservado, não estraga."
+      "pt_BR": "Doce, com sabor de maçã.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:320",
       "en": "Surprisingly sour.\nPreserved and won't expire.",
-      "pt_BR": "Surpreendentemente azedo.\nConservado, não estraga."
+      "pt_BR": "Surpreendentemente azedo.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:321",
@@ -51380,7 +51380,7 @@
     {
       "id": "mes_data.bin!20!text:328",
       "en": "Bubbly and refreshing.\nPreserved and won't expire.",
-      "pt_BR": "Borbulhante e refrescante.\nConservado, não estraga."
+      "pt_BR": "Borbulhante e refrescante.\nNão estraga."
     },
     {
       "id": "mes_data.bin!20!text:329",
@@ -51440,7 +51440,7 @@
     {
       "id": "mes_data.bin!20!text:340",
       "en": "Sour and salty.\nSurprisingly sour.",
-      "pt_BR": "Azedo e salgado.\nSurpreendentemente ácido."
+      "pt_BR": "Azedo e salgado.\nÉ azedo mesmo!"
     },
     {
       "id": "mes_data.bin!20!text:341",
@@ -52070,7 +52070,7 @@
     {
       "id": "mes_data.bin!20!text:466",
       "en": "Weed that grows everywhere.\nUsed in fertilizers.",
-      "pt_BR": "Mato que cresce por toda\nparte. Usado em fertilizantes."
+      "pt_BR": "Mato que cresce por toda\nparte. Usado em adubos."
     },
     {
       "id": "mes_data.bin!20!text:467",
@@ -52150,7 +52150,7 @@
     {
       "id": "mes_data.bin!20!text:482",
       "en": "A coin of simple design.\nCombine with metals to",
-      "pt_BR": "Moeda de desenho simples.\nCombine com metais para"
+      "pt_BR": "Moeda simples. Combine com\nmetais para valorizá-la."
     },
     {
       "id": "mes_data.bin!20!text:483",
@@ -52170,97 +52170,97 @@
     {
       "id": "mes_data.bin!20!text:486",
       "en": "Ore with magical powers.\nSells for a high price,",
-      "pt_BR": "Minério com poderes mágicos.\nVale bastante,"
+      "pt_BR": "Minério mágico. Valioso e\nútil para várias coisas."
     },
     {
       "id": "mes_data.bin!20!text:487",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:488",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:489",
       "en": "Ore with magical powers.\nSells for a high price,",
-      "pt_BR": "Minério com poderes mágicos.\nVale bastante,"
+      "pt_BR": "Minério mágico. Valioso e\nútil para várias coisas."
     },
     {
       "id": "mes_data.bin!20!text:490",
       "en": "A precious metal.\nCan be made into necklaces,",
-      "pt_BR": "Metal precioso. Pode virar\ncolares,"
+      "pt_BR": "Metal precioso. Use para\nfazer joias e acessórios."
     },
     {
       "id": "mes_data.bin!20!text:491",
       "en": "A precious metal.\nCan be made into necklaces,",
-      "pt_BR": "Metal precioso. Pode virar\ncolares,"
+      "pt_BR": "Metal precioso. Use para\nfazer joias e acessórios."
     },
     {
       "id": "mes_data.bin!20!text:492",
       "en": "A common precious metal.\nCan be made into necklaces,",
-      "pt_BR": "Metal precioso comum. Pode\nvirar colares,"
+      "pt_BR": "Metal comum. Use para fazer\njoias e acessórios."
     },
     {
       "id": "mes_data.bin!20!text:493",
       "en": "Worthless ore.\nBut maybe there's",
-      "pt_BR": "Minério sem valor. Mas talvez"
+      "pt_BR": "Minério sem valor. Talvez\nalguém ainda queira."
     },
     {
       "id": "mes_data.bin!20!text:494",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:495",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:496",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:497",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:498",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:499",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:500",
       "en": "Ore with magical powers.\nSells for a high price,",
-      "pt_BR": "Minério com poderes mágicos.\nVale bastante,"
+      "pt_BR": "Minério mágico. Valioso e\nútil para várias coisas."
     },
     {
       "id": "mes_data.bin!20!text:501",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:502",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:503",
       "en": "A valuable jewel.\nCan be made into necklaces,",
-      "pt_BR": "Joia valiosa. Pode virar\ncolares,"
+      "pt_BR": "Pedra preciosa. Pode virar\ncolares e outros acessórios."
     },
     {
       "id": "mes_data.bin!20!text:504",
       "en": "Stone made up of many ores.\nUse a hammer to break open ",
-      "pt_BR": "Pedra cheia de minérios.\nQuebre-a com um martelo"
+      "pt_BR": "Pedra cheia de minérios.\nQuebre com o martelo."
     },
     {
       "id": "mes_data.bin!20!text:505",
@@ -52905,7 +52905,7 @@
     {
       "id": "mes_data.bin!20!text:633",
       "en": "Catch spring through fall.\nHas a bigger lower jaw.",
-      "pt_BR": "Pesque da primavera ao outono.\nTem a mandíbula inferior\nmaior."
+      "pt_BR": "Pesque da primavera ao outono.\nO maxilar inferior é maior."
     },
     {
       "id": "mes_data.bin!20!text:634",
@@ -53080,32 +53080,32 @@
     {
       "id": "mes_data.bin!20!text:668",
       "en": "Install in a windmill.\nRaises the quality",
-      "pt_BR": "Instale em um moinho.\nMelhora a qualidade"
+      "pt_BR": "Instale no moinho.\nMelhora a qualidade dos itens."
     },
     {
       "id": "mes_data.bin!20!text:669",
       "en": "Install in a windmill.\nRaises the maximum number of",
-      "pt_BR": "Instale em um moinho.\nAumenta o número máximo de"
+      "pt_BR": "Instale no moinho.\nProduza até 30 itens."
     },
     {
       "id": "mes_data.bin!20!text:670",
       "en": "Install in a windmill. For\nevery 5 of an item you make,",
-      "pt_BR": "Instale em um moinho.\nA cada 5 itens feitos,"
+      "pt_BR": "No moinho, ganha um item\nextra a cada 5 produzidos."
     },
     {
       "id": "mes_data.bin!20!text:671",
       "en": "Install in a windmill.\nRaises the number of batches",
-      "pt_BR": "Instale em um moinho.\nAumenta a quantidade de lotes"
+      "pt_BR": "No moinho, permite fazer\naté 12 lotes de uma vez."
     },
     {
       "id": "mes_data.bin!20!text:672",
       "en": "Install in a windmill.\nGreatly shortens the time",
-      "pt_BR": "Instale em um moinho.\nReduz bastante o tempo"
+      "pt_BR": "Instale no moinho.\nAcelera bastante a produção."
     },
     {
       "id": "mes_data.bin!20!text:673",
       "en": "Install in a windmill.\nAllows you to make",
-      "pt_BR": "Instale em um moinho.\nPermite criar"
+      "pt_BR": "Instale no moinho.\nPermite criar itens especiais."
     },
     {
       "id": "mes_data.bin!20!text:674",
@@ -53130,12 +53130,12 @@
     {
       "id": "mes_data.bin!20!text:678",
       "en": "Feed for chickens.\nUse it to feed them when",
-      "pt_BR": "Ração para galinhas.\nUse para alimentar quando"
+      "pt_BR": "Ração para galinhas quando\nelas não podem sair."
     },
     {
       "id": "mes_data.bin!20!text:679",
       "en": "Food for cats and dogs.\nUse it in the trough in",
-      "pt_BR": "Ração para cães e gatos.\nUse no cocho no"
+      "pt_BR": "Ração para cães e gatos.\nColoque no cocho do quarto."
     },
     {
       "id": "mes_data.bin!20!text:680",
@@ -53330,27 +53330,27 @@
     {
       "id": "mes_data.bin!20!text:718",
       "en": "Range: 1 square.\nUse to gather fodder and",
-      "pt_BR": "Alcance: 1 quadrado.\nColhe forragem e"
+      "pt_BR": "Corta forragem, trigo e\nplantas secas. Alcance: 1."
     },
     {
       "id": "mes_data.bin!20!text:719",
       "en": "Range: 1 square.\nUse to chop branches and",
-      "pt_BR": "Alcance: 1 quadrado.\nCorta galhos e"
+      "pt_BR": "Alcance: 1 quadrado.\nCorta galhos e árvores."
     },
     {
       "id": "mes_data.bin!20!text:720",
       "en": "Range: 1 square.\nUse to smash rocks and",
-      "pt_BR": "Alcance: 1 quadrado.\nQuebra pedras e"
+      "pt_BR": "Alcance: 1 quadrado.\nQuebra pedras e minérios."
     },
     {
       "id": "mes_data.bin!20!text:721",
       "en": "Equip and use on cow to\nmilk them. They can be",
-      "pt_BR": "Equipe e use na vaca para\nordenhá-la. Pode ser"
+      "pt_BR": "Use para tirar leite da vaca.\nUma vez por dia."
     },
     {
       "id": "mes_data.bin!20!text:722",
       "en": "Equip and use on sheep to\nshear them. They can be",
-      "pt_BR": "Equipe e use na ovelha para\ntosquiar. Pode ser"
+      "pt_BR": "Use para tosquiar ovelhas.\nUma vez a cada 3 dias."
     },
     {
       "id": "mes_data.bin!20!text:723",
@@ -53390,7 +53390,7 @@
     {
       "id": "mes_data.bin!20!text:730",
       "en": "Equip it to slide down the\nhill in winter. Practice for",
-      "pt_BR": "Equipe e deslize ladeira\nabaixo no inverno. Treine para"
+      "pt_BR": "Deslize pela ladeira no\ninverno. Treine pro torneio!"
     },
     {
       "id": "mes_data.bin!20!text:731",
@@ -53505,52 +53505,52 @@
     {
       "id": "mes_data.bin!20!text:753",
       "en": "Bears fruit in the spring.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica na primavera.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos na primavera.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:754",
       "en": "Bears fruit in the spring.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica na primavera.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos na primavera.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:755",
       "en": "Bears fruit in the summer.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos no verão.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:756",
       "en": "Bears fruit in the summer.\nIt takes 1 months to mature.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 1 mês."
+      "pt_BR": "Dá frutos no verão.\nAmadurece em 1 mês."
     },
     {
       "id": "mes_data.bin!20!text:757",
       "en": "Bears fruit in the summer.\nIt takes 6 weeks to mature.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 6 semanas."
+      "pt_BR": "Dá frutos no verão.\nAmadurece em 6 semanas."
     },
     {
       "id": "mes_data.bin!20!text:758",
       "en": "Bears fruit in the summer.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica no verão.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos no verão.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:759",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:760",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:761",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:762",
       "en": "Bears fruit in the fall.\nIt takes 2 months to mature.",
-      "pt_BR": "Frutifica no outono.\nAmadurece em 2 meses."
+      "pt_BR": "Dá frutos no outono.\nLeva 2 meses para crescer."
     },
     {
       "id": "mes_data.bin!20!text:763",
