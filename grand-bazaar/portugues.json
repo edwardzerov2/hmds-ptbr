@@ -18015,7 +18015,7 @@
     {
       "id": "event_mes_data.bin!133!text:32",
       "en": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nYou have a stall in the\nbazaar, don't you?<PAGE><0x1F40><0x1FA6><0x1F49><0x2135><0x21D0>I want to be able to\ndo something for this city\nlike you have. ",
-      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nTem uma banca no bazar,\nnão tem?<PAGE><0x1F40><0x1FA6><0x1F49><0x2135><0x21D0>Quero poder fazer algo\npela cidade como você fez."
+      "pt_BR": "<0x1F40><0x1FA6><0x1F48><0x2135><0x232F><0x206E>Ivan<0x206C><0x232C>\nTem uma barraca no bazar,\nnão tem?<PAGE><0x1F40><0x1FA6><0x1F49><0x2135><0x21D0>Quero poder fazer algo\npela cidade como você fez."
     },
     {
       "id": "event_mes_data.bin!133!text:33",
@@ -23225,7 +23225,7 @@
     {
       "id": "event_mes_data.bin!436!text:2",
       "en": "<0x1F40><0x1FCA><0x1F48><0x2135><0x232F><0x206E>Chen<0x206C><0x232C>\nI'll be selling things that\nmight help you out.<PAGE>Stop by my stand at the\nbazaar and take a look.<PAGE><0x1F41><0x1FC7><0x1F48><0x2136><0x232F><0x206E>Gannon<0x206C><0x232C>\nYeah, come by\nmine too.<PAGE>See ya later,\n<0x232A>.",
-      "pt_BR": "<0x1F40><0x1FCA><0x1F48><0x2135><0x232F><0x206E>Chen<0x206C><0x232C>\nVou vender coisas que\npodem ajudar você.<PAGE>Passe pela minha banca\nno bazar e dê uma olhada.<PAGE><0x1F41><0x1FC7><0x1F48><0x2136><0x232F><0x206E>Gannon<0x206C><0x232C>\nSim, passe pela minha também.<PAGE>Até logo, <0x232A>."
+      "pt_BR": "<0x1F40><0x1FCA><0x1F48><0x2135><0x232F><0x206E>Chen<0x206C><0x232C>\nVou vender coisas que\npodem ajudar você.<PAGE>Passe pela minha barraca\nno bazar e dê uma olhada.<PAGE><0x1F41><0x1FC7><0x1F48><0x2136><0x232F><0x206E>Gannon<0x206C><0x232C>\nSim, passe pela minha também.<PAGE>Até logo, <0x232A>."
     },
     {
       "id": "event_mes_data.bin!437!text:0",
@@ -23915,7 +23915,7 @@
     {
       "id": "event_mes_data.bin!497!text:2",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nHere we are! As you can see,\neveryone is busy setting up!<PAGE>The bazaar <0x206D>starts at 10 AM\nand ends at 7 PM<0x206C>!<PAGE><0x1F40><0x1FB3><0x1F4A><0x2135>You can set up your own\nshop, or just visit the\nother shops in the bazaar!",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nChegamos! Como pode ver,\ntodos estão ocupados\narrumando suas bancas!<PAGE>O bazar <0x206D>começa às 10h\ne termina às 19h<0x206C>!<PAGE><0x1F40><0x1FB3><0x1F4A><0x2135>Pode montar sua própria\nbanca ou visitar as outras\nlojas do bazar!"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nChegamos! Como pode ver,\ntodos estão ocupados\narrumando suas barracas!<PAGE>O bazar <0x206D>começa às 10h\ne termina às 19h<0x206C>!<PAGE><0x1F40><0x1FB3><0x1F4A><0x2135>Pode montar sua própria\nbanca ou visitar as outras\nlojas do bazar!"
     },
     {
       "id": "event_mes_data.bin!497!text:3",
@@ -23960,7 +23960,7 @@
     {
       "id": "event_mes_data.bin!497!text:11",
       "en": "<0x1F40><0x1FB9><0x1F49><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nI'll come visit your\nshop!",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F49><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nVou visitar sua banca!"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F49><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nVou visitar sua barraca!"
     },
     {
       "id": "event_mes_data.bin!497!text:12",
@@ -23985,7 +23985,7 @@
     {
       "id": "event_mes_data.bin!497!text:16",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135><0x232F><0x206E>Enrique<0x206C><0x232C>\nYou're the new farmer,\nright? My name's Enrique.<PAGE>I sell animals! I'm actually\nsetting up now, so come\nback later, OK?",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135><0x232F><0x206E>Enrique<0x206C><0x232C>\nÉ quem cuida da nova\nfazenda, né? Sou Enrique.<PAGE>Vendo animais! Estou\narrumando a banca agora,\nentão volte depois, tá?"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135><0x232F><0x206E>Enrique<0x206C><0x232C>\nÉ quem cuida da nova\nfazenda, né? Sou Enrique.<PAGE>Vendo animais! Estou\narrumando a barraca agora,\nentão volte depois, tá?"
     },
     {
       "id": "event_mes_data.bin!497!text:17",
@@ -24000,7 +24000,7 @@
     {
       "id": "event_mes_data.bin!497!text:19",
       "en": "Sorry, I need to set up\nnow, or the bazaar will\nstart without me!",
-      "pt_BR": "Desculpe, preciso arrumar\nminha banca, ou o bazar\nvai começar sem mim!"
+      "pt_BR": "Desculpe, preciso arrumar\nminha barraca, ou o bazar\nvai começar sem mim!"
     },
     {
       "id": "event_mes_data.bin!497!text:20",
@@ -30820,7 +30820,7 @@
     {
       "id": "event_mes_data.bin!1544!text:0",
       "en": "<0x1F40><0x1FB7><0x1F48><0x2135><0x232F><0x206E>Raul<0x206C><0x232C>\n<0x2214>Welcome to Raul's Seed\nStand!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F48><0x2135><0x232F><0x206E>Raul<0x206C><0x232C>\n<0x2214>Boas-vindas à banca de\nsementes do Raul!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F48><0x2135><0x232F><0x206E>Raul<0x206C><0x232C>\n<0x2214>Olá! Aqui é a barraca de\nsementes do Raul!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1544!text:1",
@@ -30835,7 +30835,7 @@
     {
       "id": "event_mes_data.bin!1544!text:3",
       "en": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>You don't have enough\nmoney! Come back\nwhen you do!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Não tem dinheiro suficiente!\nVolte quando tiver!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Ih, não tem dinheiro\nsuficiente! Volte outra hora!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1544!text:4",
@@ -30845,12 +30845,12 @@
     {
       "id": "event_mes_data.bin!1544!text:5",
       "en": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Oh? Your bag is full!\nYou can't fit anything\nmore in there!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Oh? Sua mochila está\ncheia! Não cabe mais nada aí!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Ué? Sua bolsa está cheia! Não\ncabe mais nada!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1544!text:6",
       "en": "<0x1F40><0x1FB7><0x1F4B><0x2135><0x2217>Oh? You changed your\nmind? Do you need\nanything else?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F4B><0x2135><0x2217>Oh? Mudou de ideia? Precisa de\nmais alguma coisa?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F4B><0x2135><0x2217>Ué? Mudou de ideia? Quer mais\nalguma coisa?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1544!text:7",
@@ -30880,7 +30880,7 @@
     {
       "id": "event_mes_data.bin!1545!text:0",
       "en": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nWelcome to Sherry's Tree\nSeeds.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nBoas-vindas à banca de\nsementes de árvores da Sherry.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FAB><0x1F48><0x2135><0x232F><0x206E>Sherry<0x206C><0x232C>\nOlá! Aqui é a barraca de\nsementes de árvores da Sherry.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1545!text:1",
@@ -30900,7 +30900,7 @@
     {
       "id": "event_mes_data.bin!1545!text:4",
       "en": "<0x1F40><0x1FAB><0x1F49><0x2135>Thank you very much!\nI appreciate your\nbusiness!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135>Muito obrigada! Agradeço pela\npreferência!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FAB><0x1F49><0x2135>Muito obrigada pela compra!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1545!text:5",
@@ -30940,7 +30940,7 @@
     {
       "id": "event_mes_data.bin!1546!text:0",
       "en": "<0x1F40><0x1FA8><0x1F48><0x2135><0x232F><0x206E>Lloyd<0x206C><0x232C>\nWelcome to my stall.\nTake a look around.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FA8><0x1F48><0x2135><0x232F><0x206E>Lloyd<0x206C><0x232C>\nBoas-vindas à minha banca.\nFique à vontade.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FA8><0x1F48><0x2135><0x232F><0x206E>Lloyd<0x206C><0x232C>\nOlá. Dê uma olhada na minha\nbarraca.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1546!text:1",
@@ -30955,7 +30955,7 @@
     {
       "id": "event_mes_data.bin!1546!text:3",
       "en": "<0x1F40><0x1FA8><0x1F4C><0x2135>This isn't enough\nmoney.\n<0x2390>",
-      "pt_BR": "<0x1F40><0x1FA8><0x1F4C><0x2135>Seu dinheiro não é suficiente.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FA8><0x1F4C><0x2135>Não tem dinheiro suficiente.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1546!text:4",
@@ -31000,7 +31000,7 @@
     {
       "id": "event_mes_data.bin!1547!text:0",
       "en": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nWelcome, welcome!\nFeel free to look around!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nBoas-vindas! Fique à vontade\npara dar uma olhada!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F48><0x2135><0x232F><0x206E>Felix<0x206C><0x232C>\nOlá! Dê uma boa olhada!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1547!text:1",
@@ -31020,12 +31020,12 @@
     {
       "id": "event_mes_data.bin!1547!text:4",
       "en": "<0x1F40><0x1FB3><0x1F49><0x2135>Nice purchase! I'm\nsure it will come in\nhandy!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F49><0x2135>Boa compra! Certamente será\nmuito útil!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F49><0x2135>Boa compra! Vai ser muito\nútil!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1547!text:5",
       "en": "<0x1F40><0x1FB3><0x1F4A><0x2135>Your bag is full! I can't\nsell this to you when your\nbag is like that!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135>Sua bolsa está cheia! Não\nposso vender com ela assim!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F4A><0x2135>Não posso vender! Sua bolsa\nestá cheia!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1547!text:6",
@@ -31045,7 +31045,7 @@
     {
       "id": "event_mes_data.bin!1547!text:9",
       "en": "<0x1F40><0x1FB3><0x1F49><0x2135>Thank you! This is quite\nnice! Is there something\nelse you want to sell?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB3><0x1F49><0x2135>Obrigado! Que beleza! Quer\nvender mais alguma coisa?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB3><0x1F49><0x2135>Muito obrigado! Quer vender\nmais alguma coisa?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1547!text:10",
@@ -31065,7 +31065,7 @@
     {
       "id": "event_mes_data.bin!1548!text:0",
       "en": "<0x1F40><0x1FBE><0x1F48><0x2135><0x232F><0x206E>Diego<0x206C><0x232C>\nWelcome to Diego's\nDelights!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135><0x232F><0x206E>Diego<0x206C><0x232C>\nBoas-vindas às Delícias\ndo Diego!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135><0x232F><0x206E>Diego<0x206C><0x232C>\nOlá! Aqui é a barraca Delícias\ndo Diego!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1548!text:1",
@@ -31075,7 +31075,7 @@
     {
       "id": "event_mes_data.bin!1548!text:2",
       "en": "<0x1F40><0x1FBE><0x1F48><0x2135>I see. Well, I'll be\nwaiting here if you\nchange your mind!",
-      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135>Entendo. Estarei aqui se\nmudar de ideia!"
+      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135>Tudo bem! Estarei aqui se\nmudar de ideia!"
     },
     {
       "id": "event_mes_data.bin!1548!text:3",
@@ -31085,12 +31085,12 @@
     {
       "id": "event_mes_data.bin!1548!text:4",
       "en": "<0x1F40><0x1FBE><0x1F48><0x2135>Thanks! I appreciate\nit!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135>Obrigado! Agradeço muito!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135>Muito obrigado pela compra!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1548!text:5",
       "en": "<0x1F40><0x1FBE><0x1F48><0x2135>Oh? Your bag is full! You\nneed to take something\nout of it!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135>Ah? Sua bolsa está cheia!\nPrecisa tirar algo dela!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBE><0x1F48><0x2135>Ué? Sua bolsa está cheia! Abra\num espacinho!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1548!text:6",
@@ -31130,7 +31130,7 @@
     {
       "id": "event_mes_data.bin!1549!text:0",
       "en": "<0x1F40><0x1FCA><0x1F48><0x2135><0x232F><0x206E>Chen<0x206C><0x232C>\nWelcome to my stand.\nPlease, take a look.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FCA><0x1F48><0x2135><0x232F><0x206E>Chen<0x206C><0x232C>\nBoas-vindas à minha banca.\nDê uma olhadinha.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FCA><0x1F48><0x2135><0x232F><0x206E>Chen<0x206C><0x232C>\nOlá! Pode dar uma olhadinha.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1549!text:1",
@@ -31140,12 +31140,12 @@
     {
       "id": "event_mes_data.bin!1549!text:2",
       "en": "<0x1F40><0x1FCA><0x1F48><0x2135>Oh, I see. Well, I look\nforward to seeing you\nagain.",
-      "pt_BR": "<0x1F40><0x1FCA><0x1F48><0x2135>Ah, entendo. Espero rever\nvocê em breve."
+      "pt_BR": "<0x1F40><0x1FCA><0x1F48><0x2135>Ah, tudo bem. Até uma próxima!"
     },
     {
       "id": "event_mes_data.bin!1549!text:3",
       "en": "<0x1F40><0x1FCA><0x1F4A><0x2135>Oh, you don't seem to have\nenough money. I'm sorry,\nbut I can't sell you this.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FCA><0x1F4A><0x2135>Parece que não tem dinheiro\nsuficiente. Desculpe, não\nposso vender isso a você.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FCA><0x1F4A><0x2135>Parece que não tem dinheiro\nsuficiente. Desculpe, não\nposso vender.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1549!text:4",
@@ -31190,12 +31190,12 @@
     {
       "id": "event_mes_data.bin!1550!text:0",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135><0x232F><0x206E>Enrique<0x206C><0x232C>\nWelcome to Enrique's Amazing\nAnimal Stand!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135><0x232F><0x206E>Enrique<0x206C><0x232C>\nBoas-vindas à incrível banca\nde animais do Enrique!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135><0x232F><0x206E>Enrique<0x206C><0x232C>\nOlá! Aqui é a incrível barraca\nde animais do Enrique!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1550!text:1",
       "en": "<0x1F40><0x1FBF><0x1F48><0x1F41><0x1FA4><0x1F48><0x2137><0x2333> I want to see animals.\n I want to see pets.\n Done.",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x1F41><0x1FA4><0x1F48><0x2137><0x2333> Ver animais de fazenda.\n Ver bichos de estimação.\n Terminar."
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x1F41><0x1FA4><0x1F48><0x2137><0x2333> Ver animais da fazenda.\n Ver animais de estimação.\n Terminar."
     },
     {
       "id": "event_mes_data.bin!1550!text:2",
@@ -31205,7 +31205,7 @@
     {
       "id": "event_mes_data.bin!1550!text:3",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135>Sorry, you're short on cash.\nCome back when you have\nmore money.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Desculpe, falta dinheiro.\nVolte quando tiver mais.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Ah, que pena, falta dinheiro!\nVolte outra hora.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1550!text:4",
@@ -31215,7 +31215,7 @@
     {
       "id": "event_mes_data.bin!1550!text:5",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135>Looks like you don't have\nanywhere to put them. I\ncan't sell 'em to you.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Parece que não tem onde\ncolocá-los. Não posso vender.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Não tem espaço para mais\nanimais. Não posso vender.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1550!text:6",
@@ -31230,7 +31230,7 @@
     {
       "id": "event_mes_data.bin!1550!text:8",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135>What do you want\nto name 'em?<0x2390><0x2709>",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Que nome quer dar ao bicho?<0x2390><0x2709>"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Que nome vai dar ao animal?<0x2390><0x2709>"
     },
     {
       "id": "event_mes_data.bin!1550!text:9",
@@ -31240,22 +31240,22 @@
     {
       "id": "event_mes_data.bin!1550!text:10",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135>Hold on! You don't\nhave enough troughs\nto feed 'em!<PAGE>But I can ask the carpenter\nto build you another trough!<PAGE>That'll be <0x206D><0x1000>G<0x206C> in total!\n<0x2332> Add another trough.\n Never mind.",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Espere! Faltam comedouros\npara alimentá-los!<PAGE>Mas posso pedir ao carpinteiro\nque construa outro comedouro!<PAGE>Fica tudo em <0x206D><0x1000>G<0x206C>!\n<0x2332> Adicionar comedouro.\n Deixa pra lá."
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Espere! Você precisa de mais\ncomedouros!<PAGE>Posso pedir para o carpinteiro\nconstruir mais um!<PAGE>Fica tudo em <0x206D><0x1000>G<0x206C>!\n<0x2332> Adicionar comedouro.\n Deixa pra lá."
     },
     {
       "id": "event_mes_data.bin!1550!text:11",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135>We're all sold out.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Vendemos tudo.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Os animais acabaram.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1550!text:12",
       "en": "<0x1F40><0x1FBF><0x1F48><0x2135>We're all sold out of pets.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Os bichos de estimação\nacabaram.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBF><0x1F48><0x2135>Os animais de estimação\nacabaram.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:0",
       "en": "<0x1F40><0x1FC2><0x1F48><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\nWelcome to\nZephyr Café.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F48><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\nBoas-vindas ao Café Zephyr.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F48><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\nOlá! Entre no Café Zephyr.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:1",
@@ -31275,17 +31275,17 @@
     {
       "id": "event_mes_data.bin!1551!text:4",
       "en": "<0x1F40><0x1FC2><0x1F49><0x2135>Thank you. I hope\nyou like it.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Muito obrigado. Espero que\ngoste.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Muito obrigada. Espero que\ngoste.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:5",
       "en": "<0x1F40><0x1FC2><0x1F4A><0x2135>Oh, it looks like you\ndon't have any more room\nin your bag...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F4A><0x2135>Ah, parece que não há mais\nespaço na sua bolsa...<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F4A><0x2135>Ah, parece que sua bolsa está\ncheia...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:6",
       "en": "<0x1F40><0x1FC2><0x1F4B><0x2135>Oh? Did you change\nyour mind? Do you\nwant something else?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F4B><0x2135>Oh? Mudou de ideia? Quer outra\ncoisa?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F4B><0x2135>Ah, mudou de ideia? Quer outra\ncoisa?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:7",
@@ -31300,7 +31300,7 @@
     {
       "id": "event_mes_data.bin!1551!text:9",
       "en": "<0x1F40><0x1FC2><0x1F49><0x2135>You're selling this?\nWhy, thank you.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Vai vender isso? Obrigado.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Vai vender isso? Obrigada.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:10",
@@ -31315,7 +31315,7 @@
     {
       "id": "event_mes_data.bin!1551!text:12",
       "en": "<0x1F40><0x1FC2><0x1F49><0x2135>Thank you! I'll teach you\nthe recipe as well!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Obrigado! Vou ensinar a\nreceita também!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Obrigada! Vou te ensinar a\nreceita também!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1551!text:13",
@@ -31325,7 +31325,7 @@
     {
       "id": "event_mes_data.bin!1552!text:0",
       "en": "<0x1F40><0x1FC1><0x1F48><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\nWelcome to our food\nstall.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC1><0x1F48><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\nBoas-vindas à nossa banca\nde comida.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC1><0x1F48><0x2135><0x232F><0x206E>Nellie<0x206C><0x232C>\nOlá! Dê uma olhada nos nossos\npratos.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1552!text:1",
@@ -31370,7 +31370,7 @@
     {
       "id": "event_mes_data.bin!1552!text:9",
       "en": "<0x1F40><0x1FC1><0x1F49><0x2135>You're selling this? \nThank you.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC1><0x1F49><0x2135>Vai vender isso? Obrigado.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC1><0x1F49><0x2135>Vai vender isso? Obrigada.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1552!text:10",
@@ -31385,7 +31385,7 @@
     {
       "id": "event_mes_data.bin!1552!text:12",
       "en": "<0x1F40><0x1FC1><0x1F49><0x2135>Thank you. I'll teach\nyou the recipe\nas well.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC1><0x1F49><0x2135>Obrigado. Vou ensinar a\nreceita também.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC1><0x1F49><0x2135>Obrigada. Vou te ensinar a\nreceita também.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1552!text:13",
@@ -31395,7 +31395,7 @@
     {
       "id": "event_mes_data.bin!1553!text:0",
       "en": "<0x1F40><0x1FBA><0x1F48><0x2135><0x232F><0x206E>Claire<0x206C><0x232C>\nOh, hello. Welcome to\nmy food stand!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBA><0x1F48><0x2135><0x232F><0x206E>Claire<0x206C><0x232C>\nAh, olá. Boas-vindas à minha\nbanca de comida!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBA><0x1F48><0x2135><0x232F><0x206E>Claire<0x206C><0x232C>\nAh, olá! Já viu o que preparei\nhoje?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1553!text:1",
@@ -31420,7 +31420,7 @@
     {
       "id": "event_mes_data.bin!1553!text:5",
       "en": "<0x1F40><0x1FBA><0x1F4A><0x2135>Your bag is full.\nYou'll need to\nmake some room.",
-      "pt_BR": "<0x1F40><0x1FBA><0x1F4A><0x2135>Sua bolsa está cheia. Você\nprecisa liberar espaço."
+      "pt_BR": "<0x1F40><0x1FBA><0x1F4A><0x2135>Sua bolsa está cheia. Precisa\ndeixar um espacinho."
     },
     {
       "id": "event_mes_data.bin!1553!text:6",
@@ -31440,7 +31440,7 @@
     {
       "id": "event_mes_data.bin!1553!text:9",
       "en": "<0x1F40><0x1FBA><0x1F49><0x2135>You'll sell it? \nThanks.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBA><0x1F49><0x2135>Vai vender? Obrigado.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBA><0x1F49><0x2135>Vai vender? Obrigada.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1553!text:10",
@@ -31455,7 +31455,7 @@
     {
       "id": "event_mes_data.bin!1553!text:12",
       "en": "<0x1F40><0x1FBA><0x1F49><0x2135>Thanks! I'll throw in\nthe recipe for you,\ntoo!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FBA><0x1F49><0x2135>Obrigado! Vou ensinar a\nreceita de brinde!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FBA><0x1F49><0x2135>Obrigada! A receita é por\nminha conta!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1553!text:13",
@@ -31465,7 +31465,7 @@
     {
       "id": "event_mes_data.bin!1554!text:0",
       "en": "<0x1F40><0x1FC2><0x1F48><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\nWelcome to my\ncafé.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F48><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\nBoas-vindas ao meu café.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F48><0x2135><0x232F><0x206E>Joan<0x206C><0x232C>\nOlá! Que bom que veio ao meu\ncafé.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1554!text:1",
@@ -31485,17 +31485,17 @@
     {
       "id": "event_mes_data.bin!1554!text:4",
       "en": "<0x1F40><0x1FC2><0x1F49><0x2135>Thank you. I hope\nyou like it.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Muito obrigado. Espero que\ngoste.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Muito obrigada. Espero que\ngoste.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1554!text:5",
       "en": "<0x1F40><0x1FC2><0x1F4A><0x2135>Oh, it looks like you\ndon't have any more room\nin your bag...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F4A><0x2135>Ah, parece que não há mais\nespaço na sua bolsa...<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F4A><0x2135>Ah, parece que sua bolsa está\ncheia...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1554!text:6",
       "en": "<0x1F40><0x1FC2><0x1F4B><0x2135>What's that?\nYou changed your mind?\nAnything else?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F4B><0x2135>O quê? Mudou de ideia?\nAlgo mais?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F4B><0x2135>Ah, mudou de ideia? Mais\nalguma coisa?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1554!text:7",
@@ -31510,7 +31510,7 @@
     {
       "id": "event_mes_data.bin!1554!text:9",
       "en": "<0x1F40><0x1FC2><0x1F49><0x2135>You'll sell it?\nWhy thank you.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Vai vender? Ora, obrigado.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Vai vender? Ora, obrigada.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1554!text:10",
@@ -31525,7 +31525,7 @@
     {
       "id": "event_mes_data.bin!1554!text:12",
       "en": "<0x1F40><0x1FC2><0x1F49><0x2135>Thank you! I'll teach you\nthe recipe as well!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Obrigado! Vou ensinar a\nreceita também!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC2><0x1F49><0x2135>Obrigada! Vou te ensinar a\nreceita também!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1554!text:13",
@@ -31535,17 +31535,17 @@
     {
       "id": "event_mes_data.bin!1555!text:0",
       "en": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nGlad you came. Welcome\nto Wilbur's Workshop!<PAGE>Being a master carpenter, I\ncan increase the amount of\nfields or storage you have.<PAGE>Just let me know if\nthere's anything I can\ndo for you.<PAGE>So, what'll it be?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nQue bom que veio. Boas-vindas\nà oficina do Wilbur!<PAGE>Sou mestre carpinteiro e posso\naumentar suas áreas de cultivo\nou seu depósito.<PAGE>É só me dizer se precisar de\nalguma coisa.<PAGE>Então, o que deseja?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nQue bom que veio à oficina do\nWilbur!<PAGE>Sou carpinteiro. Posso ampliar\nsuas áreas de cultivo ou seu\ndepósito.<PAGE>É só me dizer se precisar de\nalguma coisa.<PAGE>Então, o que deseja?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:1",
       "en": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nNice to see you. Welcome\nto Wilbur's Workshop!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nQue bom ver você. Boas-vindas\nà oficina do Wilbur!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135><0x232F><0x206E>Wilbur<0x206C><0x232C>\nQue bom ver você por aqui!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:2",
       "en": "<0x1F40><0x1FB9><0x1F49><0x2135>Your farm is perfect!\nThere's nothing more I\ncan do to improve it!",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F49><0x2135>Sua fazenda está perfeita!\nNão há mais o que melhorar!"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F49><0x2135>Sua fazenda já tem tudo! Não\ndá para melhorar mais nada!"
     },
     {
       "id": "event_mes_data.bin!1555!text:3",
@@ -31565,7 +31565,7 @@
     {
       "id": "event_mes_data.bin!1555!text:6",
       "en": "<0x1F40><0x1FB9><0x1F48><0x2135>Being a master carpenter, I\ncan increase the amount of\nfields or storage you have.<PAGE>Just let me know if\nthere's anything I can\ndo for you.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135>Sou mestre carpinteiro e posso\naumentar suas áreas de cultivo\nou seu depósito.<PAGE>É só me dizer se precisar de\nalguma coisa.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135>Sou carpinteiro. Posso ampliar\nsuas áreas de cultivo ou seu\ndepósito.<PAGE>É só me dizer se precisar de\nalguma coisa.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:7",
@@ -31600,12 +31600,12 @@
     {
       "id": "event_mes_data.bin!1555!text:13",
       "en": "<0x1F40><0x1FB9><0x1F4B><0x2135>Sorry, I can't do any more\nwork on that this week...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F4B><0x2135>Desculpe, não posso fazer\nmais esse serviço esta semana.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F4B><0x2135>Foi mal, não posso pegar mais\nencomendas esta semana.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:14",
       "en": "<0x1F40><0x1FB9><0x1F49><0x2135>I can't add any more fields\nto your farm!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F49><0x2135>Não posso adicionar mais\náreas de cultivo à fazenda!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F49><0x2135>Não dá para ampliar mais a sua\nplantação!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:15",
@@ -31620,12 +31620,12 @@
     {
       "id": "event_mes_data.bin!1555!text:17",
       "en": "<0x1F40><0x1FB9><0x1F48><0x2135>Adding fields means you\ncan grow more crops.\nI'll need <0x206D><0x1000>G<0x206C>.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135>Mais áreas de cultivo permitem\nplantar mais. Vou precisar de\n<0x206D><0x1000>G<0x206C>.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135>Ampliando a plantação, você\npoderá plantar mais. Vou\nprecisar de <0x206D><0x1000>G<0x206C>.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:18",
       "en": "<0x1F40><0x1FB9><0x1F48><0x2135>Expanding storage allows\nyou to store more items.\nI'll need <0x206D><0x1000>G<0x206C>.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135>Ampliar o depósito permite\nguardar mais itens. Preciso de\n<0x206D><0x1000>G<0x206C>.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F48><0x2135>Com um depósito maior, vai\npoder guardar mais coisas.\nPreciso de <0x206D><0x1000>G<0x206C>.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:19",
@@ -31650,7 +31650,7 @@
     {
       "id": "event_mes_data.bin!1555!text:23",
       "en": "<0x1F40><0x1FB9><0x1F4A><0x2135>You don't have enough gold!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB9><0x1F4A><0x2135>Não tem ouro suficiente!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB9><0x1F4A><0x2135>Não tem dinheiro suficiente!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1555!text:24",
@@ -31660,17 +31660,17 @@
     {
       "id": "event_mes_data.bin!1556!text:0",
       "en": "<0x1F40><0x1FC7><0x1F48><0x2135><0x232F><0x206E>Gannon<0x206C><0x232C>\nGlad ya came! Welcome\nto Gannon's Carpentry!<PAGE>I can make yer stall bigger,\nor fix your storage up so\nstuff in there lasts longer!<PAGE><0x1F40><0x1FC7><0x1F49><0x2135>I can do one job fer ya each\nbazaar, so let me know if ya\nneed any work done!<PAGE><0x1F40><0x1FC7><0x1F48><0x2135>So, what'll it be?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135><0x232F><0x206E>Gannon<0x206C><0x232C>\nQue bom que veio! Boas-vindas\nà carpintaria do Gannon!<PAGE>Posso aumentar sua banca ou\nmelhorar o depósito pra suas\ncoisas durarem mais!<PAGE><0x1F40><0x1FC7><0x1F49><0x2135>Faço um serviço por bazar.\nAvise se precisar de alguma\ncoisa!<PAGE><0x1F40><0x1FC7><0x1F48><0x2135>Então, o que deseja?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135><0x232F><0x206E>Gannon<0x206C><0x232C>\nOlá! Que bom que veio à\ncarpintaria do Gannon!<PAGE>Posso aumentar sua barraca ou\nmelhorar o depósito pra suas\ncoisas durarem mais!<PAGE><0x1F40><0x1FC7><0x1F49><0x2135>Aceito uma encomenda por\nbazar. É só pedir!<PAGE><0x1F40><0x1FC7><0x1F48><0x2135>Então, o que deseja?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:1",
       "en": "<0x1F40><0x1FC7><0x1F48><0x2135><0x232F><0x206E>Gannon<0x206C><0x232C>\nGlad ya came! Welcome\nto Gannon's Carpentry!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135><0x232F><0x206E>Gannon<0x206C><0x232C>\nQue bom que veio! Boas-vindas\nà carpintaria do Gannon!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135><0x232F><0x206E>Gannon<0x206C><0x232C>\nQue bom que veio!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:2",
       "en": "<0x1F40><0x1FC7><0x1F49><0x2135>Yer stall and storage are as\ngood as they're gonna get!\nI can't make 'em any better!",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F49><0x2135>Sua banca e seu depósito\nestão no máximo! Não dá\npra melhorar mais!"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F49><0x2135>Sua barraca e seu depósito\nestão no máximo! Não dá\npra melhorar mais!"
     },
     {
       "id": "event_mes_data.bin!1556!text:3",
@@ -31690,12 +31690,12 @@
     {
       "id": "event_mes_data.bin!1556!text:6",
       "en": "<0x1F40><0x1FC7><0x1F48><0x2135>I can make yer stall bigger,\nor fix your storage up so\nstuff in there lasts longer!<PAGE>I can do one job fer ya each\nbazaar, so let me know if ya\nneed any work done!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135>Posso aumentar sua banca ou\nmelhorar o depósito pra suas\ncoisas durarem mais!<PAGE>Faço um serviço por bazar.\nAvise se precisar de alguma\ncoisa!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135>Posso aumentar sua barraca ou\nmelhorar o depósito pra suas\ncoisas durarem mais!<PAGE>Aceito uma encomenda por\nbazar. É só pedir!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:7",
       "en": "<0x1F40><0x1FC7><0x1F48><0x1F41><0x1FA4><0x1F48><0x2137><0x2333> Make stall bigger.\n Upgrade storage.\n Never mind.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x1F41><0x1FA4><0x1F48><0x2137><0x2333> Aumentar banca.\n Melhorar depósito.\n Deixa pra lá.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x1F41><0x1FA4><0x1F48><0x2137><0x2333> Ampliar barraca.\n Melhorar depósito.\n Deixa pra lá.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:8",
@@ -31725,7 +31725,7 @@
     {
       "id": "event_mes_data.bin!1556!text:13",
       "en": "<0x1F40><0x1FC7><0x1F4B><0x2135>I can't do any more work on\nthat this week... Sorry...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F4B><0x2135>Não posso fazer mais esse\nserviço esta semana... Foi\nmal.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F4B><0x2135>Não posso pegar mais\nencomendas esta semana. Foi\nmal.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:14",
@@ -31740,22 +31740,22 @@
     {
       "id": "event_mes_data.bin!1556!text:16",
       "en": "<0x1F40><0x1FC7><0x1F49><0x2135>Sorry! I can't make your\nstall any bigger!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F49><0x2135>Desculpe! Não posso aumentar\nmais sua banca!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F49><0x2135>Desculpe! Não posso aumentar\nmais sua barraca!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:17",
       "en": "<0x1F40><0x1FC7><0x1F48><0x2135>If ya make yer stall bigger,\nyou can sell more items!\nIt'll cost <0x206D><0x1000>G<0x206C>.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135>Com uma banca maior, pode\nvender mais itens! Vai\ncustar <0x206D><0x1000>G<0x206C>.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135>Com uma barraca maior, pode\nvender mais coisas! Vai custar\n<0x206D><0x1000>G<0x206C>.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:18",
       "en": "<0x1F40><0x1FC7><0x1F48><0x2135>Upgrading your storage'll\nmake yer stuff last longer!\nIt'll cost <0x206D><0x1000>G<0x206C>.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135>Melhorar o depósito faz seus\nitens durarem mais! Custa\n<0x206D><0x1000>G<0x206C>.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135>Com a melhoria, os produtos\nvão durar mais no depósito!\nCusta <0x206D><0x1000>G<0x206C>.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:19",
       "en": "<0x1F40><0x1FC7><0x1F48><0x2135>Is <0x206D><0x1000>G<0x206C> OK?\n<0x2332> Make stall bigger.\n Never mind.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135><0x206D><0x1000>G<0x206C> está bom?\n<0x2332> Aumentar banca.\n Deixa pra lá.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC7><0x1F48><0x2135><0x206D><0x1000>G<0x206C> está bom?\n<0x2332> Ampliar barraca.\n Deixa pra lá.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1556!text:20",
@@ -32075,7 +32075,7 @@
     {
       "id": "event_mes_data.bin!1558!text:1",
       "en": "Welcome, welcome!\nWould you like your\nfortune read?<0x2390>",
-      "pt_BR": "Boas-vindas! Gostaria de\nconhecer seu futuro?<0x2390>"
+      "pt_BR": "Olá! Quer saber o que o futuro\nlhe reserva?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1558!text:2",
@@ -32085,12 +32085,12 @@
     {
       "id": "event_mes_data.bin!1558!text:3",
       "en": "<0x1F43>Well, I suppose there is a\nneed for some mystery in\nlife...",
-      "pt_BR": "<0x1F43>Bem, acho que é preciso um\npouco de mistério na vida..."
+      "pt_BR": "<0x1F43>Bem, um pouco de mistério na\nvida faz bem..."
     },
     {
       "id": "event_mes_data.bin!1558!text:4",
       "en": "<0x1F43>You don't have enough\nmoney. I'm sorry, but you'll\nhave to come back later.",
-      "pt_BR": "<0x1F43>Não tem dinheiro suficiente.\nSinto muito, mas terá de\nvoltar mais tarde."
+      "pt_BR": "<0x1F43>Não tem dinheiro suficiente.\nSinto muito. Volte outra hora."
     },
     {
       "id": "event_mes_data.bin!1558!text:5",
@@ -32100,7 +32100,7 @@
     {
       "id": "event_mes_data.bin!1558!text:6",
       "en": "So, did that enlighten you\nat all? Feel free to come\nback any time!",
-      "pt_BR": "Isso lhe trouxe alguma luz?\nVolte sempre que quiser!"
+      "pt_BR": "Já consegue enxergar um\ncaminho? Volte sempre que\nquiser!"
     },
     {
       "id": "event_mes_data.bin!1558!text:7",
@@ -32175,42 +32175,42 @@
     {
       "id": "event_mes_data.bin!1558!text:21",
       "en": "Your lucky color is red.\nBeing active will bring\nyou fortune.",
-      "pt_BR": "Sua cor da sorte é vermelho.\nSer ativo trará fortuna."
+      "pt_BR": "Sua cor da sorte é o vermelho.\nQuem tem iniciativa atrai a\nsorte."
     },
     {
       "id": "event_mes_data.bin!1558!text:22",
       "en": "Your lucky color is orange.\nYou will sense great love\nfrom those around you.",
-      "pt_BR": "Sua cor da sorte é laranja.\nSentirá muito amor de quem\nestá à sua volta."
+      "pt_BR": "Sua cor da sorte é o laranja.\nVai receber muito carinho das\npessoas ao seu redor."
     },
     {
       "id": "event_mes_data.bin!1558!text:23",
       "en": "Your lucky color is yellow.\nThink positively, and good\nfortune will follow.",
-      "pt_BR": "Sua cor da sorte é amarelo.\nPense positivo e a boa sorte\nvirá."
+      "pt_BR": "Sua cor da sorte é o amarelo.\nPense positivo e a sorte virá."
     },
     {
       "id": "event_mes_data.bin!1558!text:24",
       "en": "Your lucky color is green.\nModeration will lead to a\npeaceful and balanced life.",
-      "pt_BR": "Sua cor da sorte é verde.\nA moderação trará paz e\nequilíbrio à sua vida."
+      "pt_BR": "Sua cor da sorte é o verde.\nA moderação trará paz e\nequilíbrio à sua vida."
     },
     {
       "id": "event_mes_data.bin!1558!text:25",
       "en": "Your lucky color is blue.\nYou will discover something\nnew about yourself.",
-      "pt_BR": "Sua cor da sorte é azul.\nDescobrirá algo novo sobre\nsi mesmo."
+      "pt_BR": "Sua cor da sorte é o azul. Vai\ndescobrir algo novo sobre\nvocê."
     },
     {
       "id": "event_mes_data.bin!1558!text:26",
       "en": "Your lucky color is purple.\nSomeone new may soon come\ninto your life.",
-      "pt_BR": "Sua cor da sorte é roxo.\nAlguém novo pode entrar em\nsua vida em breve."
+      "pt_BR": "Sua cor da sorte é o roxo.\nAlguém novo pode entrar em\nsua vida em breve."
     },
     {
       "id": "event_mes_data.bin!1558!text:27",
       "en": "Your lucky color is black.\nYou should express\nyour individuality.",
-      "pt_BR": "Sua cor da sorte é preto.\nExpresse sua\nindividualidade."
+      "pt_BR": "Sua cor da sorte é o preto.\nMostre quem você é de verdade."
     },
     {
       "id": "event_mes_data.bin!1558!text:28",
       "en": "Your lucky color is white.\nBeing honest will bring\nyou happiness.",
-      "pt_BR": "Sua cor da sorte é branco.\nA honestidade lhe trará\nfelicidade."
+      "pt_BR": "Sua cor da sorte é o branco.\nA honestidade lhe trará\nfelicidade."
     },
     {
       "id": "event_mes_data.bin!1558!text:29",
@@ -32220,7 +32220,7 @@
     {
       "id": "event_mes_data.bin!1558!text:30",
       "en": "You may have a chance\nmeeting where you\nleast expect it.",
-      "pt_BR": "Pode haver um encontro\ncasual onde menos espera."
+      "pt_BR": "Você pode encontrar alguém\nonde menos espera."
     },
     {
       "id": "event_mes_data.bin!1558!text:31",
@@ -32230,32 +32230,32 @@
     {
       "id": "event_mes_data.bin!1558!text:32",
       "en": "You are very close to\nreaching your goal.\nDon't give up now.",
-      "pt_BR": "Está perto de atingir seu\nobjetivo. Não desista agora."
+      "pt_BR": "Seu objetivo está mais perto\ndo que imagina. Não desista\nagora."
     },
     {
       "id": "event_mes_data.bin!1558!text:33",
       "en": "You should carefully choose\nwhat you want to buy\nbefore you shop.",
-      "pt_BR": "Escolha bem o que deseja\ncomprar antes de ir às\ncompras."
+      "pt_BR": "Antes de sair comprando, pense\nno que realmente precisa."
     },
     {
       "id": "event_mes_data.bin!1558!text:34",
       "en": "You have become selfish\nwithout realizing it. Treat\nothers with more respect.",
-      "pt_BR": "Ficou egoísta sem perceber.\nTrate os outros com mais\nrespeito."
+      "pt_BR": "Talvez esteja pensando só em\nvocê sem perceber. Trate os\noutros com mais respeito."
     },
     {
       "id": "event_mes_data.bin!1558!text:35",
       "en": "Don't be so impatient.\nSometimes a nice, relaxing\nday is all you need.",
-      "pt_BR": "Não tenha tanta pressa. Às\nvezes, basta um dia calmo\ne relaxante."
+      "pt_BR": "Não tenha tanta pressa. Às\nvezes, tudo o que precisamos é\nde um dia tranquilo."
     },
     {
       "id": "event_mes_data.bin!1558!text:36",
       "en": "Don't be distracted by\nchanges you can't control.\nFollow your own path.",
-      "pt_BR": "Não se distraia com mudanças\nfora de seu controle. Siga\nseu próprio caminho."
+      "pt_BR": "Não se preocupe com mudanças\nque não pode controlar. Siga\nseu próprio caminho."
     },
     {
       "id": "event_mes_data.bin!1558!text:37",
       "en": "You would do well to listen\nto your elders.",
-      "pt_BR": "Faria bem em ouvir as\npessoas mais velhas."
+      "pt_BR": "Vale a pena ouvir o conselho\ndos mais velhos."
     },
     {
       "id": "event_mes_data.bin!1558!text:38",
@@ -32275,7 +32275,7 @@
     {
       "id": "event_mes_data.bin!1558!text:41",
       "en": "Just be yourself, and\nothers will like you for\nwho you are.",
-      "pt_BR": "Seja você mesmo e os outros\ngostarão de quem você é."
+      "pt_BR": "Nunca deixe de ser quem você\né. As pessoas vão gostar\ndisso."
     },
     {
       "id": "event_mes_data.bin!1558!text:42",
@@ -32290,7 +32290,7 @@
     {
       "id": "event_mes_data.bin!1558!text:44",
       "en": "You will have great success\nin love. I see romance\nin your future.",
-      "pt_BR": "Terá muito sucesso no amor.\nVejo romance no seu futuro."
+      "pt_BR": "A sorte está do seu lado no\namor. Vejo romance no seu\nfuturo."
     },
     {
       "id": "event_mes_data.bin!1558!text:45",
@@ -32310,17 +32310,17 @@
     {
       "id": "event_mes_data.bin!1558!text:48",
       "en": "Relaxing is nice, but try\nadding some excitement\nto your life.",
-      "pt_BR": "Relaxar é bom, mas tente\nadicionar um pouco de emoção\nà vida."
+      "pt_BR": "Relaxar é bom, mas tente\ntrazer um pouco mais de\naventura pra sua vida."
     },
     {
       "id": "event_mes_data.bin!1558!text:49",
       "en": "Relaxing is nice, but try\nadding some excitement\nto your life.",
-      "pt_BR": "Relaxar é bom, mas tente\nadicionar um pouco de emoção\nà vida."
+      "pt_BR": "Relaxar é bom, mas tente\ntrazer um pouco mais de\naventura pra sua vida."
     },
     {
       "id": "event_mes_data.bin!1558!text:50",
       "en": "Jumping will bring you\nhappiness.\nGo on, jump!",
-      "pt_BR": "Pular lhe trará felicidade.\nVamos lá, pule!"
+      "pt_BR": "Pular vai trazer alegria!\nVamos lá, pule!"
     },
     {
       "id": "event_mes_data.bin!1559!text:0",
@@ -32330,7 +32330,7 @@
     {
       "id": "event_mes_data.bin!1559!text:1",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135><0x232F><0x206E>Isaac<0x206C><0x232C>\nHello there, welcome to\nIsaac's Info Center.<PAGE>Would you like to\nknow all kinds of\n<0x232D>inside info, <0x232A>?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135><0x232F><0x206E>Isaac<0x206C><0x232C>\nOlá, boas-vindas à central\nde informações do Isaac.<PAGE>Quer saber todo tipo de\n<0x232D>informação secreta, <0x232A>?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135><0x232F><0x206E>Isaac<0x206C><0x232C>\nOlá! Aqui é a central de\ninformações do Isaac.<PAGE>Quer ouvir umas <0x232D>informações\nsecretas, <0x232A>?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:2",
@@ -32340,7 +32340,7 @@
     {
       "id": "event_mes_data.bin!1559!text:3",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>I see...\nI have <0x232D>many things<0x232C>\nto tell you... Oh, well...",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Entendo... Tenho <0x232D>muitas\ncoisas<0x232C> para lhe contar...\nQue pena..."
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Entendo... Tenho <0x232D>tanta coisa<0x232C>\npra contar... Que pena..."
     },
     {
       "id": "event_mes_data.bin!1559!text:4",
@@ -32355,7 +32355,7 @@
     {
       "id": "event_mes_data.bin!1559!text:6",
       "en": "<0x1F40><0x1FC0><0x1F49><0x2135>If any other hot info comes\nalong, you'll certainly\nhear about it.",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F49><0x2135>Se aparecer qualquer novidade\nquente, você vai saber!"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F49><0x2135>Se aparecer alguma novidade,\nvocê vai saber!"
     },
     {
       "id": "event_mes_data.bin!1559!text:7",
@@ -32430,17 +32430,17 @@
     {
       "id": "event_mes_data.bin!1559!text:21",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>You know the basket in front\nof your house that you\nthrow items into?<PAGE>If you get a \"GOOD\" or\n\"GREAT,\" your Stamina will\ngo up a little.<PAGE>You'll be able to tell by\nlooking at your Stamina\ngauge in the left corner.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Sabe aquela cesta na frente\nde casa em que você joga\nobjetos?<PAGE>Se conseguir \"BOM\" ou \"ÓTIMO\",\nsua energia subirá um pouco.<PAGE>Dá para perceber observando\no medidor de energia no\ncanto esquerdo.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Sabe aquela cesta na frente de\ncasa onde você joga os itens?<PAGE>Se conseguir \"BOM\" ou \"ÓTIMO\",\nrecupera um pouco de energia.<PAGE>Dá pra ver na barra de energia\nno canto esquerdo.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:22",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>I like cows. They're\nalways so calm and\namiable.<PAGE>Animals may seem alike, but\nthey all have distinct\npersonalities.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>That's what makes them so\nfascinating!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Gosto de vacas. São sempre\ntão calmas e amigáveis.<PAGE>Os animais parecem iguais,\nmas têm personalidades bem\ndiferentes.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>É isso que os torna tão\nfascinantes!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Gosto de vacas. São tão calmas\ne dóceis.<PAGE>Os animais parecem iguais,\nmas têm personalidades bem\ndiferentes.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>É isso que acho tão\ninteressante!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:23",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>So how do you like the\nbazaar? There's lots of\nstalls and products!<PAGE>Each stall offers\nits own unique\nitems!<PAGE><0x222C>Take the time to look around\nat each stall!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Está gostando do bazar? Há\nmuitas bancas e produtos!<PAGE>Cada banca oferece itens\núnicos!<PAGE><0x222C>Reserve um tempo para olhar\ncada banca!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Está gostando do bazar? Há\nmuitas barracas e produtos!<PAGE>Cada barraca oferece itens\núnicos!<PAGE><0x222C>Não deixe de passar em cada\nbarraca!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:24",
@@ -32450,32 +32450,32 @@
     {
       "id": "event_mes_data.bin!1559!text:25",
       "en": "<0x1F40><0x1FC0><0x1F4A><0x2135>Have you ever accidently\nmistreated your animals,\n<0x232A>?<PAGE><0x1F40><0x1FC0><0x1F4B><0x2135>For example, have you hit\nthem with tools, or left\nthem out during a storm?<PAGE>You will have to be very\nkind to your animals to\nmake up for what you did.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F4A><0x2135>Já maltratou sem querer\nseus animais, <0x232A>?<PAGE><0x1F40><0x1FC0><0x1F4B><0x2135>Por exemplo, bateu neles com\nferramentas ou os deixou fora\ndurante uma tempestade?<PAGE>Terá que tratar os animais\ncom muito carinho para\ncompensar o que fez.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F4A><0x2135>Já maltratou sem querer\nseus animais, <0x232A>?<PAGE><0x1F40><0x1FC0><0x1F4B><0x2135>Por exemplo, bateu neles com\nferramentas ou os deixou fora\ndurante uma tempestade?<PAGE>Depois disso, dê bastante\ncarinho aos animais pra\ncompensar.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:26",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Some people think animals\ndon't feel emotions, but\nthat's not true.<PAGE>They love and care for\none another, just\nlike we do.<PAGE>Is there someone you love\nand care for in your life,\n<0x232A>?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Algumas pessoas acham que\nanimais não têm sentimentos,\nmas isso não é verdade.<PAGE>Eles amam e cuidam uns dos\noutros, assim como nós.<PAGE>Há alguém que você ama e\ncuida em sua vida, <0x232A>?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Algumas pessoas acham que\nanimais não têm sentimentos,\nmas isso não é verdade.<PAGE>Eles amam e cuidam uns dos\noutros, assim como nós.<PAGE>Tem alguém especial de quem\nvocê cuida, <0x232A>?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:27",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>It's said that dogs are\nman's best friend.<PAGE>In addition to humans,\nthough, dogs also like\ncows and sheep.<PAGE>Do you have any dogs on\nyour farm, <0x232A>?<PAGE>They can help you take\ncare of any cows and\nsheep you have.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Dizem que o cão é o melhor\namigo do homem.<PAGE>Além de humanos, os cães\ngostam de vacas e ovelhas.<PAGE>Tem cães na sua fazenda,\n<0x232A>?<PAGE>Eles podem ajudar a cuidar\ndas suas vacas e ovelhas.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Dizem que o cão é o melhor\namigo do homem.<PAGE>Além da gente, os cães gostam\nde vacas e ovelhas.<PAGE>Tem cães na sua fazenda,\n<0x232A>?<PAGE>Eles podem ajudar a cuidar\ndas suas vacas e ovelhas.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:28",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Although cats can seem\naloof, they actually\nlike humans.<PAGE>And surprisingly, they\nalso like chicks and\nchickens as well.<PAGE>Do you have any cats on\nyour farm, <0x232A>?\n<PAGE>They can help you take\ncare of any chicks or\nchickens you have.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Embora pareçam indiferentes,\nos gatos gostam de humanos.<PAGE>E, por incrível que pareça,\ntambém gostam de pintinhos\ne galinhas.<PAGE>Tem gatos na sua fazenda,\n<0x232A>?\n<PAGE>Eles podem ajudar a cuidar\ndos seus pintinhos e\ngalinhas.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Por mais que pareçam\ndistantes, os gatos gostam da\ngente.<PAGE>E, por incrível que pareça,\ntambém gostam de pintinhos\ne galinhas.<PAGE>Tem gatos na sua fazenda,\n<0x232A>?\n<PAGE>Eles podem ajudar a cuidar\ndos seus pintinhos e\ngalinhas.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:29",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Do you like horses,\n<0x232A>?<PAGE>They're very useful\nanimals, you know.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>You can ride them around\ntown, and cut down on\nyour travel time!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Gosta de cavalos, <0x232A>?<PAGE>São animais muito úteis,\nsabe?<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>Pode montar neles pela vila\ne economizar tempo nas suas\nviagens!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Gosta de cavalos, <0x232A>?<PAGE>São animais muito úteis,\nsabe?<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>Dá pra cavalgar pela vila e\nchegar mais rápido aonde\nquiser!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:30",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Here's a tip that might be\nhelpful for you, <0x232A>.<PAGE>Did you know that your bell\nhas a certain range in which\nit can be heard?<PAGE>Try ringing it in different\nspots and see what happens!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Aqui vai uma dica que pode\nlhe ajudar, <0x232A>.<PAGE>Sabia que seu sino tem um\ncerto alcance sonoro?<PAGE>Tente tocar o sino em\nlugares diferentes e veja\no que acontece!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Aqui vai uma dica que pode\najudar, <0x232A>.<PAGE>Sabia que o som do sino só\nchega até certa distância?<PAGE>Tente tocar o sino em\nlugares diferentes e veja\no que acontece!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:31",
@@ -32485,27 +32485,27 @@
     {
       "id": "event_mes_data.bin!1559!text:32",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Everybody lives their life\naccording to a schedule.<PAGE>Observe where people\nusually spend their time\nduring the day.<PAGE>That way, when you need them\nfor something, it'll make\nfinding them much easier! <0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Todo mundo vive conforme\numa rotina.<PAGE>Observe onde as pessoas\ncostumam passar o tempo\ndurante o dia.<PAGE>Assim, quando precisar de\nalguém, será muito mais\nfácil encontrá-lo! <0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Todo mundo tem sua própria\nrotina.<PAGE>Observe onde as pessoas\ncostumam passar o tempo\ndurante o dia.<PAGE>Assim, quando precisar de\nalguém, vai ser bem mais fácil\nachar a pessoa! <0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:33",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>How's the bazaar going? What\nkind of things do you have\nfor sale right now?<PAGE>You know the prices of your\nitems will change depending\non their quality, right?<PAGE>Therefore, sell high-quality\nproducts at the bazaar, and\nyou'll make lots of money!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Como vai o bazar? Que tipo\nde coisa está vendendo\nagora?<PAGE>Sabe que os preços dos itens\nvariam de acordo com a\nqualidade, né?<PAGE>Venda produtos de alta\nqualidade no bazar e\nganhará muito dinheiro!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Como vai o bazar? Que tipo\nde coisa está vendendo\nagora?<PAGE>Sabe que os preços dos itens\nvariam de acordo com a\nqualidade, né?<PAGE>Produtos de boa qualidade\nvendem bem e rendem muito\ndinheiro!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:34",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>How's the bazaar?\nAre you getting\nlots of customers?<PAGE>Customers will always\nhave their preferences\nfor products.<PAGE>Always check out the\nlatest trends. It's\nvery important!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Como vai o bazar? Tem\nrecebido muitos clientes?<PAGE>Os clientes sempre têm\npreferências por produtos.<PAGE>Confira sempre as últimas\ntendências. É muito\nimportante!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Como vai o bazar? Tem\nrecebido muitos clientes?<PAGE>Os clientes têm produtos de\nque gostam mais.<PAGE>Fique de olho no que está\nfazendo sucesso. É muito\nimportante!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:35",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>It's cold in the river! I've\nfallen in a few times!\n<PAGE>But when I was underwater,\nI thought I saw something\nshiny down there...<PAGE>Maybe you'll see it if you\nfall in the river, too.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>A água do rio é gelada! Já\ncaí nele algumas vezes!\n<PAGE>Mas quando estava debaixo\nd'água, achei que vi algo\nbrilhante...<PAGE>Talvez também veja se cair\nno rio.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>A água do rio é gelada! Já\ncaí nele algumas vezes!\n<PAGE>Mas lá no fundo, acho que vi\nalgo brilhando...<PAGE>Talvez também veja se cair\nno rio.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:36",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Hmmm? Why am I in\ncharge of running\nthe Info Center?<PAGE>Well, there's a\nlot of reasons,\nactually...<PAGE><0x270B>And they're all secret...!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Hmm? Por que sou responsável\npela central de informações?<PAGE>Na verdade, há muitos\nmotivos...<PAGE><0x270B>E todos são segredo...!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Hmm? Por que sou responsável\npela central de informações?<PAGE>Bom, tem vários motivos...<PAGE><0x270B>E todos são segredo...!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:37",
@@ -32515,17 +32515,17 @@
     {
       "id": "event_mes_data.bin!1559!text:38",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Fish have their favorite\nplaces, too.<PAGE>The water upstream is\nquite different from\nthe water downstream.<PAGE>Try fishing all over\ntown to find out what\nfish live where.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Os peixes também têm seus\nlugares favoritos.<PAGE>A água rio acima é bem\ndiferente da água rio abaixo.<PAGE>Experimente pescar pela\nvila para descobrir onde\nvive cada peixe.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Os peixes também têm seus\nlugares favoritos.<PAGE>A correnteza rio acima é bem\ndiferente da correnteza mais\nabaixo.<PAGE>Experimente pescar pela\nvila para descobrir onde\nvive cada peixe.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:39",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>I saw an interesting-looking\nfish near the grinding\nwindmill!<PAGE>It could be a new and\nundiscovered species!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Vi um peixe bem curioso\nperto do moinho de moagem!<PAGE>Pode ser uma espécie nova\ne desconhecida!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Vi um peixe bem curioso\nperto do moinho de moagem!<PAGE>Talvez seja uma espécie que\nninguém conhece!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:40",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>In life, you will have\nrainy days and windy days.<PAGE>There will be blizzards\nand typhoons.<PAGE>But if you don't give up,\nyou may find something nice\nwhere you least expect it!<PAGE>Good things will happen\nto you if you just keep\ntrying!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Na vida, haverá dias de\nchuva e de vento.<PAGE>Haverá nevascas e tufões.<PAGE>Mas se não desistir, pode\nencontrar algo bom onde\nmenos espera!<PAGE>Coisas boas acontecerão se\nvocê continuar tentando!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Na vida, tem dia de chuva e\ndia de ventania.<PAGE>Haverá nevascas e tufões.<PAGE>Mas, se continuar tentando,\npode achar coisas boas onde\nmenos espera!<PAGE>Coisas boas acontecerão se\nvocê continuar tentando!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:41",
@@ -32535,32 +32535,32 @@
     {
       "id": "event_mes_data.bin!1559!text:42",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Things like flowers and\nmushrooms grow all\naround this town.<PAGE>Feel free to pick\nthem up! They're\nyours to keep!<PAGE>And here's a tip: Harder\nto reach places tend to\nhave better items!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Flores, cogumelos e outras\ncoisas crescem por toda a\nvila.<PAGE>Pode pegá-los à vontade!\nSão seus!<PAGE>Uma dica: lugares de difícil\nacesso costumam ter itens\nmelhores!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Flores, cogumelos e outras\ncoisas crescem por toda a\nvila.<PAGE>Pode pegar à vontade! Ficam\npra você!<PAGE>Uma dica: lugares de difícil\nacesso costumam ter itens\nmelhores!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:43",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>If you see something like a\nflower on the ground,\npick it up right away.<PAGE>It won't be there the next\nday, so if you see something\nyou like, grab it!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Se vir algo no chão, como\numa flor, pegue logo.<PAGE>No dia seguinte não estará\nlá, então, se vir algo de\nque goste, pegue!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Se vir algo no chão, como\numa flor, pegue logo.<PAGE>No dia seguinte, já terá\nsumido. Gostou de algo? Pegue\nlogo!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:44",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>This town is full of\nnature, and thus\nfull of bugs and frogs!<PAGE>You can capture those\ncritters, you know.<PAGE>There are many types,\nso try and collect them\nall!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>A vila é cheia de natureza,\ne por isso tem muitos\ninsetos e sapos!<PAGE>Você pode capturar esses\nbichinhos, sabia?<PAGE>Há muitos tipos, então\ntente coletar todos!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Como a vila tem bastante\nnatureza, há muitos insetos e\nsapos por aqui!<PAGE>Você pode capturar esses\nbichinhos, sabia?<PAGE>Tem vários tipos. Tente\nencontrar todos!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:45",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Have you been able to catch\nbugs, or do they fly away\nwhen you try to catch them?<PAGE>The trick is to walk\nslowly and sneak\nup on them!<PAGE>Don't try to rush things,\nor they'll notice you!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Conseguiu pegar insetos ou\neles fogem quando tenta\ncapturá-los?<PAGE>O truque é andar devagar e\nchegar de mansinho!<PAGE>Não tenha pressa, senão\neles percebem!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Conseguiu pegar insetos ou\neles fogem quando tenta\ncapturá-los?<PAGE>O truque é andar devagar e\nchegar de mansinho!<PAGE>Não se apresse, senão eles\nnotam você!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:46",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Today, the windmills\n<0x232D>are...<0x232E>turning!<0x0051><PAGE>Spinning and spinning,\n<0x232D>creating...<0x232E>the winds!<0x0051><PAGE>That's a song I made\nfor the windmills.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135><0x222E>It's not much.\nBut I like to sing it\nwhile I work.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Hoje os moinhos <0x232D>estão...<0x232E>\ngirando!<0x0051><PAGE>Girando e girando,\n<0x232D>criando...<0x232E>os ventos!<0x0051><PAGE>É uma música que fiz para\nos moinhos.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135><0x222E>Não é lá muita coisa. Mas\ngosto de cantar enquanto\ntrabalho.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Hoje os moinhos <0x232D>estão...<0x232E>\ngirando!<0x0051><PAGE>Girando e girando,\n<0x232D>criando...<0x232E> os ventos!<0x0051><PAGE>É uma música que fiz para\nos moinhos.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135><0x222E>Não é lá muita coisa. Mas\ngosto de cantar enquanto\ntrabalho.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:47",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>If you forget to water your\ncrops and they get dry, just\nwater them back to health.<PAGE>However, if your crops have\ncompletely dried up, no\namount of water will help...<PAGE>Windmills are delicate\nthings, but so are crops.<PAGE>Be sure to take good care\nof them. They're living\nthings, after all.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Se esquecer de regar suas\nplantas e elas secarem,\nregue-as para recuperá-las.<PAGE>Porém, se estiverem\ncompletamente secas, não há\nágua que resolva...<PAGE>Os moinhos são delicados,\nmas as plantas também são.<PAGE>Cuide bem delas. Afinal,\nsão seres vivos.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Se as plantas murcharem por\nfalta de água, regue-as para\nrecuperá-las.<PAGE>Mas se secarem de vez, nem\nadianta regar...<PAGE>Os moinhos são delicados,\nmas as plantas também são.<PAGE>Cuide bem delas. Afinal,\nsão seres vivos.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:48",
@@ -32570,7 +32570,7 @@
     {
       "id": "event_mes_data.bin!1559!text:49",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>You should water your crops\ntwice each day -- once in\nthe morning, once at night.<PAGE>Well-watered plants will\ngrow up to be healthy.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Regue as plantas duas vezes\npor dia: uma de manhã e\noutra à noite.<PAGE>Plantas bem regadas crescem\nsaudáveis.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Regue as plantas duas vezes\npor dia: uma de manhã e\noutra à noite.<PAGE>Quando recebem água\ndireitinho, as plantas crescem\nsaudáveis.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:50",
@@ -32580,12 +32580,12 @@
     {
       "id": "event_mes_data.bin!1559!text:51",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Have you been using\nfertilizer on your\ncrops?<PAGE>If you use fertilizer, your\ncrops will be higher quality\nwhen you harvest them.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Tem usado fertilizante nas\nsuas plantas?<PAGE>Ao usar fertilizante, a\ncolheita terá uma qualidade\nmelhor.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Tem usado fertilizante nas\nsuas plantas?<PAGE>O fertilizante ajuda a\nmelhorar a qualidade da\ncolheita.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:52",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Have you ever overeaten,\n<0x232A>? I do it all the\ntime, unfortunately...<PAGE>I always get yelled\nat by Nellie because\nof it...<PAGE>In the same way, too much\nfertilizer isn't good\nfor your crops.<PAGE><0x222F>Anyway, I think I need to\ncontrol my eating\nhabits better...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já comeu demais, <0x232A>?\nInfelizmente faço isso o tempo\ntodo...<PAGE>Nellie sempre briga comigo\npor isso...<PAGE>Da mesma forma, fertilizante\ndemais não faz bem às suas\nplantas.<PAGE><0x222F>Enfim, acho que preciso\ncontrolar melhor meus\nhábitos alimentares...<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já comeu demais, <0x232A>?\nInfelizmente faço isso o tempo\ntodo...<PAGE>Nellie sempre briga comigo\npor isso...<PAGE>Com as plantas é parecido:\nfertilizante demais faz mal.<PAGE><0x222F>É... acho que preciso tomar\nmais cuidado com o que como...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:53",
@@ -32595,12 +32595,12 @@
     {
       "id": "event_mes_data.bin!1559!text:54",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Learning new recipes is\nalways nice.<PAGE>But true chefs are able to\ncreate their own recipes!<PAGE>You can't just collect\nrecipes from others\nto be a true chef.<PAGE>Nellie is always talking\nabout how much work it is.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Aprender receitas novas é\nsempre bom.<PAGE>Mas chefs de verdade criam\nas próprias receitas!<PAGE>Não basta colecionar\nreceitas de outros para ser\nchef de verdade.<PAGE>Nellie sempre fala do\ntrabalho que dá.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Aprender receitas novas é\nsempre bom.<PAGE>Mas chefs de verdade criam\nas próprias receitas!<PAGE>Não é só juntando receitas dos\noutros que se vira chef.<PAGE>Nellie sempre fala do\ntrabalho que dá.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:55",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>You have a calendar, right,\n<0x232A>?<PAGE>The calendar will help\nremind you when bazaars\nand other events are.<PAGE>It's a very high-quality\ncalendar, and very\nuseful!<PAGE>If you forget something,\njust go ahead and look it\nup on your calendar!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Tem um calendário, certo,\n<0x232A>?<PAGE>O calendário ajuda a lembrar\nquando haverá bazares e\noutros eventos.<PAGE>É um calendário de ótima\nqualidade e muito útil!<PAGE>Se esquecer de algo, basta\nconsultar seu calendário!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Tem um calendário, certo,\n<0x232A>?<PAGE>O calendário ajuda a lembrar\nquando haverá bazares e\noutros eventos.<PAGE>É um ótimo calendário, muito\nútil!<PAGE>Se esquecer de algo, basta\nconsultar seu calendário!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:56",
@@ -32610,7 +32610,7 @@
     {
       "id": "event_mes_data.bin!1559!text:57",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Ethel and Joan are\nvery close. <PAGE>But apparently, when they\nwere young, they both fell\nin love with the same man...<PAGE>A lot happened, I hear...\nBut now, they're best\nfriends.<PAGE><0x222E>I really admire the strength\nof their friendship.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Ethel e Joan são próximas.<PAGE>Mas, pelo que dizem, quando\neram jovens se apaixonaram\npelo mesmo homem...<PAGE>Muita coisa aconteceu, dizem.\nMas hoje são melhores\namigas.<PAGE><0x222E>Admiro muito a força dessa\namizade.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Ethel e Joan são próximas.<PAGE>Mas, pelo que dizem, quando\neram jovens se apaixonaram\npelo mesmo homem...<PAGE>Dizem que aconteceu muita\ncoisa. Mas hoje são grandes\namigas.<PAGE><0x222E>Admiro muito a força dessa\namizade.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:58",
@@ -32625,17 +32625,17 @@
     {
       "id": "event_mes_data.bin!1559!text:60",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Horses are very kind to\nhumans. I like them very\nmuch.<PAGE>The higher your affection\nwith your horse is, the\nfaster it will run.<PAGE>Therefore, it's very\nimportant to be kind\nto your horse.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Os cavalos são muito\namigáveis com humanos.\nGosto muito deles.<PAGE>Quanto maior a afeição do\nseu cavalo por você, mais\nrápido correrá.<PAGE>Por isso, é importante\ntratar bem seu cavalo.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Os cavalos são muito\namigáveis com humanos.\nGosto muito deles.<PAGE>Quanto mais seu cavalo gostar\nde você, mais rápido ele vai\ncorrer.<PAGE>Por isso, é importante\ntratar bem seu cavalo.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:61",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Horses eat special treats\nmade just for them. They\nseem a bit fancy.<PAGE>I wonder what those treats\ntaste like... What? You're\nnot curious at all...?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Cavalos comem petiscos\nfeitos só para eles. Parecem\nbem chiques.<PAGE>Qual será o gosto deles...\nO quê? Não tem nem um pouco\nde curiosidade...?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Cavalos comem petiscos\nfeitos só para eles. Parecem\nbem chiques.<PAGE>Será que são gostosos...\nO quê? Não tem nem um pouco\nde curiosidade...?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:62",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>You can check your ranks\nwhen you view your assets.<PAGE>You earn ranks in fishing,\ncooking, critter catching...\nAll sorts of things.<PAGE>And they all contribute\ntowards your overall\nfarming rank.<PAGE>By the way, my rank is...\n<0x270B>Actually, it's a secret.\n<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Pode conferir seus níveis\nao consultar seus bens.<PAGE>Você ganha níveis ao pescar,\ncozinhar, capturar bichinhos\ne fazer outras coisas.<PAGE>E todos contribuem para seu\nnível geral de fazendeiro.<PAGE>Aliás, meu nível é...\n<0x270B>Na verdade, é segredo. <0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Pode conferir seus níveis\nao consultar seus bens.<PAGE>Você ganha níveis ao pescar,\ncozinhar, capturar bichinhos\ne fazer outras coisas.<PAGE>Tudo isso aumenta seu nível\ncomo fazendeiro.<PAGE>Aliás, meu nível é...\n<0x270B>Na verdade, é segredo. <0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:63",
@@ -32645,7 +32645,7 @@
     {
       "id": "event_mes_data.bin!1559!text:64",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>There's a board in your barn\nthat you can use to check\non your animals.<PAGE>It lists how your animals\nfeel and how they feel\nabout you.<PAGE>Use it often to keep up on\nhow your animals are doing!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Há um quadro no seu celeiro\npara conferir como estão\nseus animais.<PAGE>Ele mostra como se sentem\ne o quanto gostam de você.<PAGE>Use-o sempre para\nacompanhar como estão seus\nanimais!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Há um quadro no seu celeiro\npara conferir como estão\nseus animais.<PAGE>Ele mostra como se sentem\ne o quanto gostam de você.<PAGE>Dê uma olhada nele sempre pra\nsaber como vão seus animais!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:65",
@@ -32655,17 +32655,17 @@
     {
       "id": "event_mes_data.bin!1559!text:66",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>It's important to have a\nhigh friendship level\nwith your animals.<PAGE>The more they love you, \nthe better quality products\nthey'll produce.<PAGE>That's their way of\nrepaying you for your love\nand kindness.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>É importante ter um alto\nnível de amizade com seus\nanimais.<PAGE>Quanto mais gostarem de\nvocê, melhor a qualidade\ndos produtos.<PAGE>É a forma deles retribuírem\nseu amor e carinho.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>É importante criar um laço com\nseus animais.<PAGE>Quanto mais gostarem de\nvocê, melhor a qualidade\ndos produtos.<PAGE>É assim que eles retribuem seu\ncarinho.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:67",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Do you know what causes\nstress in your animals?<PAGE>It's when you don't spend\nenough time with them.<PAGE>Animals need attention.\nWhen they don't get it,\nthey get stressed out.<PAGE><0x1F40><0x1FC0><0x1F4B><0x2135>Animals that are stressed\nout get sick easily.<PAGE><0x1F40><0x1FC0><0x1F48><0x2135>So make sure you're giving\nyour animals plenty of\nattention!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Sabe o que causa estresse\nnos seus animais?<PAGE>É quando não passa tempo\nsuficiente com eles.<PAGE>Animais precisam de atenção.\nQuando não recebem, ficam\nestressados.<PAGE><0x1F40><0x1FC0><0x1F4B><0x2135>Animais estressados adoecem\nfacilmente.<PAGE><0x1F40><0x1FC0><0x1F48><0x2135>Por isso, dê bastante\natenção aos seus animais!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Sabe o que causa estresse\nnos seus animais?<PAGE>Quando você não passa tempo\nsuficiente com eles.<PAGE>Animais precisam de atenção.\nQuando não recebem, ficam\nestressados.<PAGE><0x1F40><0x1FC0><0x1F4B><0x2135>Animais estressados adoecem\nfacilmente.<PAGE><0x1F40><0x1FC0><0x1F48><0x2135>Por isso, dê bastante\natenção aos seus animais!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:68",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>The training level of your\nanimals is very important.<PAGE>It shows how much they\ntrust you.<PAGE>You can build your training\nlevel with cats and dogs by\nplaying with them.<PAGE>If you have a horse,\ntry taking it for\na ride.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>Well-trained animals can\nbe a big help on your farm!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>O nível de treinamento dos\nanimais é muito importante.<PAGE>Mostra o quanto confiam em\nvocê.<PAGE>Pode aumentar o treinamento\nde gatos e cães brincando\ncom eles.<PAGE>Se tiver um cavalo,\nexperimente dar uma volta.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>Animais bem treinados\npodem ajudar muito na\nfazenda!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>O nível de treinamento dos\nanimais é muito importante.<PAGE>Ele mostra o quanto confiam em\nvocê.<PAGE>Pode aumentar o treinamento\nde gatos e cães brincando\ncom eles.<PAGE>Se tiver um cavalo,\nexperimente dar uma volta.<PAGE><0x1F40><0x1FC0><0x1F49><0x2135>Animais bem treinados\npodem ajudar muito na\nfazenda!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:69",
@@ -32675,22 +32675,22 @@
     {
       "id": "event_mes_data.bin!1559!text:70",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Getting a present is \nalways a pleasant surprise.<PAGE>You can give people presents\nby holding the present\nyou want to give,<PAGE>and then talking to the\nperson. Easy, right?<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Receber um presente é\nsempre uma surpresa boa.<PAGE>Pode dar presentes às\npessoas segurando o presente\nque quer dar<PAGE>e depois falando com a\npessoa. Fácil, né?<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Receber um presente é sempre\numa surpresa gostosa.<PAGE>Pode dar presentes às\npessoas segurando o presente\nque quer dar<PAGE>e depois falando com a\npessoa. Fácil, né?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:71",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>What are the things you\nlike and dislike?\n<PAGE><0x222C>Well, the people\nhere all have likes and\ndislikes too.<PAGE>It's important to know\nsomeone's likes when you're\ngiving them presents.<PAGE>A good gift will make\nsomeone like you more.\nBut a bad gift...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Quais são as coisas de que\ngosta e não gosta?\n<PAGE><0x222C>Bem, todos aqui também têm\nseus gostos e desgostos.<PAGE>É importante conhecer os\ngostos de alguém ao\ndar presentes.<PAGE>Um bom presente fará alguém\ngostar mais de você. Mas\num ruim...<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Quais são as coisas de que\ngosta e não gosta?\n<PAGE><0x222C>Bem, todos aqui também têm\ncoisas de que gostam e não\ngostam.<PAGE>É importante conhecer os\ngostos de alguém ao\ndar presentes.<PAGE>Com o presente certo, a pessoa\npassa a gostar mais de você.\nMas um ruim...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:72",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>When is your birthday?<PAGE><0x222C>It's important to remember\npeople's birthdays.<PAGE>People will be extra happy\nif you give them a good gift\non their birthday!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Quando é seu aniversário?<PAGE><0x222C>É importante lembrar do\naniversário das pessoas.<PAGE>Elas ficarão ainda mais\nfelizes com um bom presente\nno aniversário!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Quando é seu aniversário?<PAGE><0x222C>É importante lembrar do\naniversário das pessoas.<PAGE>Elas vão ficar ainda mais\nfelizes com um bom presente no\naniversário!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:73",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>You can walk on the river\nin winter when it's frozen.<PAGE>It's fun to walk to places \nyou can't normally.<PAGE>If you want to fish, there\nare spots where the ice\nis weak.<PAGE>You can smash through them\nwith a hammer.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Pode caminhar sobre o rio\nno inverno, quando está\ncongelado.<PAGE>É divertido caminhar em\nlugares onde não pode ir\nnormalmente.<PAGE>Se quiser pescar, há pontos\nem que o gelo é mais fraco.<PAGE>Pode quebrá-los com um\nmartelo.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Pode caminhar sobre o rio\nno inverno, quando está\ncongelado.<PAGE>É divertido caminhar em\nlugares onde não pode ir\nnormalmente.<PAGE>Se quiser pescar, procure\npontos onde o gelo é mais\nfino.<PAGE>Pode quebrá-los com um\nmartelo.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:74",
@@ -32705,12 +32705,12 @@
     {
       "id": "event_mes_data.bin!1559!text:76",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Have you tried making\nthings with your windmills?<PAGE>Items made with windmills\nwill fetch good prices.<PAGE><0x222C>Windmills are amazing\nmachines.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já tentou produzir coisas\nusando os moinhos?<PAGE>Itens feitos nos moinhos\nserão vendidos por um bom\npreço.<PAGE><0x222C>Os moinhos são máquinas\nincríveis.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já tentou produzir coisas\nusando os moinhos?<PAGE>Produtos feitos nos moinhos\nvendem por um bom preço.<PAGE><0x222C>Os moinhos são máquinas\nincríveis.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:77",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>Think about how far the\nwind travels.<PAGE>A breeze blowing through\nthis town could have started\nhalf a world away...<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Pense em quão longe o vento\nviaja.<PAGE>Uma brisa que sopra na vila\npode ter começado do outro\nlado do mundo...<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Já pensou em como o vento\nviaja longe?<PAGE>Uma brisa que sopra na vila\npode ter começado do outro\nlado do mundo...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:78",
@@ -32725,7 +32725,7 @@
     {
       "id": "event_mes_data.bin!1559!text:80",
       "en": "<0x1F40><0x1FC0><0x1F48><0x2135>If you get a horse, this\ntown will probably start\nhaving horse races again.<PAGE>Riding a horse is\na good way to build\nfriendship with it.<0x2390>",
-      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Se conseguir um cavalo,\na vila provavelmente voltará\na ter corridas de cavalos.<PAGE>Montar no cavalo é uma boa\nforma de estreitar a\namizade com ele.<0x2390>"
+      "pt_BR": "<0x1F40><0x1FC0><0x1F48><0x2135>Se conseguir um cavalo,\na vila provavelmente voltará\na ter corridas de cavalos.<PAGE>Dar uma volta a cavalo é um\nbom jeito de fortalecer a\namizade.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1559!text:81",
@@ -32785,7 +32785,7 @@
     {
       "id": "event_mes_data.bin!1560!text:1",
       "en": "Welcome to the\nwrapping stall.\nHow can I help you?",
-      "pt_BR": "Boas-vindas à banca de\nembrulhos. Como posso ajudar?"
+      "pt_BR": "Olá! Quer embrulhar um\npresente?"
     },
     {
       "id": "event_mes_data.bin!1560!text:2",
@@ -32795,17 +32795,17 @@
     {
       "id": "event_mes_data.bin!1560!text:3",
       "en": "Choose from a red, blue, or\nyellow box, then put what\nyou want wrapped inside.<PAGE>Then we will wrap\nthe item for\nyou!<PAGE>People like to receive\ngifts that are\nwrapped.<PAGE>You can tell that someone\nput a lot of thought into\na gift when it's wrapped.<0x2390>",
-      "pt_BR": "Escolha uma caixa vermelha,\nazul ou amarela e ponha\no que quer embrulhar nela.<PAGE>Então embrulharemos o item\npara você!<PAGE>As pessoas gostam de ganhar\npresentes embrulhados.<PAGE>Dá para ver que uma pessoa\nescolheu o presente com\ncarinho quando o embrulha.<0x2390>"
+      "pt_BR": "Escolha uma caixa vermelha,\nazul ou amarela e ponha\no que quer embrulhar nela.<PAGE>Aí embrulhamos o item pra\nvocê!<PAGE>As pessoas gostam de ganhar\npresentes embrulhados.<PAGE>Um embrulho mostra o carinho\nque a pessoa teve ao escolher\no presente.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1560!text:4",
       "en": "Stop by and visit again\nsometime.",
-      "pt_BR": "Passe aqui outra vez."
+      "pt_BR": "Volte sempre!"
     },
     {
       "id": "event_mes_data.bin!1560!text:5",
       "en": "Which color box\nwould you\nlike?<0x2390>",
-      "pt_BR": "Qual cor de caixa deseja?<0x2390>"
+      "pt_BR": "Qual é a cor da caixa?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1560!text:6",
@@ -32820,7 +32820,7 @@
     {
       "id": "event_mes_data.bin!1560!text:8",
       "en": "I'm sorry. You don't have\nenough space in your bag.<0x2390>",
-      "pt_BR": "Desculpe. Não há espaço\nsuficiente na sua bolsa.<0x2390>"
+      "pt_BR": "Desculpe, falta espaço na sua\nbolsa.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1560!text:9",
@@ -32850,7 +32850,7 @@
     {
       "id": "event_mes_data.bin!1560!text:14",
       "en": "Welcome to the\nwrapping stall.\n<PAGE>Choose from a red, blue, or\nyellow box, then put what\nyou want wrapped inside.<PAGE>Then we will wrap\nthe item for\nyou!<PAGE>People like to receive\ngifts that are\nwrapped.<PAGE>You can tell that someone\nput a lot of thought into\na gift when it's wrapped.<PAGE>So, how about it? Would you\nlike to try it out?",
-      "pt_BR": "Boas-vindas à banca de\nembrulhos.\n<PAGE>Escolha uma caixa vermelha,\nazul ou amarela e ponha\no que quer embrulhar nela.<PAGE>Então embrulharemos o item\npara você!<PAGE>As pessoas gostam de ganhar\npresentes embrulhados.<PAGE>Dá para ver que uma pessoa\nescolheu o presente com\ncarinho quando o embrulha.<PAGE>Então, o que acha?\nGostaria de experimentar?"
+      "pt_BR": "Olá! Aqui é a barraca de\nembrulhos.\n<PAGE>Escolha uma caixa vermelha,\nazul ou amarela e ponha\no que quer embrulhar nela.<PAGE>Aí embrulhamos o item pra\nvocê!<PAGE>As pessoas gostam de ganhar\npresentes embrulhados.<PAGE>Um embrulho mostra o carinho\nque a pessoa teve ao escolher\no presente.<PAGE>Então, o que acha?\nGostaria de experimentar?"
     },
     {
       "id": "event_mes_data.bin!1561!text:0",
@@ -32860,7 +32860,7 @@
     {
       "id": "event_mes_data.bin!1561!text:1",
       "en": "Welcome to\nLucky Lotto.\nCare to play?<0x2390>",
-      "pt_BR": "Boas-vindas à Loteria da\nSorte. Quer jogar?<0x2390>"
+      "pt_BR": "Olá! Quer tentar a sorte na\nloteria?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1561!text:2",
@@ -32870,7 +32870,7 @@
     {
       "id": "event_mes_data.bin!1561!text:3",
       "en": "<0x1F43>Remember, you have to rely\non your luck when you play.\nCome again sometime!",
-      "pt_BR": "<0x1F43>Lembre-se, você depende de\nsua sorte para jogar.\nVolte outra hora!"
+      "pt_BR": "<0x1F43>Não se esqueça de vir num dia\nde sorte. Volte outra hora!"
     },
     {
       "id": "event_mes_data.bin!1561!text:4",
@@ -32880,7 +32880,7 @@
     {
       "id": "event_mes_data.bin!1561!text:5",
       "en": "<0x1F43>Let's see\nhow lucky you are\nright now...<PAGE><0x232D>............!<0x2390>",
-      "pt_BR": "<0x1F43>Vamos ver quanta sorte\nvocê tem agora...<PAGE><0x232D>............!<0x2390>"
+      "pt_BR": "<0x1F43>Vamos ver se a sorte está do\nseu lado...<PAGE><0x232D>............!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1561!text:6",
@@ -33395,7 +33395,7 @@
     {
       "id": "event_mes_data.bin!1566!text:0",
       "en": "Welcome to Fantastic\nFurniture.\n<PAGE>I will introduce you to the\nperfect furniture for you.<PAGE>Would you...<0x270B>\nlike to meet them?\n<PAGE>Let's see...<0x270B>\nHow about a bed?<PAGE>A bigger bed will allow\nyou to live a happier\nand more well-rested life.<0x2390>",
-      "pt_BR": "Boas-vindas aos Móveis\nFantásticos.\n<PAGE>Vou apresentar os móveis\nperfeitos para você.<PAGE>Você...<0x270B> gostaria de\nconhecê-los?\n<PAGE>Vejamos...<0x270B> Que tal uma cama?<PAGE>Uma cama maior lhe dará\numa vida mais feliz e\ndescansada.<0x2390>"
+      "pt_BR": "Olá! Aqui é a Móveis\nFantásticos.\n<PAGE>Tenho os móveis perfeitos para\nvocê.<PAGE>Você...<0x270B> gostaria de\nconhecê-los?\n<PAGE>Vejamos...<0x270B> Que tal uma cama?<PAGE>Uma cama maior deixa as noites\nmais confortáveis.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1566!text:1",
@@ -33405,7 +33405,7 @@
     {
       "id": "event_mes_data.bin!1566!text:2",
       "en": "I see. Come back sometime.\nYour furniture awaits.",
-      "pt_BR": "Entendo. Volte em outra\nocasião. Seus móveis o\naguardam."
+      "pt_BR": "Entendo. Volte outra hora.\nSeus móveis estarão esperando."
     },
     {
       "id": "event_mes_data.bin!1566!text:3",
@@ -33415,12 +33415,12 @@
     {
       "id": "event_mes_data.bin!1566!text:4",
       "en": "Thank you kindly.\nI'll send it out\nto you today.",
-      "pt_BR": "Muito obrigado. Vou enviá-la\na você ainda hoje."
+      "pt_BR": "Muito obrigado. Vou entregar\nna sua casa ainda hoje."
     },
     {
       "id": "event_mes_data.bin!1566!text:5",
       "en": "Welcome to Fantastic\nFurniture.\n<PAGE>Have you...<0x270B>\never wanted more\nfurniture?<PAGE>Let's see...<0x270B>\nHow about an even bigger\nbed?<PAGE>A bigger bed will allow\nyou to live a happier\nand more well-rested life.<0x2390>",
-      "pt_BR": "Boas-vindas aos Móveis\nFantásticos.\n<PAGE>Você...<0x270B> já quis ter mais\nmóveis?<PAGE>Vejamos...<0x270B> Que tal uma cama\nainda maior?<PAGE>Uma cama maior lhe dará\numa vida mais feliz e\ndescansada.<0x2390>"
+      "pt_BR": "Olá! Aqui é a Móveis\nFantásticos.\n<PAGE>Você...<0x270B> já quis ter mais\nmóveis?<PAGE>Vejamos...<0x270B> Que tal uma cama\nainda maior?<PAGE>Uma cama maior deixa as noites\nmais confortáveis.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1566!text:6",
@@ -33430,37 +33430,37 @@
     {
       "id": "event_mes_data.bin!1566!text:7",
       "en": "Welcome to Fantastic\nFurniture.\n<PAGE>I will introduce you to the\nperfect furniture for you.<PAGE>It seems...<0x270B>\nthat you have something more\nimportant than furniture.<PAGE>Take good care of it.\nIt is something you\nshould treasure forever.",
-      "pt_BR": "Boas-vindas aos Móveis\nFantásticos.\n<PAGE>Vou apresentar os móveis\nperfeitos para você.<PAGE>Parece...<0x270B> que tem algo mais\nimportante que móveis.<PAGE>Cuide bem disso. É algo\nque deve valorizar para\nsempre."
+      "pt_BR": "Olá! Aqui é a Móveis\nFantásticos.\n<PAGE>Tenho os móveis perfeitos para\nvocê.<PAGE>Parece...<0x270B> que tem algo mais\nimportante que móveis.<PAGE>Cuide bem disso. É algo\nque deve valorizar para\nsempre."
     },
     {
       "id": "event_mes_data.bin!1566!text:8",
       "en": "Welcome to Fantastic\nFurniture.\n<PAGE>I will introduce you to the\nperfect furniture for you.<PAGE>It seems...<0x270B>\nthere's nothing I can do for\nyou right now.<PAGE>Come back later, and I'll\nlet you know if I have\nsomething for you.",
-      "pt_BR": "Boas-vindas aos Móveis\nFantásticos.\n<PAGE>Vou apresentar os móveis\nperfeitos para você.<PAGE>Parece...<0x270B> que não há nada\nque eu possa fazer agora.<PAGE>Volte mais tarde e avisarei\nse tiver algo para você."
+      "pt_BR": "Olá! Aqui é a Móveis\nFantásticos.\n<PAGE>Tenho os móveis perfeitos para\nvocê.<PAGE>Parece...<0x270B> que não há nada\nque eu possa fazer agora.<PAGE>Volte outra hora. Aviso se\ntiver alguma novidade."
     },
     {
       "id": "event_mes_data.bin!1566!text:9",
       "en": "I don't have anything\nmore to show you this\nweek.<PAGE>Your new bed should be at\nyour home now. Go on, take a\nlook at your beautiful bed.",
-      "pt_BR": "Não tenho mais nada para\nmostrar esta semana.<PAGE>Sua cama nova já deve estar\nem casa. Vá dar uma olhada\nna sua bela cama."
+      "pt_BR": "Não tenho mais nada para\nmostrar esta semana.<PAGE>Sua cama nova já deve estar em\ncasa. Quando chegar, dê uma\nolhada na sua cama nova."
     },
     {
       "id": "event_mes_data.bin!1567!text:0",
       "en": "Welcome to the\ncookware stand!<PAGE>We sell a lot of\ndifferent kinds\nof cookware here!<PAGE>You can learn new recipes\nfrom the café, but cooking\nis best learned by doing.<PAGE>If you buy our cookware,\nyou might become a great\nchef!<PAGE>Our store can help\nyou do just that!\nSo, how about it?<0x2390>",
-      "pt_BR": "Boas-vindas à banca de\nutensílios de cozinha!<PAGE>Vendemos muitos tipos de\nutensílios de cozinha aqui!<PAGE>Pode aprender receitas no\ncafé, mas é na prática que\nse aprende a cozinhar.<PAGE>Se comprar nossos utensílios,\npode virar um grande chef!<PAGE>Nossa loja pode ajudar\nnisso! Então, o que acha?<0x2390>"
+      "pt_BR": "Olá! Aqui é a barraca de\nutensílios de cozinha!<PAGE>Temos vários utensílios de\ncozinha!<PAGE>No café, você aprende\nreceitas. Mas cozinhar mesmo é\nquestão de prática.<PAGE>Se comprar nossos utensílios,\npode virar um grande chef!<PAGE>Nossa loja pode ajudar\nnisso! Então, o que acha?<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1567!text:1",
       "en": "Welcome to the\ncookware stand!<0x2390>",
-      "pt_BR": "Boas-vindas à banca de\nutensílios de cozinha!<0x2390>"
+      "pt_BR": "Olá! Aqui é a barraca de\nutensílios de cozinha!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1567!text:2",
       "en": "Oh, you already have all\nof the cookware I have\navailable.<PAGE>All you need now is the will\nand desire to become a\ngreat chef! Good luck!<0x2390>",
-      "pt_BR": "Ah, já tem todos os\nutensílios que tenho\ndisponíveis.<PAGE>Agora só precisa de vontade\ne desejo de ser um grande\nchef! Boa sorte!<0x2390>"
+      "pt_BR": "Ah, já tem todos os\nutensílios que tenho\ndisponíveis.<PAGE>Agora é só praticar bastante\npra virar um grande chef! Boa\nsorte!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1567!text:3",
       "en": "Oh, hold on, \nwe can't take on any more \nbusiness this week.<0x2390>",
-      "pt_BR": "Ah, espere, não podemos\naceitar mais compras esta\nsemana.<0x2390>"
+      "pt_BR": "Ah, espere! Não podemos vender\nmais nada esta semana.<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1567!text:4",
@@ -33475,7 +33475,7 @@
     {
       "id": "event_mes_data.bin!1567!text:6",
       "en": "We sell a lot of\ndifferent kinds\nof cookware here!<PAGE>You can learn new recipes\nfrom the café, but cooking\nis best learned by doing.<PAGE>If you buy our cookware,\nyou might become a great\nchef!<0x2390><0x0000>",
-      "pt_BR": "Vendemos muitos tipos de\nutensílios de cozinha aqui!<PAGE>Pode aprender receitas no\ncafé, mas é na prática que\nse aprende a cozinhar.<PAGE>Com nossos utensílios, pode\nvirar um grande chef!<0x2390><0x0000>"
+      "pt_BR": "Temos vários utensílios de\ncozinha!<PAGE>No café, você aprende\nreceitas. Mas cozinhar mesmo é\nquestão de prática.<PAGE>Com nossos utensílios, pode\nvirar um grande chef!<0x2390><0x0000>"
     },
     {
       "id": "event_mes_data.bin!1567!text:7",
@@ -33565,17 +33565,17 @@
     {
       "id": "event_mes_data.bin!1567!text:24",
       "en": "Thank you! We'll send\nit to your home right\naway!",
-      "pt_BR": "Obrigado! Vamos enviar\npara sua casa imediatamente!"
+      "pt_BR": "Obrigado! Vamos entregar na\nsua casa agora mesmo!"
     },
     {
       "id": "event_mes_data.bin!1568!text:0",
       "en": "Hello there.\nWelcome to\nSuper Lucky Lotto!<0x2390>",
-      "pt_BR": "Olá. Boas-vindas à Super\nLoteria da Sorte!<0x2390>"
+      "pt_BR": "Olá! Aqui é a Super Loteria da\nSorte!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1568!text:1",
       "en": "Is this your first time\nhere? We use <0x206D>coins<0x206C> to play\nthe lotto here.<PAGE>You'll need one gold coin,\nthree silver coins, or five\nbronze coins to play.<PAGE>Try your luck, and\nyou might just win\nsomething!<PAGE>Also, the grand prize is a\nrare item that you can't\nget anywhere else!<0x206D><0x0052><0x206C><0x2390>",
-      "pt_BR": "É sua primeira vez aqui?\nUsamos <0x206D>moedas<0x206C> para jogar\nna loteria.<PAGE>Precisa de uma moeda de ouro,\ntrês de prata ou cinco de\nbronze para jogar.<PAGE>Tente a sorte e quem sabe\nganhe alguma coisa!<PAGE>O prêmio principal é um item\nraro que não se encontra\nem nenhum outro lugar!<0x206D><0x0052><0x206C><0x2390>"
+      "pt_BR": "É sua primeira vez aqui? Aqui,\nvocê usa <0x206D>moedas<0x206C> para jogar.<PAGE>Precisa de uma moeda de ouro,\ntrês de prata ou cinco de\nbronze para jogar.<PAGE>Tente a sorte e quem sabe\nganhe alguma coisa!<PAGE>O maior prêmio é um item raro\nque só se consegue aqui!<0x206D><0x0052><0x206C><0x2390>"
     },
     {
       "id": "event_mes_data.bin!1568!text:2",
@@ -33585,12 +33585,12 @@
     {
       "id": "event_mes_data.bin!1568!text:3",
       "en": "You're not going to play?\nWell, it's good not to press\nyour luck too much.",
-      "pt_BR": "Não vai jogar? Bem, é bom\nnão abusar muito da sorte."
+      "pt_BR": "Não vai jogar? Bom, é melhor\nnão abusar da sorte."
     },
     {
       "id": "event_mes_data.bin!1568!text:4",
       "en": "Sorry... You don't have\nenough coins. Come back\nwhen you have more coins.",
-      "pt_BR": "Desculpe... Não tem moedas\nsuficientes. Volte quando\ntiver mais moedas."
+      "pt_BR": "Desculpe... Não tem moedas\nsuficientes. Volte quando\njuntar mais moedas."
     },
     {
       "id": "event_mes_data.bin!1568!text:5",
@@ -33600,7 +33600,7 @@
     {
       "id": "event_mes_data.bin!1568!text:6",
       "en": "<0x1F43>OK, then!\nLet's see just how\nlucky you are!<PAGE>............!<0x2390>",
-      "pt_BR": "<0x1F43>Certo, então! Vamos ver quanta\nsorte você tem!<PAGE>............!<0x2390>"
+      "pt_BR": "<0x1F43>Certo, então! Vamos ver se a\nsorte está com você!<PAGE>............!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1568!text:7",
@@ -33615,7 +33615,7 @@
     {
       "id": "event_mes_data.bin!1568!text:9",
       "en": "Well, you've already\nplayed quite a bit\ntoday...<PAGE>Luck is finite.\nIf you use too much,\nit will run out!<PAGE>Come back next week!",
-      "pt_BR": "Bem, você já jogou bastante\nhoje...<PAGE>A sorte tem limite. Se usar\ndemais, ela acaba!<PAGE>Volte na semana que vem!"
+      "pt_BR": "Bem, você já jogou bastante\nhoje...<PAGE>Não abuse da sorte, ou ela vai\nacabar!<PAGE>Volte na semana que vem!"
     },
     {
       "id": "event_mes_data.bin!1568!text:10",
@@ -33715,7 +33715,7 @@
     {
       "id": "event_mes_data.bin!1569!text:0",
       "en": "Welcome to\n<0x1002>'s\nstall!<0x2390>",
-      "pt_BR": "Boas-vindas à banca de\n<0x1002>!<0x2390>"
+      "pt_BR": "Olá! Aqui é a barraca de\n<0x1002>!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1569!text:1",
@@ -33740,7 +33740,7 @@
     {
       "id": "event_mes_data.bin!1569!text:5",
       "en": "There's not enough room in\nyour bag! Come back when you\nhave more room!<0x2390>",
-      "pt_BR": "Falta espaço na sua bolsa!\nVolte quando tiver mais\nespaço!<0x2390>"
+      "pt_BR": "Sua bolsa está cheia! Volte\nquando tiver um espacinho!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1569!text:6",
@@ -33760,7 +33760,7 @@
     {
       "id": "event_mes_data.bin!1569!text:9",
       "en": "Thank you very much for\nyour business! See you\nlater!<0x2390>",
-      "pt_BR": "Muito obrigado pela compra!\nAté mais!<0x2390>"
+      "pt_BR": "Obrigado pela compra! Até\nmais!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1569!text:10",
@@ -33785,17 +33785,17 @@
     {
       "id": "event_mes_data.bin!1569!text:14",
       "en": "Sorry...\nThey're all\nsold out...<0x2390>",
-      "pt_BR": "Desculpe... Vendeu tudo...<0x2390>"
+      "pt_BR": "Desculpe... Já vendeu tudo...<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1569!text:15",
       "en": "<0x1002> doesn't have\na store this time.\nSorry about that.",
-      "pt_BR": "<0x1002> não tem loja desta\nvez. Sinto muito."
+      "pt_BR": "<0x1002> não tem barraca desta\nvez. Sinto muito."
     },
     {
       "id": "event_mes_data.bin!1569!text:16",
       "en": "Welcome!\nThis is <0x1002>'s\nstore...<PAGE>But everything is sold out\nfor today!\nSorry about that!",
-      "pt_BR": "Boas-vindas! Esta é a loja\nde <0x1002>...<PAGE>Mas já vendemos tudo por hoje!\nSinto muito!"
+      "pt_BR": "Olá! Esta é a barraca de\n<0x1002>...<PAGE>Mas já vendemos tudo por hoje!\nSinto muito!"
     },
     {
       "id": "event_mes_data.bin!1569!text:17",
@@ -33810,7 +33810,7 @@
     {
       "id": "event_mes_data.bin!1569!text:19",
       "en": "Hi, <0x232A>! I will keep\nwatch over your stall, even\nif you have nothing to sell!",
-      "pt_BR": "Oi, <0x232A>! Vou vigiar sua\nbanca, mesmo que não tenha\nnada para vender!"
+      "pt_BR": "Oi, <0x232A>! Vou cuidar da\nsua barraca, mesmo sem nada\npara vender!"
     },
     {
       "id": "event_mes_data.bin!1569!text:20",
@@ -33820,7 +33820,7 @@
     {
       "id": "event_mes_data.bin!1570!text:0",
       "en": "<0x1F40><0x1FB7><0x1F48><0x2135><0x232F><0x206E>Raul<0x206C><0x232C>\n<0x2214>Hello! Welcome to Raul's\nShop!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F48><0x2135><0x232F><0x206E>Raul<0x206C><0x232C>\n<0x2214>Olá! Boas-vindas à loja\ndo Raul!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F48><0x2135><0x232F><0x206E>Raul<0x206C><0x232C>\n<0x2214>Olá! Que bom que veio à loja\ndo Raul!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1570!text:1",
@@ -33835,7 +33835,7 @@
     {
       "id": "event_mes_data.bin!1570!text:3",
       "en": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>You don't have enough\nmoney! Come back\nwhen you do!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Não tem dinheiro suficiente!\nVolte quando tiver!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Ih, não tem dinheiro\nsuficiente! Volte outra hora!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1570!text:4",
@@ -33845,7 +33845,7 @@
     {
       "id": "event_mes_data.bin!1570!text:5",
       "en": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Oh? Your bag is full!\nYou can't fit anything\nmore in there!<0x2390>",
-      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Oh? Sua mochila está\ncheia! Não cabe mais nada aí!<0x2390>"
+      "pt_BR": "<0x1F40><0x1FB7><0x1F4A><0x2135><0x2216>Ué? Sua bolsa está cheia! Não\ncabe mais nada!<0x2390>"
     },
     {
       "id": "event_mes_data.bin!1570!text:6",
