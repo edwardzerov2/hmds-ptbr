@@ -1836,241 +1836,241 @@
       "id": "rom/mes/MessageDataUS.bin!29!text:0",
       "key": 7060,
       "en": "Congratulations!@nThe Pedometer counts over@n10,000 steps now!@w@pKeep walking, m'kay?@nSee ya!@w",
-      "pt_BR": "Parabéns! Seu pedômetro já@nmarcou mais de 10.000 passos!@w@pContinue andando, hein? Tchau!@w"
+      "pt_BR": "Parabéns! Já passou de 10.000@npassos no pedômetro!@w@pContinue andando, tá? Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:1",
       "key": 7061,
       "en": "Congratulations!@nThe Pedometer counts over@n100,000 steps now!@w@pKeep walking, m'kay?@nSee ya!@w",
-      "pt_BR": "Parabéns! Seu pedômetro já@nmarcou mais de 100.000 passos!@w@pContinue andando, hein? Tchau!@w"
+      "pt_BR": "Parabéns! Já passou de 100.000@npassos no pedômetro!@w@pContinue andando, tá? Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:2",
       "key": 7062,
       "en": "Congratulations!@nThe Pedometer counts over@n1,000,000 steps now!@w@pKeep walking, m'kay?@nSee ya!@w",
-      "pt_BR": "Parabéns! Seu pedômetro já@nmarcou mais de 1.000.000 de@npassos!@w@pContinue andando, hein? Tchau!@w"
+      "pt_BR": "Parabéns! Já passou de@n1.000.000 de passos!@w@pContinue andando, tá? Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:3",
       "key": 7063,
       "en": "Congratulations!@nThe Pedometer counts over@n10,000,000 steps now!@w@pKeep walking, m'kay?@nSee ya!@w",
-      "pt_BR": "Parabéns! Seu pedômetro já@nmarcou mais de 10.000.000 de@npassos!@w@pContinue andando, hein? Tchau!@w"
+      "pt_BR": "Parabéns! Já passou de@n10.000.000 de passos!@w@pContinue andando, tá? Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:4",
       "key": 7064,
       "en": "Congratulations!@nThe Pedometer counts over@n100,000,000 steps now!@w@pKeep walking, m'kay?@nSee ya!@w",
-      "pt_BR": "Parabéns! Seu pedômetro já@nmarcou mais de 100.000.000 de@npassos!@w@pContinue andando, hein? Tchau!@w"
+      "pt_BR": "Parabéns! Já passou de@n100.000.000 de passos!@w@pContinue andando, tá? Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:5",
       "key": 7065,
       "en": "Congratulations!@nThe Pedometer counts over@n1,000,000,000 steps now!@w@pKeep walking, m'kay?@nSee ya!@n@w",
-      "pt_BR": "Parabéns! Seu pedômetro já@nmarcou mais de 1.000.000.000@nde passos!@w@pContinue andando, hein? Tchau!@n@w"
+      "pt_BR": "Parabéns! Já passou de@n1.000.000.000 de passos!@w@pContinue andando, tá? Até!@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:6",
       "key": 7066,
       "en": "Congratulations!@nYou've shipped @!@nover 1,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já enviou @!@nmais de 1.000 vezes!@w@pContinue enviando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já mandou @!@nmais de 1.000 vezes!@w@pContinue mandando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:7",
       "key": 7067,
       "en": "Congratulations!@nYou've shipped @!@nover 2,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já enviou @!@nmais de 2.000 vezes!@w@pContinue enviando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já mandou @!@nmais de 2.000 vezes!@w@pContinue mandando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:8",
       "key": 7068,
       "en": "Congratulations!@nYou've shipped @!@nover 4,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já enviou @!@nmais de 4.000 vezes!@w@pContinue enviando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já mandou @!@nmais de 4.000 vezes!@w@pContinue mandando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:9",
       "key": 7069,
       "en": "Congratulations!@nYou've shipped @!@nover 6,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já enviou @!@nmais de 6.000 vezes!@w@pContinue enviando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já mandou @!@nmais de 6.000 vezes!@w@pContinue mandando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:10",
       "key": 7070,
       "en": "Congratulations!@nYou've shipped @!@nover 8,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já enviou @!@nmais de 8.000 vezes!@w@pContinue enviando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já mandou @!@nmais de 8.000 vezes!@w@pContinue mandando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:11",
       "key": 7071,
       "en": "Congratulations!@nYou've shipped @!@nover 10,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já enviou @!@nmais de 10.000 vezes!@w@pContinue enviando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já mandou @!@nmais de 10.000 vezes!@w@pContinue mandando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:12",
       "key": 7072,
       "en": "Congratulations!@nYou've caught @!@nover 100 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 100 vezes!@w@pContinue pescando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já pescou @!@nmais de 100 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:13",
       "key": 7073,
       "en": "Congratulations!@nYou've caught @!@nover 200 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 200 vezes!@w@pContinue pescando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já pescou @!@nmais de 200 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:14",
       "key": 7074,
       "en": "Congratulations!@nYou've caught @!@nover 400 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 400 vezes!@w@pContinue pescando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já pescou @!@nmais de 400 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:15",
       "key": 7075,
       "en": "Congratulations!@nYou've caught @!@nover 600 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 600 vezes!@w@pContinue pescando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já pescou @!@nmais de 600 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:16",
       "key": 7076,
       "en": "Congratulations!@nYou've caught @!@nover 800 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 800 vezes!@w@pContinue pescando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já pescou @!@nmais de 800 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:17",
       "key": 7077,
       "en": "Congratulations!@nYou've caught @!@nover 1,000 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 1.000 vezes!@w@pContinue pescando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Já pescou @!@nmais de 1.000 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:18",
       "key": 7078,
       "en": "Congratulations!@nYou've reached the@nmine's 50th floor!@w@pKeep going!@nYou can do it!@w",
-      "pt_BR": "Parabéns! Chegou ao andar 50@nda mina!@w@pContinue! Você consegue!@w"
+      "pt_BR": "Parabéns! Você chegou ao andar@n50 da mina!@w@pForça! Você consegue ir mais@nfundo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:19",
       "key": 7079,
       "en": "Huzzah!@nYou've reached the@nmine's 100th floor!@w@pKeep digging!@nYou're doing great!@w",
-      "pt_BR": "Viva! Chegou ao andar 100 da@nmina!@w@pContinue cavando! Está indo@nmuito bem!@w"
+      "pt_BR": "Oba! Já chegou ao andar 100 da@nmina!@w@pContinue cavando! Você tá indo@nmuito bem!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:20",
       "key": 7080,
       "en": "Amazing!@nYou've reached the@nmine's 150th floor!@w@pDig on!@nYou're doing a splendiferous@njob!@w",
-      "pt_BR": "Incrível! Chegou ao andar 150@nda mina!@w@pContinue cavando! Está fazendo@num trabalho esplêndido!@w"
+      "pt_BR": "Incrível! Você já tá no andar@n150 da mina!@w@pPode cavar mais! Você tá@narrasando!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:21",
       "key": 7081,
       "en": "Astonishing!@nYou've reached the@nmine's 200th floor!@w@pKeep at it!@nYou're doing a fantabulous@njob!@w",
-      "pt_BR": "Extraordinário! Chegou ao@nandar 200 da mina!@w@pContinue assim! Está fazendo@num trabalho FANTÁSTICO!@w"
+      "pt_BR": "Puxa vida! Chegou ao andar 200@nda mina!@w@pIsso foi FANTÁSTICO! Continue@nassim!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:22",
       "key": 7082,
       "en": "Congratulations!@nYou shipped every kind@nof item!@w@pYou worked really hard.@nYou're great!@nSee ya!@w",
-      "pt_BR": "Parabéns! Enviou todos os@ntipos de itens!@w@pTrabalhou muito! Você é@ndemais! Tchau!@w"
+      "pt_BR": "Parabéns! Você mandou pelo@nmenos um item de cada tipo!@w@pQue trabalheira, hein? Você é@ndemais! Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:23",
       "key": 7083,
       "en": "Congratulations!@nYou've caught every kind@nof fish!@w@pYou worked really hard.@nYou're great!@nSee ya!@w",
-      "pt_BR": "Parabéns! Pescou todos os@ntipos de peixe!@w@pTrabalhou muito! Você é@ndemais! Tchau!@w"
+      "pt_BR": "Parabéns! Você fisgou todos os@ntipos de peixe!@w@pQue trabalheira, hein? Você é@ndemais! Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:24",
       "key": 7084,
       "en": "Congratulations!@nYou've found every kind@nof item in the mine!@w@pYou worked really hard.@nYou're great!@nSee ya!@w",
-      "pt_BR": "Parabéns! Encontrou todos os@ntipos de itens na mina!@w@pTrabalhou muito! Você é@ndemais! Tchau!@w"
+      "pt_BR": "Parabéns! Achou todos os tipos@nde item da mina!@w@pQue trabalheira, hein? Você é@ndemais! Até!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:25",
       "key": 7100,
       "en": "Good morning, @l!@nGreat news!@w",
-      "pt_BR": "Bom dia, @l! Ótimas@nnotícias!@w"
+      "pt_BR": "Bom dia, @l! Tenho@nnotícia boa!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:26",
       "key": 7101,
       "en": "More and more people@nare coming to live on the@nisland lately!@w@pThis is all thanks to you and@nyour hard work! Thank you,@n@l!@w",
-      "pt_BR": "Cada vez mais pessoas estão@nvindo morar na ilha!@w@pTudo graças a você e ao seu@ntrabalho! Obrigado, @l!@w"
+      "pt_BR": "Tá chegando cada vez mais@ngente pra morar na ilha!@w@pFoi todo o seu trabalho que@nfez isso acontecer. Obrigado,@n@l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:27",
       "key": 7102,
       "en": "Keep at it, and even MORE@npeople will come to live here!@nGood luck!@w",
-      "pt_BR": "Continue assim e virão MAIS@npessoas para morar aqui! Boa@nsorte!@w"
+      "pt_BR": "Continue assim e vai chegar@nMAIS gente pra morar aqui! Boa@nsorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:28",
       "key": 7103,
       "en": "Even MORE people are@ncoming to live on the@nisland recently!@w@pAgain, this is all thanks to@nyou and your hard work!@nThank you, @l!@w",
-      "pt_BR": "MAIS pessoas estão vindo morar@nna ilha!@w@pOutra vez, tudo graças a você@ne ao seu trabalho! Obrigado,@n@l!@w"
+      "pt_BR": "Tá chegando MAIS gente pra@nmorar na ilha!@w@pE de novo é graças ao seu@ntrabalho! Obrigado,@n@l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:29",
       "key": 7104,
       "en": "Keep working even harder!@nYou can do it!@w@pWell, good luck, and see you@nlater!@w",
-      "pt_BR": "Continue se esforçando! Você@nconsegue!@w@pBoa sorte e até mais!@w"
+      "pt_BR": "Continue firme! Você consegue!@w@pBoa sorte! Até mais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:30",
       "key": 7105,
       "en": "The island is getting@nmore and more lively.@w@pWell done, @l!@nWe have so many residents,@nit's like a renaissance!@w",
-      "pt_BR": "A ilha está cada vez mais@nviva.@w@pMuito bem, @l! Com@ntantos moradores, a ilha está@nrenascendo!@w"
+      "pt_BR": "A ilha tá cada vez mais@nanimada!@w@pMandou bem, @l! Tem@ntanta gente aqui que parece@nque a ilha renasceu!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:31",
       "key": 7106,
       "en": "Keep up the good work.@nWe'll watch out for you.@w@pSee you later.@w",
-      "pt_BR": "Continue o bom trabalho.@nEstaremos de olho em você.@w@pAté mais.@w"
+      "pt_BR": "Continue assim. A gente vai@ncuidar de você.@w@pAté mais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:32",
       "key": 7400,
       "en": "What's wrong, @l?@nHang on!@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme!@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:33",
       "key": 8200,
       "en": "Pleased to meet you! I'm a@nHarvest Sprite who lives on@nthis island!@w@pI'll tell you how to move@naround!@w",
-      "pt_BR": "Prazer! Sou um duende da@ncolheita que mora nesta ilha!@w@pVou te ensinar a andar por aí!@w"
+      "pt_BR": "Prazer! Sou um duende da@ncolheita. Moro nesta ilha!@w@pQuer ver como se anda por@naqui? Eu te mostro!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:34",
       "key": 8201,
       "en": "Wow, you're great at hide@nand seek!@w@pRemember, your @1Stamina@0 and@n@1Fullness@0 levels go down when@nyou move.@w@pWhen your @1Stamina@0 runs @1low@0,@nyou should @1go home and sleep@0@nto replenish it.@w@pWhen you're @1hungry@0, select@nsomething to @1eat@0 from your@n@1Rucksack@0.@w@pThen, touch the @1Eat@0 icon.@w@pWhen your @1Stamina@0 or @1Fullness@0@nmeters @1run out@0, you'll@n@1collapse@0. Be careful!@w@pNow you can walk around@nthe island and see all the@nwonderful sights!@w@pIf you need any more pointers,@njust come by my house! It's on@nyour ranch!@w@pUntil we meet again!@nBye-bye!@w",
-      "pt_BR": "Uau, você é bom de@nesconde-esconde!@w@pLembre-se: sua @1Energia@0 e@n@1Saciedade@0 diminuem ao andar.@w@pSe a @1Energia@0 estiver @1baixa@0, @1vá@npara casa e durma@0 para@nrecuperá-la.@w@pQuando estiver com @1fome@0,@nescolha algo para @1comer@0 em sua@n@1Mochila@0.@w@pDepois, toque no ícone @1Comer@0.@w@pSe a @1Energia@0 ou a @1Saciedade@0@n@1zerarem@0, você vai @1desmaiar@0.@nCuidado!@w@pAgora pode explorar a ilha e@nver todos os lugares lindos!@w@pSe quiser mais dicas, vá até@nminha casa! Fica na fazenda!@w@pAté a próxima! Tchauzinho!@w"
+      "pt_BR": "Uau, ninguém ganha de você no@nesconde-esconde!@w@pSua @1Energia@0 e sua @1Saciedade@0@nbaixam quando você se mexe.@w@pSe a @1Energia@0 ficar @1baixa@0, @1vá@npra casa e durma@0 pra recuperar@nas forças.@w@pBateu a @1fome@0? Escolha algo pra@n@1comer@0 na @1Mochila@0.@w@pDepois, toque no ícone @1Comer@0.@w@pSe a @1Energia@0 ou a @1Saciedade@0@n@1zerar@0, você vai @1desmaiar@0.@nCuidado!@w@pAgora vai explorar a ilha. Tem@ncada lugar bonito por aqui!@w@pSe quiser mais dicas, passa na@nminha casa. Ela fica na@nfazenda!@w@pAté a próxima! Tchauzinho!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:35",
       "key": 8202,
       "en": "Where're you going?@nYou need to find me,@nand talk to me.@w",
-      "pt_BR": "Onde vai? Precisa me encontrar@ne falar comigo.@w"
+      "pt_BR": "Aonde você vai? Me encontre e@nfale comigo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:36",
       "key": 8203,
       "en": "Okay. Listen carefully!@w@p@1Touch@0 the @1Touch Screen@0 in the@n@1direction you want to move@0.@w@pTouch @1close@0 to where you are@nto @1walk@0. Touch @1far@0 from where@nyou are to @1run@0.@w@pOkay, now go and find me!@nWhen you find me, you can@ntalk to me by touching me.@w",
-      "pt_BR": "Certo. Preste atenção!@w@p@1Toque@0 na @1tela tátil@0 na @1direção@nque quer seguir@0.@w@pToque @1perto@0 de você para@n@1andar@0. Toque @1longe@0 para@n@1correr@0.@w@pAgora vá me encontrar! Quando@nme achar, toque em mim para@nconversar.@w"
+      "pt_BR": "Certo. Escuta só!@w@p@1Toque@0 na @1tela de toque@0 na@n@1direção em que quer ir@0.@w@pToque @1perto@0 de você pra @1andar@0@ne @1longe@0 pra @1correr@0.@w@pAgora vai me procurar! Quando@nme achar, toca em mim pra@ngente conversar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:37",
       "key": 8204,
       "en": "You don't need me to show you?@w",
-      "pt_BR": "Não precisa que eu te ensine?@w"
+      "pt_BR": "Já sabe como faz?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:38",
       "key": 8205,
       "en": "Okay, I got you...@nIf you need me, come to@nmy home at the ranch.@w@pOkay, see you later.@nBye.@w",
-      "pt_BR": "Certo, entendi... Se precisar,@nvá à minha casa, na fazenda.@w@pAté mais. Tchau.@w"
+      "pt_BR": "Tá bom. Se precisar, passa lá@nem casa, na fazenda.@w@pAté mais! Tchau!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:39",
       "key": 8550,
       "en": "You found a mine! Let me@ntell you about mining.@w@pUse your @1Hammer@0 to smash@nrocks and uncover valuable@ngems and ores.@w@p@1Hoe@0 the ground to dig up@nmoney, Black Grass,@nand stairs.@w@pStairs will take you to lower@nlevels, where you'll find@nrarer gems and ores.@w",
-      "pt_BR": "Achou uma mina! Vou te ensinar@na minerar.@w@pUse o @1martelo@0 para quebrar@npedras e achar gemas e@nminérios.@w@pUse a @1enxada@0 no chão para@nachar dinheiro, Erva Preta e@nescadas.@w@pAs escadas levam a andares@ninferiores com gemas e@nminérios mais raros.@w"
+      "pt_BR": "Você achou uma mina! Quer ver@ncomo se minera?@w@pQuebre as pedras com o @1Martelo@0@npra achar gemas e minérios.@w@pCave com a @1Enxada@0 pra achar@ndinheiro, Erva Preta e@nescadas.@w@pDesça as escadas. Quanto mais@nfundo, mais raras as gemas e@nos minérios.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:0",
@@ -2082,19 +2082,19 @@
       "id": "rom/mes/MessageDataUS.bin!30!text:1",
       "key": 2,
       "en": "The Harvest Goddess lives in@nthe spring! If you throw in@nan offering, she will appear!@w",
-      "pt_BR": "A Deusa da Colheita mora na@nnascente! Jogue uma oferenda e@nela aparece!@w"
+      "pt_BR": "A Deusa da Colheita mora na@nnascente! É só jogar uma@noferenda que ela aparece!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:2",
       "key": 3,
       "en": "The Witch Princess and the@nHarvest Goddess always fight!@nBut I think they enjoy it...@w",
-      "pt_BR": "A Princesa Bruxa e a Deusa da@nColheita sempre brigam! Mas@nacho que gostam disso...@w"
+      "pt_BR": "A Princesa Bruxa e a Deusa da@nColheita vivem brigando! Mas@nacho que elas gostam...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:3",
       "key": 4,
       "en": "The Harvest Goddess LOVES@nstrawberries! Try to give her@nsome!@w",
-      "pt_BR": "A Deusa da Colheita ADORA@nmorangos! Dê alguns para ela!@w"
+      "pt_BR": "A Deusa da Colheita ADORA@nmorango! Leve uns pra ela!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:4",
@@ -2106,25 +2106,25 @@
       "id": "rom/mes/MessageDataUS.bin!30!text:5",
       "key": 101,
       "en": "Thank you, @l!@nI'm really happy!@w",
-      "pt_BR": "Obrigado, @l! Estou tão@nfeliz!@w"
+      "pt_BR": "Obrigado, @l! Fiquei@ntão feliz!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:6",
       "key": 102,
       "en": "Why are you being so nasty@nto me, @l?@nYou're mean!!!@w",
-      "pt_BR": "Por que está sendo malvado@ncomigo, @l? Que@nmaldade!!!@w"
+      "pt_BR": "Ah, @l! Por que fez@nisso comigo? Que maldade!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:7",
       "key": 103,
       "en": "So cute!!! Like the@nanimals in the forest!@w",
-      "pt_BR": "Que fofo!!! Igual aos bichos@nda floresta!@w"
+      "pt_BR": "Que gracinha! Parece um dos@nbichos da floresta!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:8",
       "key": 104,
       "en": "!!!@nK-Keep it away!!@w",
-      "pt_BR": "!!! T-Tire daqui!!@w"
+      "pt_BR": "Ai! T-Tira isso daqui!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:9",
@@ -2136,19 +2136,19 @@
       "id": "rom/mes/MessageDataUS.bin!30!text:10",
       "key": 7000,
       "en": "I'm a Harvest Sprite!@nI live here in the@nforest!@w@pYou may not believe me,@nbut there's actually a witch@nwho lives around here!@w",
-      "pt_BR": "Sou um duende da colheita!@nMoro aqui na floresta!@w@pPode não acreditar, mas uma@nbruxa mora aqui por perto!@w"
+      "pt_BR": "Sou um duende da colheita!@nMoro aqui na floresta!@w@pVocê nem vai acreditar, mas@ntem uma bruxa que mora aqui@nperto!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:11",
       "key": 7001,
       "en": "If you visit her...please be@ncareful...!@w",
-      "pt_BR": "Se for visitá-la... tenha@ncuidado...!@w"
+      "pt_BR": "Se for na casa dela, toma@ncuidado... Por favor!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!30!text:12",
       "key": 7400,
       "en": "What happened, @l?@nStay with me!@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme!@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!31!text:0",
@@ -2160,19 +2160,19 @@
       "id": "rom/mes/MessageDataUS.bin!31!text:1",
       "key": 2,
       "en": "You know, this mountain@nis filled with lots of good@nstuff! Hee-hee-hee...!@w",
-      "pt_BR": "Sabe, esta montanha é cheia de@ncoisas boas! Hehehe...!@w"
+      "pt_BR": "Sabia que esta montanha tá@ncheia de coisa boa? Hehehe!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!31!text:2",
       "key": 3,
       "en": "Smash up the stones here to@nmake material stone!@w",
-      "pt_BR": "Quebre as pedras daqui para@nobter pedra de construção!@w"
+      "pt_BR": "Quebre as pedras daqui pra@nconseguir pedra de construção!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!31!text:3",
       "key": 4,
       "en": "The deeper you go, the better@ngoodies you find under@nthis mountain. Dig 'em up!@w",
-      "pt_BR": "Quanto mais fundo, mais coisas@nboas há sob a montanha. Vá@ncavar!@w"
+      "pt_BR": "Quanto mais fundo você for,@nmais coisa boa acha. Pode@ncavar!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!31!text:4",
@@ -2208,13 +2208,13 @@
       "id": "rom/mes/MessageDataUS.bin!31!text:9",
       "key": 105,
       "en": "A blue feather...@nHow pretty!@w",
-      "pt_BR": "Uma pena azul... Que linda!@w"
+      "pt_BR": "Uma Pena Azul... Que linda!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!31!text:10",
       "key": 7000,
       "en": "I'm a Harvest Sprite.@nI live here in the mountains.@nWelcome, @l...@w@pThere are so few distractions@nhere on the mountain. I@nlove living here...@w",
-      "pt_BR": "Sou um duende da colheita.@nMoro aqui nas montanhas.@nBem-vindo, @l...@w@pHá tão poucas distrações na@nmontanha. Adoro morar aqui...@w"
+      "pt_BR": "Sou um duende da colheita.@nMoro aqui na montanha. Que bom@nque veio, @l...@w@pAqui em cima é tão quieto.@nAdoro morar aqui...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!31!text:11",
@@ -2226,7 +2226,7 @@
       "id": "rom/mes/MessageDataUS.bin!31!text:12",
       "key": 7400,
       "en": "What's wrong, @l?@nHang on...@n@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme...@n@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:0",
@@ -2238,19 +2238,19 @@
       "id": "rom/mes/MessageDataUS.bin!32!text:1",
       "key": 2,
       "en": "The view from here is@nthe best on the island.@nGo ahead, take a look!@w",
-      "pt_BR": "Daqui se tem a melhor vista da@nilha. Venha ver!@w"
+      "pt_BR": "Daqui dá pra ver a ilha toda.@nQuer ver? Olhe só!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:2",
       "key": 3,
       "en": "I can watch over the island@nfrom up here.@w",
-      "pt_BR": "Daqui de cima posso cuidar da@nilha.@w"
+      "pt_BR": "Aqui de cima eu fico de olho@nem toda a ilha.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:3",
       "key": 4,
       "en": "The people who used to live@nhere all left for the cities.@nI don't understand why...@w",
-      "pt_BR": "As pessoas que moravam aqui@nforam para as cidades. Não@nentendo por quê...@w"
+      "pt_BR": "Quem morava aqui foi embora@npra cidade. Não entendo por@nquê...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:4",
@@ -2262,7 +2262,7 @@
       "id": "rom/mes/MessageDataUS.bin!32!text:5",
       "key": 101,
       "en": "This is very nice...@nIs it for me...?@nThank you very much!@w",
-      "pt_BR": "É muito bonito... É para@nmim...? Muito obrigado!@w"
+      "pt_BR": "Que bonito... É pra mim? Muito@nobrigado!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:6",
@@ -2274,13 +2274,13 @@
       "id": "rom/mes/MessageDataUS.bin!32!text:7",
       "key": 103,
       "en": "I'll pet its head...@w",
-      "pt_BR": "Vou fazer carinho na cabeça...@w"
+      "pt_BR": "Vou fazer um carinho na cabeça@ndele...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:8",
       "key": 104,
       "en": "I'm afraid it'll eat me...@w",
-      "pt_BR": "Tenho medo que me coma...@w"
+      "pt_BR": "Tô com medo de ele me comer...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:9",
@@ -2292,7 +2292,7 @@
       "id": "rom/mes/MessageDataUS.bin!32!text:10",
       "key": 7000,
       "en": "I'm a Harvest Sprite.@nI live here on top of the@nmountain.@w@pI love it here, and I hope@nyou feel the same way.@nNice to meet you, @l.@w",
-      "pt_BR": "Sou um duende da colheita.@nMoro no topo da montanha.@w@pAdoro este lugar, espero que@ngoste também. Prazer,@n@l.@w"
+      "pt_BR": "Sou um duende da colheita.@nMoro no alto da montanha.@w@pAdoro ficar aqui. Tomara que@nvocê goste também. Prazer,@n@l.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!32!text:11",
@@ -2304,7 +2304,7 @@
       "id": "rom/mes/MessageDataUS.bin!32!text:12",
       "key": 7400,
       "en": "What happened, @l?@nHang on!@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme!@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:0",
@@ -2316,31 +2316,31 @@
       "id": "rom/mes/MessageDataUS.bin!33!text:1",
       "key": 2,
       "en": "You're gonna revitalize this@nisland, right?!@w",
-      "pt_BR": "Você vai revitalizar esta@nilha, não vai?!@w"
+      "pt_BR": "Você vai devolver a vida pra@nilha, né?!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:2",
       "key": 3,
       "en": "It's been a long time since@nthis island has had this many@npeople. It's super nifty!@w",
-      "pt_BR": "Faz tempo que a ilha não vê@ntanta gente. Que demais!@w"
+      "pt_BR": "Faz tempo que a ilha não fica@ntão cheia de gente. Que@ndemais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:3",
       "key": 4,
       "en": "Only people with a close@nconnection to the land can@nsee us Harvest Sprites!@w",
-      "pt_BR": "Só quem tem uma ligação com a@nterra nos vê, os duendes da@ncolheita!@w"
+      "pt_BR": "Só quem cuida da terra de@nverdade consegue ver a gente,@nos duendes da colheita!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:4",
       "key": 100,
       "en": "No thanks.@nYou keep it, @l.@w",
-      "pt_BR": "Não, obrigado. Fique com isso,@n@l.@w"
+      "pt_BR": "Ah, pode ficar com ele,@n@l.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:5",
       "key": 101,
       "en": "You know what I like!@nThanks, @l!@w",
-      "pt_BR": "Você sabe do que gosto!@nObrigado, @l!@w"
+      "pt_BR": "Você sabe do que eu gosto,@nhein? Obrigado, @l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:6",
@@ -2352,7 +2352,7 @@
       "id": "rom/mes/MessageDataUS.bin!33!text:7",
       "key": 103,
       "en": "What a nice pet!@nBe good to this guy, @l!@w",
-      "pt_BR": "Que bichinho lindo! Cuide bem@ndele, @l!@w"
+      "pt_BR": "Que bichinho lindo! Cuida bem@ndele, @l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:8",
@@ -2364,13 +2364,13 @@
       "id": "rom/mes/MessageDataUS.bin!33!text:9",
       "key": 105,
       "en": "I heard a blue feather@nwill bring a happiness!@w",
-      "pt_BR": "Dizem que uma pena azul traz@nfelicidade!@w"
+      "pt_BR": "Dizem que Pena Azul traz@nfelicidade!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:10",
       "key": 7000,
       "en": "Hey there, I'm a Harvest@nSprite! I live around here.@nI'm tickled we met, @l!@w@pI hope this area gets as@nexciting as it once was!@nIt's up to you, @l!@w",
-      "pt_BR": "Oi, sou um duende da colheita!@nMoro aqui. Prazer, @l!@w@pEspero que este lugar volte a@nser tão animado quanto antes!@nDepende de você, @l!@w"
+      "pt_BR": "Oi, sou um duende da colheita!@nMoro aqui por perto. Que bom@nte conhecer, @l!@w@pTomara que volte a ter tanta@nfesta quanto antes! Conto com@nvocê, @l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!33!text:11",
@@ -2382,7 +2382,7 @@
       "id": "rom/mes/MessageDataUS.bin!33!text:12",
       "key": 7400,
       "en": "What happened, @l?@nHang on!@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme!@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:0",
@@ -2394,19 +2394,19 @@
       "id": "rom/mes/MessageDataUS.bin!34!text:1",
       "key": 2,
       "en": "I like windy days.@nBut sometimes the wind@nknocks me over.@w",
-      "pt_BR": "Gosto de dias ventosos. Mas às@nvezes o vento me derruba.@w"
+      "pt_BR": "Adoro quando venta. Só que às@nvezes eu caio no chão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:2",
       "key": 3,
       "en": "This is a perfect place for@neveryone to have events.@w",
-      "pt_BR": "Este lugar é perfeito para@ntodos fazerem eventos.@w"
+      "pt_BR": "Cabe tanta gente aqui! Dá pra@nfazer uma festa enorme.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:3",
       "key": 4,
       "en": "This used be a playground.@nThe people of the island@nplayed here together.@w",
-      "pt_BR": "Aqui era um parquinho. Os@nmoradores da ilha brincavam@njuntos.@w"
+      "pt_BR": "Aqui tinha um parquinho. O@npessoal da ilha vinha brincar@njunto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:4",
@@ -2424,19 +2424,19 @@
       "id": "rom/mes/MessageDataUS.bin!34!text:6",
       "key": 102,
       "en": "What did you give me?@nYou are terrible...@w",
-      "pt_BR": "O que me deu? Que maldade...@w"
+      "pt_BR": "Que presente foi esse? Que@nmaldade...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:7",
       "key": 103,
       "en": "It looks like @l.@nThe two of you look alike!@w",
-      "pt_BR": "Parece o @l. Vocês dois@nsão parecidos!@w"
+      "pt_BR": "Olha, parece com você,@n@l! Até o jeito é@nigual!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:8",
       "key": 104,
       "en": "It's going to eat me!@nKeep it away!@w",
-      "pt_BR": "Vai me comer! Tire-o daqui!@w"
+      "pt_BR": "Vai me comer! Tira ele daqui!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:9",
@@ -2448,31 +2448,31 @@
       "id": "rom/mes/MessageDataUS.bin!34!text:10",
       "key": 7000,
       "en": "I'm a Harvest Sprite! I live@nin this area! I've been@nwaiting for you, @l!@w@pThis is the perfect place for@nevents, 'cause it's so big!@w",
-      "pt_BR": "Sou um duende da colheita!@nMoro aqui! Estava te@nesperando, @l!@w@pEste lugar é perfeito para@neventos, é enorme!@w"
+      "pt_BR": "Sou um duende da colheita!@nMoro aqui! Tava te esperando,@n@l!@w@pOlha o tamanho desse lugar! É@nperfeito pra fazer festa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:11",
       "key": 7001,
       "en": "Why, I bet you could hold any@nold kind of shindig here!@nWell, see you later!@w",
-      "pt_BR": "Dá pra fazer todo tipo de@nfesta aqui! Bem, até mais!@w"
+      "pt_BR": "Aposto que dá pra fazer festa@nde todo tipo aqui! Até mais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!34!text:12",
       "key": 7400,
       "en": "What's wrong,@n@l?@nHang on...@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme...@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:0",
       "key": 1,
       "en": "Welcome, @l!@nIsn't it nice here?@nI love all the wilderness!@w",
-      "pt_BR": "Bem-vindo, @l! Não é@nlindo aqui? Adoro toda essa@nnatureza!@w"
+      "pt_BR": "Olha quem chegou! @l!@nNão é bonito aqui? Adoro esse@nmato todo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:1",
       "key": 2,
       "en": "You get along with Wada and@nShea! And they didn't try to@neat you! Hooray!@w",
-      "pt_BR": "Você se dá bem com Wada e@nShea! E nem tentaram te comer!@nViva!@w"
+      "pt_BR": "Você fez amizade com Wada e@nShea! E eles nem tentaram te@ncomer! Viva!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:2",
@@ -2484,7 +2484,7 @@
       "id": "rom/mes/MessageDataUS.bin!35!text:3",
       "key": 4,
       "en": "Most of Wada's tribe turned@ntheir backs on the old ways@nand left the island...@w",
-      "pt_BR": "A maioria da tribo abandonou@nas tradições e saiu da ilha...@w"
+      "pt_BR": "Quase toda a tribo deixou de@nseguir os costumes antigos e@nfoi embora da ilha...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:4",
@@ -2496,31 +2496,31 @@
       "id": "rom/mes/MessageDataUS.bin!35!text:5",
       "key": 101,
       "en": "Sure you're giving me this?@nThat's wonderful!@n@l, you're kind.@w",
-      "pt_BR": "Vai mesmo me dar isso? Que@nótimo! @l, que@ngentileza.@w"
+      "pt_BR": "É pra mim mesmo? Que@nmaravilha! Você é tão gentil,@n@l.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:6",
       "key": 102,
       "en": "............@n@l, you're awful.@w",
-      "pt_BR": "............ @l, você é@nhorrível.@w"
+      "pt_BR": "...Que maldade, @l.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:7",
       "key": 103,
       "en": "COOL!@nLet me touch it!@w",
-      "pt_BR": "LEGAL! Deixe-me tocar nele!@w"
+      "pt_BR": "QUE LEGAL! Posso fazer@ncarinho?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:8",
       "key": 104,
       "en": "It will eat me...@nI can see it in its eyes!@w",
-      "pt_BR": "Vai me comer... Vejo isso nos@nolhos!@w"
+      "pt_BR": "Vai me comer... Olha só o@njeito que tá me olhando!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:9",
       "key": 105,
       "en": "Ooh! A blue feather!@nWhere did you get it?@w",
-      "pt_BR": "Oh! Uma pena azul! Onde achou?@w"
+      "pt_BR": "Opa, uma Pena Azul! Onde foi@nque achou?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:10",
@@ -2538,19 +2538,19 @@
       "id": "rom/mes/MessageDataUS.bin!35!text:12",
       "key": 7001,
       "en": "I'm a Harvest Sprite.@nI live in this jungle.@nWelcome!@w@pYou know, there are two@nnative islanders@nwho live around here.@w@pTheir tribe has lived on this@nisland for generations.@nYou should meet them!@w",
-      "pt_BR": "Sou um duende da colheita.@nMoro nesta selva. Bem-vindo!@w@pSabe, dois nativos moram por@naqui.@w@pA tribo deles vive nesta ilha@nhá gerações. Vá conhecê-los!@w"
+      "pt_BR": "Sou um duende da colheita.@nMoro aqui na selva. Que bom@nque veio!@w@pTem dois moradores daqui que@nvivem por perto.@w@pA tribo deles vive na ilha há@ngerações. Vá conhecer os dois!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:13",
       "key": 7002,
       "en": "They're a little odd, but I@nthink you'll get along!@nGood luck!@w",
-      "pt_BR": "São meio esquisitos, mas acho@nque vão se entender! Boa@nsorte!@w"
+      "pt_BR": "Eles têm um jeito diferente,@nmas acho que vocês vão se dar@nbem. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!35!text:14",
       "key": 7400,
       "en": "What's wrong, @l?@nHang on!@w",
-      "pt_BR": "O que houve, @l? Aguente@nfirme!@w"
+      "pt_BR": "@l, o que foi? Aguenta@nfirme!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:0",
@@ -2562,13 +2562,13 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:1",
       "key": 1001,
       "en": "Come back tomorrow.@nI don't have any more new@nrecipes in me today.@w",
-      "pt_BR": "Volte amanhã. Hoje não consigo@npensar em mais receitas novas.@w"
+      "pt_BR": "Volte amanhã. Hoje já fiz@ntodas as receitas novas que@ndava.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:2",
       "key": 1002,
       "en": "Should I make a recipe@nwith this ingredient?@w",
-      "pt_BR": "Faço uma receita com este@ningrediente?@w"
+      "pt_BR": "Quer que eu faça um prato com@nesse ingrediente?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:3",
@@ -2580,7 +2580,7 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:4",
       "key": 1004,
       "en": "Here you go! I used@nthat to make@n@!!@w@pI'll give you the recipe.@nNow you can make it yourself!@w",
-      "pt_BR": "Prontinho! Usei isso para@nfazer @!!@w@pVou te dar a receita. Agora@npode fazer sozinho!@w"
+      "pt_BR": "Aqui está! Com isso eu fiz@n@!!@w@pVou te passar a receita. Agora@ndá pra fazer em casa!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:5",
@@ -2592,31 +2592,31 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:6",
       "key": 1006,
       "en": "Sorry. That didn't come out@nquite right. I feel like I@nalmost had something, though.@w",
-      "pt_BR": "Desculpe. Não deu muito certo.@nMas acho que cheguei perto.@w"
+      "pt_BR": "Essa não saiu como eu queria.@nMas faltou pouco, eu acho!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:7",
       "key": 1007,
       "en": "Okay. Just let me know if you@nwant me to make something.@w",
-      "pt_BR": "Certo. Avise se quiser que eu@nprepare algo.@w"
+      "pt_BR": "Tá certo. Se quiser que eu@nfaça alguma coisa, é só falar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:8",
       "key": 1008,
       "en": "Nah. I can't think of anything@nI could cook with that.@w",
-      "pt_BR": "Não. Não sei o que poderia@npreparar com isso.@w"
+      "pt_BR": "Não me vem nada à cabeça pra@nfazer com isso.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:9",
       "key": 1009,
       "en": "You can't eat with your@nhands full like that.@w",
-      "pt_BR": "Não dá para comer com as mãos@nocupadas assim.@w"
+      "pt_BR": "Com as mãos ocupadas assim não@ndá pra comer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:10",
       "key": 1010,
       "en": "Welcome!@w",
-      "pt_BR": "Bem-vindo!@w"
+      "pt_BR": "Olá! Pode entrar!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:11",
@@ -2634,13 +2634,13 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:13",
       "key": 1013,
       "en": "Sorry. You seem a little@nshort on funds.@w",
-      "pt_BR": "Desculpe. Parece estar com@npouco dinheiro.@w"
+      "pt_BR": "Parece que falta um pouco de@ndinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:14",
       "key": 1014,
       "en": "@!? That'll@nbe @#G. Okay?",
-      "pt_BR": "@!? Vai custar@n@#G. Tudo bem?"
+      "pt_BR": "@!? Fica @#G.@nPode ser?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:15",
@@ -2658,31 +2658,31 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:17",
       "key": 1017,
       "en": "Sorry. I can't make any new@nrecipes with the simple@nkitchen I've got now.@w",
-      "pt_BR": "Desculpe. Com esta cozinha@nsimples, não consigo criar@nnovas receitas.@w"
+      "pt_BR": "Com essa cozinha pequena,@nainda não dá pra inventar@nreceita nova.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:18",
       "key": 7200,
       "en": "Hey, @l! Wow! That@ncarpenter is a master@ncraftsman. I'm impressed.@w",
-      "pt_BR": "Oi, @l! Uau! Esse@ncarpinteiro é um mestre. Estou@nimpressionado.@w"
+      "pt_BR": "Oi, @l! Olha só o que@no carpinteiro fez. O homem tem@nmão boa!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:19",
       "key": 7201,
       "en": "This expansion is great! It's@nreally going to make a@ndifference!@w",
-      "pt_BR": "Esta expansão é ótima! Vai@nfazer toda a diferença!@w"
+      "pt_BR": "Com esse espaço a mais, o@nrestaurante vai mudar da água@npro vinho!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:20",
       "key": 7202,
       "en": "This should draw even MORE@npeople to my diner.@w",
-      "pt_BR": "Isso vai atrair MAIS pessoas@npara meu restaurante.@w"
+      "pt_BR": "Agora vai aparecer AINDA MAIS@ngente no meu restaurante.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:21",
       "key": 7203,
       "en": "After all, it's my diner that@nkeeps the island in the black.@nOh, and your ranch, too...@w",
-      "pt_BR": "Afinal, é o meu restaurante@nque sustenta a ilha. Ah, e sua@nfazenda também...@w"
+      "pt_BR": "É o meu restaurante que faz a@nilha prosperar. Ah, e a sua@nfazenda também...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:22",
@@ -2694,13 +2694,13 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:23",
       "key": 7400,
       "en": "You'll catch cold if you@nsleep here. I'll have to get@nyou home...@w",
-      "pt_BR": "Vai pegar um resfriado se@ndormir aqui. Vou te levar para@ncasa...@w"
+      "pt_BR": "Se dormir aqui, vai pegar@nfriagem. Vou te levar pra@ncasa...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:0",
       "key": 0,
       "en": "Hello.@nMy name is Taka. My wife,@nVanessa, runs this hotel.@w@pI know, I know. You probably@nsaw her and thought@nshe was my daughter.@w@pWhat can I say? I guess some@nmen just age better than@nothers. Heh heh heh.@w@pAnyway, it's nice to meet you.@w",
-      "pt_BR": "Olá. Sou Taka. Minha esposa,@nVanessa, cuida deste hotel.@w@pJá sei. Você deve ter visto@nela e achado que era minha@nfilha.@w@pFazer o quê? Uns homens@nenvelhecem melhor que outros.@nHehehe.@w@pEnfim, prazer em te conhecer.@w"
+      "pt_BR": "Oi, sou o Taka. A Vanessa,@nminha mulher, toca o hotel.@w@pJá sei... Você bateu o olho@nnela e achou que fosse minha@nfilha.@w@pFazer o quê? Tem homem que@nenvelhece melhor que outro.@nHehehe.@w@pEnfim, é um prazer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:1",
@@ -2712,19 +2712,19 @@
       "id": "rom/mes/MessageDataUS.bin!37!text:2",
       "key": 2,
       "en": "I used my retirement money to@nbuild this hotel for my wife.@w",
-      "pt_BR": "Usei minha aposentadoria para@nconstruir este hotel para@nminha esposa.@w"
+      "pt_BR": "Usei o dinheiro da minha@naposentadoria pra construir o@nhotel da Vanessa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:3",
       "key": 3,
       "en": "Daria is@nreally adorable.@w@pShe is the apple@nof my eye.@w",
-      "pt_BR": "A Daria é mesmo adorável.@w@pÉ a menina dos meus olhos.@w"
+      "pt_BR": "A Daria é uma graça.@w@pÉ a menina dos meus olhos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:4",
       "key": 4,
       "en": "I was actually the happiest@nafter my wife's dream@ncame true. Hee-hee-hee.@w",
-      "pt_BR": "Fiquei muito feliz quando o@nsonho de minha esposa se@nrealizou. Hehehe.@w"
+      "pt_BR": "O dia mais feliz pra mim foi@nquando minha mulher realizou o@nsonho dela. Hehehe.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:5",
@@ -2736,13 +2736,13 @@
       "id": "rom/mes/MessageDataUS.bin!37!text:6",
       "key": 101,
       "en": "For me?@nI see...this is good stuff.@nThanks so much.@w",
-      "pt_BR": "Para mim? Entendo... É coisa@nboa. Muito obrigado.@w"
+      "pt_BR": "Pra mim? Ora, isso é muito@nbom. Muito obrigado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:7",
       "key": 102,
       "en": "Is this...for me...?@nWell, it's the thought that@ncounts, I suppose.@w",
-      "pt_BR": "Isso é... para mim...? Bem,@nvaleu a intenção, eu acho.@w"
+      "pt_BR": "Isso é... pra mim? Bom... O@nque vale é a intenção.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:8",
@@ -2766,13 +2766,13 @@
       "id": "rom/mes/MessageDataUS.bin!37!text:11",
       "key": 7200,
       "en": "You run the ranch by yourself,@n@l? I'm very@nimpressed!@w",
-      "pt_BR": "Cuida da fazenda sem ajuda,@n@l? Estou impressionado!@w"
+      "pt_BR": "Você toca a fazenda sem ajuda,@n@l? Isso é de admirar!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!37!text:12",
       "key": 7201,
       "en": "@l, I heard you@nstarted the ranch by yourself.@nI'm so impressed.@w",
-      "pt_BR": "@l, soube que começou a@nfazenda sem ajuda. Estou@nimpressionado.@w"
+      "pt_BR": "Soube que você levantou aquela@nfazenda sem ajuda, @l.@nQue feito!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!38!text:0",
