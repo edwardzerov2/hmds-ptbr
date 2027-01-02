@@ -10,11 +10,11 @@ Uso ferramentas próprias para ajudar na tradução bruta. Isso adianta bastante
 
 ## Progresso
 
-| Jogo | Total | Traduzíveis | Traduzidas | Dispensáveis | Investigar | Progresso | revisão |
+| Jogo | Total | Traduzíveis | Traduzidas | Dispensáveis | Investigar | Progresso | Revisão |
 |---|---:|---:|---:|---:|---:|---:|---|
 | [The Tale of Two Towns](two-towns/) | 31.192 | 23.826 | 23.826 | 6.739 | 627 | 100% | - |
 | [Grand Bazaar](grand-bazaar/) | 10.944 | 7.606 | 7.606 | 3.182 | 156 | 100% | - |
-| [Island of Happiness](island-of-happiness/) | 13.083 | 11.962 | 2.569 | 1.112 | 9 | 21,5% | - |
+| [Island of Happiness](island-of-happiness/) | 13.083 | 11.962 | 2.569 | 1.112 | 9 | 21,5% | Textos traduzidos revisados |
 | [Sunshine Islands](sunshine-islands/) | 19.240 | 17.473 | 0 | 1.638 | 129 | 0% | - |
 | Total | 74.459 | 60.867 | 34.001 | 12.671 | 921 | 55,9% | - |
 
@@ -56,6 +56,8 @@ Grand Bazaar
 
 
 Island of Happiness
+
+Revisei as **2.569 entradas já traduzidas** e ajustei **1.467** delas. Ainda faltam **9.393** textos traduzíveis. Conferi no catálogo o limite de 30 caracteres visíveis por linha. A exibição no melonDS ainda precisa ser testada.
 
 | Conteúdo | Tradução |
 |---|---:|
