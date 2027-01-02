@@ -5568,7 +5568,7 @@
       "id": "rom/mes/MessageDataUS.bin!79!text:0",
       "key": 0,
       "en": "Master Class Chicken",
-      "pt_BR": "Galinha: Mestre"
+      "pt_BR": "Galinha: Mestra"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!79!text:1",
@@ -5598,7 +5598,7 @@
       "id": "rom/mes/MessageDataUS.bin!79!text:5",
       "key": 5,
       "en": "Master Class Cow",
-      "pt_BR": "Vaca: Mestre"
+      "pt_BR": "Vaca: Mestra"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!79!text:6",
@@ -5628,7 +5628,7 @@
       "id": "rom/mes/MessageDataUS.bin!79!text:10",
       "key": 10,
       "en": "Master Class Sheep",
-      "pt_BR": "Ovelha: Mestre"
+      "pt_BR": "Ovelha: Mestra"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!79!text:11",
@@ -5964,37 +5964,37 @@
       "id": "rom/mes/MessageDataUS.bin!82!text:9",
       "key": 9,
       "en": "Medium Rancher Lv. 1@w",
-      "pt_BR": "Fazendeiro Interm. Nv. 1@w"
+      "pt_BR": "Fazendeiro Médio Nv. 1@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:10",
       "key": 10,
       "en": "Medium Rancher Lv. 2@w",
-      "pt_BR": "Fazendeiro Interm. Nv. 2@w"
+      "pt_BR": "Fazendeiro Médio Nv. 2@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:11",
       "key": 11,
       "en": "Medium Rancher Lv. 3@w",
-      "pt_BR": "Fazendeiro Interm. Nv. 3@w"
+      "pt_BR": "Fazendeiro Médio Nv. 3@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:12",
       "key": 12,
       "en": "Medium Rancher Lv. 4@w",
-      "pt_BR": "Fazendeiro Interm. Nv. 4@w"
+      "pt_BR": "Fazendeiro Médio Nv. 4@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:13",
       "key": 13,
       "en": "Medium Rancher Lv. 5@w",
-      "pt_BR": "Fazendeiro Interm. Nv. 5@w"
+      "pt_BR": "Fazendeiro Médio Nv. 5@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:14",
       "key": 14,
       "en": "Medium Rancher Lv. 6@w",
-      "pt_BR": "Fazendeiro Interm. Nv. 6@w"
+      "pt_BR": "Fazendeiro Médio Nv. 6@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:15",
@@ -6036,37 +6036,37 @@
       "id": "rom/mes/MessageDataUS.bin!82!text:21",
       "key": 21,
       "en": "Expert Rancher Lv. 1@w",
-      "pt_BR": "Fazendeiro Perito Nv. 1@w"
+      "pt_BR": "Fazendeiro Experiente Nv. 1@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:22",
       "key": 22,
       "en": "Expert Rancher Lv. 2@w",
-      "pt_BR": "Fazendeiro Perito Nv. 2@w"
+      "pt_BR": "Fazendeiro Experiente Nv. 2@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:23",
       "key": 23,
       "en": "Expert Rancher Lv. 3@w",
-      "pt_BR": "Fazendeiro Perito Nv. 3@w"
+      "pt_BR": "Fazendeiro Experiente Nv. 3@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:24",
       "key": 24,
       "en": "Expert Rancher Lv. 4@w",
-      "pt_BR": "Fazendeiro Perito Nv. 4@w"
+      "pt_BR": "Fazendeiro Experiente Nv. 4@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:25",
       "key": 25,
       "en": "Expert Rancher Lv. 5@w",
-      "pt_BR": "Fazendeiro Perito Nv. 5@w"
+      "pt_BR": "Fazendeiro Experiente Nv. 5@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:26",
       "key": 26,
       "en": "Expert Rancher Lv. 6@w",
-      "pt_BR": "Fazendeiro Perito Nv. 6@w"
+      "pt_BR": "Fazendeiro Experiente Nv. 6@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!82!text:27",
@@ -6426,7 +6426,7 @@
       "id": "rom/mes/MessageDataUS.bin!83!text:33",
       "key": 33,
       "en": "Aqua@w",
-      "pt_BR": "Água@w"
+      "pt_BR": "Azul-água@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!83!text:34",
@@ -8496,7 +8496,7 @@
       "id": "rom/mes/MessageDataUS.bin!86!text:15",
       "key": 15,
       "en": "<0x81><0xA1>2D Graphic Artist",
-      "pt_BR": "<0x81><0xA1>Arte gráfica 2D"
+      "pt_BR": "<0x81><0xA1>Arte 2D"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!86!text:16",
@@ -8544,7 +8544,7 @@
       "id": "rom/mes/MessageDataUS.bin!86!text:23",
       "key": 23,
       "en": "<0x81><0xA1>3D Graphic Artist",
-      "pt_BR": "<0x81><0xA1>Arte gráfica 3D"
+      "pt_BR": "<0x81><0xA1>Arte 3D"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!86!text:24",
@@ -16410,343 +16410,343 @@
       "id": "rom/mes/MessageDataUS.bin!92!text:10",
       "key": 100,
       "en": "Lumber:                   200@nUpgrade Cost:          3,000G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:      3,000G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:          3.000G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:11",
       "key": 101,
       "en": "Lumber:                   400@nUpgrade Cost:         10,000G@n+ Materials:          25,000G@w",
-      "pt_BR": "Madeira:                   400@nCusto da melhoria:     10,000G@n+ Materiais:           25,000G@w"
+      "pt_BR": "Madeira:                   400@nCusto da obra:         10.000G@n+ Materiais:           25,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:12",
       "key": 102,
       "en": "Lumber:                  700@nUpgrade Cost:         50,000G@n+ Materials:          80,000G@w",
-      "pt_BR": "Madeira:                   700@nCusto da melhoria:     50,000G@n+ Materiais:           80,000G@w"
+      "pt_BR": "Madeira:                   700@nCusto da obra:         50.000G@n+ Materiais:           80,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:13",
       "key": 103,
       "en": "Lumber:                  580@nUpgrade Cost:         30,000G@n+ Materials:          55,000G@w",
-      "pt_BR": "Madeira:                   580@nCusto da melhoria:     30,000G@n+ Materiais:           55,000G@w"
+      "pt_BR": "Madeira:                   580@nCusto da obra:         30.000G@n+ Materiais:           55,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:14",
       "key": 104,
       "en": "Lumber:                  400@nUpgrade Cost:         20,000G@n+ Materials:          35,000G@w",
-      "pt_BR": "Madeira:                   400@nCusto da melhoria:     20,000G@n+ Materiais:           35,000G@w"
+      "pt_BR": "Madeira:                   400@nCusto da obra:         20.000G@n+ Materiais:           35,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:15",
       "key": 110,
       "en": "Lumber:                  200@nUpgrade Cost:         10,000G@n+ Materials:          20,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:     10,000G@n+ Materiais:           20,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:         10.000G@n+ Materiais:           20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:16",
       "key": 111,
       "en": "Lumber:                  400@nUpgrade Cost:          5,000G@n+ Materials:          20,000G@w",
-      "pt_BR": "Madeira:                   400@nCusto da melhoria:      5,000G@n+ Materiais:           20,000G@w"
+      "pt_BR": "Madeira:                   400@nCusto da obra:          5.000G@n+ Materiais:           20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:17",
       "key": 112,
       "en": "Lumber:                 1200@nUpgrade Cost:         20,000G@n+ Materials:          70,000G@w",
-      "pt_BR": "Madeira:                  1200@nCusto da melhoria:     20,000G@n+ Materiais:           70,000G@w"
+      "pt_BR": "Madeira:                 1.200@nCusto da obra:         20.000G@n+ Materiais:           70,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:18",
       "key": 113,
       "en": "Lumber:                  100@nUpgrade Cost:            500G@n+ Materials:           5,000G@w",
-      "pt_BR": "Madeira:                   100@nCusto da melhoria:        500G@n+ Materiais:            5,000G@w"
+      "pt_BR": "Madeira:                   100@nCusto da obra:            500G@n+ Materiais:            5,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:19",
       "key": 114,
       "en": "Lumber:                  200@nUpgrade Cost:            500G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:        500G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:            500G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:20",
       "key": 115,
       "en": "Lumber:                 1000@nUpgrade Cost:          5,000G@n+ Materials:          50,000G@w",
-      "pt_BR": "Madeira:                  1000@nCusto da melhoria:      5,000G@n+ Materiais:           50,000G@w"
+      "pt_BR": "Madeira:                 1.000@nCusto da obra:          5.000G@n+ Materiais:           50,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:21",
       "key": 116,
       "en": "Lumber:                 3000@nUpgrade Cost:         30,000G@n+ Materials:         170,000G@w",
-      "pt_BR": "Madeira:                  3000@nCusto da melhoria:     30,000G@n+ Materiais:          170,000G@w"
+      "pt_BR": "Madeira:                 3.000@nCusto da obra:         30.000G@n+ Materiais:          170,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:22",
       "key": 117,
       "en": "Lumber:                  200@nUpgrade Cost:          1,000G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:      1,000G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:          1.000G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:23",
       "key": 120,
       "en": "Lumber:                  200@nUpgrade Cost:         12,000G@n+ Materials:          22,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:     12,000G@n+ Materiais:           22,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:         12.000G@n+ Materiais:           22,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:24",
       "key": 121,
       "en": "Lumber:                  500@nUpgrade Cost:          7,000G@n+ Materials:          30,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:      7,000G@n+ Materiais:           30,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:          7.000G@n+ Materiais:           30,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:25",
       "key": 122,
       "en": "Lumber:                 2000@nUpgrade Cost:         30,000G@n+ Materials:         125,000G@w",
-      "pt_BR": "Madeira:                  2000@nCusto da melhoria:     30,000G@n+ Materiais:          125,000G@w"
+      "pt_BR": "Madeira:                 2.000@nCusto da obra:         30.000G@n+ Materiais:          125,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:26",
       "key": 123,
       "en": "Lumber:                  100@nUpgrade Cost:            500G@n+ Materials:           5,000G@w",
-      "pt_BR": "Madeira:                   100@nCusto da melhoria:        500G@n+ Materiais:            5,000G@w"
+      "pt_BR": "Madeira:                   100@nCusto da obra:            500G@n+ Materiais:            5,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:27",
       "key": 124,
       "en": "Lumber:                  200@nUpgrade Cost:            500G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:        500G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:            500G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:28",
       "key": 125,
       "en": "Lumber:                 1500@nUpgrade Cost:          7,000G@n+ Materials:          80,000G@w",
-      "pt_BR": "Madeira:                  1500@nCusto da melhoria:      7,000G@n+ Materiais:           80,000G@w"
+      "pt_BR": "Madeira:                 1.500@nCusto da obra:          7.000G@n+ Materiais:           80,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:29",
       "key": 126,
       "en": "Lumber:                 4500@nUpgrade Cost:         50,000G@n+ Materials:         270,000G@w",
-      "pt_BR": "Madeira:                  4500@nCusto da melhoria:     50,000G@n+ Materiais:          270,000G@w"
+      "pt_BR": "Madeira:                 4.500@nCusto da obra:         50.000G@n+ Materiais:          270,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:30",
       "key": 127,
       "en": "Lumber:                  200@nUpgrade Cost:          1,000G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:      1,000G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:          1.000G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:31",
       "key": 130,
       "en": "Lumber:                 1000@nUpgrade Cost:          5,000G@n+ Materials:          50,000G@w",
-      "pt_BR": "Madeira:                  1000@nCusto da melhoria:      5,000G@n+ Materiais:           50,000G@w"
+      "pt_BR": "Madeira:                 1.000@nCusto da obra:          5.000G@n+ Materiais:           50,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:32",
       "key": 131,
       "en": "Lumber:                 3000@nUpgrade Cost:          3,000G@n+ Materials:         170,000G@w",
-      "pt_BR": "Madeira:                  3000@nCusto da melhoria:      3,000G@n+ Materiais:          170,000G@w"
+      "pt_BR": "Madeira:                 3.000@nCusto da obra:          3.000G@n+ Materiais:          170,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:33",
       "key": 140,
       "en": "Lumber:                  500@nUpgrade Cost:          5,000G@n+ Materials:          27,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:      5,000G@n+ Materiais:           27,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:          5.000G@n+ Materiais:           27,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:34",
       "key": 141,
       "en": "Lumber:                  500@nUpgrade Cost:         10,000G@n+ Materials:          30,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:     10,000G@n+ Materiais:           30,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:         10.000G@n+ Materiais:           30,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:35",
       "key": 142,
       "en": "Lumber:                  500@nUpgrade Cost:        100,000G@n+ Materials:         120,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:    100,000G@n+ Materiais:          120,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:        100.000G@n+ Materiais:          120,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:36",
       "key": 150,
       "en": "Lumber:                  300@nUpgrade Cost:         30,000G@n+ Materials:          40,000G@w",
-      "pt_BR": "Madeira:                   300@nCusto da melhoria:     30,000G@n+ Materiais:           40,000G@w"
+      "pt_BR": "Madeira:                   300@nCusto da obra:         30.000G@n+ Materiais:           40,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:37",
       "key": 151,
       "en": "Lumber:                 1000@nUpgrade Cost:          5,000G@n+ Materials:          50,000G@w",
-      "pt_BR": "Madeira:                  1000@nCusto da melhoria:      5,000G@n+ Materiais:           50,000G@w"
+      "pt_BR": "Madeira:                 1.000@nCusto da obra:          5.000G@n+ Materiais:           50,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:38",
       "key": 152,
       "en": "Lumber:                  200@nUpgrade Cost:          1,000G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:      1,000G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:          1.000G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:39",
       "key": 160,
       "en": "Lumber:                 4000@nUpgrade Cost:        300,000G@n+ Materials:         500,000G@w",
-      "pt_BR": "Madeira:                  4000@nCusto da melhoria:    300,000G@n+ Materiais:          500,000G@w"
+      "pt_BR": "Madeira:                 4.000@nCusto da obra:        300.000G@n+ Materiais:          500,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:40",
       "key": 161,
       "en": "Lumber:                 9000@nUpgrade Cost:        500,000G@n+ Materials:         950,000G@w",
-      "pt_BR": "Madeira:                  9000@nCusto da melhoria:    500,000G@n+ Materiais:          950,000G@w"
+      "pt_BR": "Madeira:                 9.000@nCusto da obra:        500.000G@n+ Materiais:          950,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:41",
       "key": 162,
       "en": "Lumber:                  200@nUpgrade Cost:          1,000G@n+ Materials:          10,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:      1,000G@n+ Materiais:           10,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:          1.000G@n+ Materiais:           10,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:42",
       "key": 163,
       "en": "Lumber:                  400@nUpgrade Cost:        500,000G@n+ Materials:         520,000G@w",
-      "pt_BR": "Madeira:                   400@nCusto da melhoria:    500,000G@n+ Materiais:          520,000G@w"
+      "pt_BR": "Madeira:                   400@nCusto da obra:        500.000G@n+ Materiais:          520,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:43",
       "key": 170,
       "en": "Lumber:                   100@nUpgrade Cost:          2,000G@n+ Materials:           6,000G@w",
-      "pt_BR": "Madeira:                   100@nCusto da melhoria:      2,000G@n+ Materiais:            6,000G@w"
+      "pt_BR": "Madeira:                   100@nCusto da obra:          2.000G@n+ Materiais:            6,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:44",
       "key": 171,
       "en": "Material Stone:          100@nUpgrade Cost:          2,000G@n+ Materials:          20,000G@w",
-      "pt_BR": "Pedra de construção:       100@nCusto da melhoria:      2,000G@n+ Materiais:           20,000G@w"
+      "pt_BR": "Pedra de construção:       100@nCusto da obra:          2.000G@n+ Materiais:           20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:45",
       "key": 172,
       "en": "Gold Lumber:             100@nUpgrade Cost:          2,000G@n+ Materials:      10,002,000G@w",
-      "pt_BR": "Madeira dourada:           100@nCusto da melhoria:      2,000G@n+ Materiais:       10,002,000G@w"
+      "pt_BR": "Madeira dourada:           100@nCusto da obra:          2.000G@n+ Materiais:       10,002,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:46",
       "key": 173,
       "en": "Mythic Stone:            100@nUpgrade Cost:              0G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              100@nCusto da melhoria:          0G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              100@nCusto da obra:              0G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:47",
       "key": 174,
       "en": "Lumber:                  200@nUpgrade Cost:         10,000G@n+ Materials:          20,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:     10,000G@n+ Materiais:           20,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:         10.000G@n+ Materiais:           20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:48",
       "key": 175,
       "en": "Material Stone:          200@nUpgrade Cost:         10,000G@n+ Materials:          40,000G@w",
-      "pt_BR": "Pedra de construção:       200@nCusto da melhoria:     10,000G@n+ Materiais:           40,000G@w"
+      "pt_BR": "Pedra de construção:       200@nCusto da obra:         10.000G@n+ Materiais:           40,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:49",
       "key": 176,
       "en": "Gold Lumber:             200@nUpgrade Cost:         10,000G@n+ Materials:      20,010,000G@w",
-      "pt_BR": "Madeira dourada:           200@nCusto da melhoria:     10,000G@n+ Materiais:       20,010,000G@w"
+      "pt_BR": "Madeira dourada:           200@nCusto da obra:         10.000G@n+ Materiais:       20,010,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:50",
       "key": 177,
       "en": "Mythic Stone:            200@nUpgrade Cost:              0G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              200@nCusto da melhoria:          0G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              200@nCusto da obra:              0G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:51",
       "key": 178,
       "en": "Lumber:                   300@nUpgrade Cost:      1,000,000G@n+ Materials:       1,010,000G@w",
-      "pt_BR": "Madeira:                   300@nCusto da melhoria:  1,000,000G@n+ Materiais:        1,010,000G@w"
+      "pt_BR": "Madeira:                   300@nCusto da obra:      1.000.000G@n+ Materiais:        1,010,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:52",
       "key": 179,
       "en": "Material Stone:          300@nUpgrade Cost:      1,000,000G@n+ Materials:       1,060,000G@w",
-      "pt_BR": "Pedra de construção:       300@nCusto da melhoria:  1,000,000G@n+ Materiais:        1,060,000G@w"
+      "pt_BR": "Pedra de construção:       300@nCusto da obra:      1.000.000G@n+ Materiais:        1,060,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:53",
       "key": 180,
       "en": "Gold Lumber:             300@nUpgrade Cost:      1,000,000G@n+ Materials:      31,000,000G@w",
-      "pt_BR": "Madeira dourada:           300@nCusto da melhoria:  1,000,000G@n+ Materiais:       31,000,000G@w"
+      "pt_BR": "Madeira dourada:           300@nCusto da obra:      1.000.000G@n+ Materiais:       31,000,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:54",
       "key": 181,
       "en": "Mythic Stone:            300@nUpgrade Cost:              0G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              300@nCusto da melhoria:          0G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              300@nCusto da obra:              0G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:55",
       "key": 190,
       "en": "Build Mayonnaise Maker@nAdamantite:               10@nCost:                 20,000G@w",
-      "pt_BR": "Criar máquina de maionese@nAdamantita:                 10@nCusto:                 20,000G@w"
+      "pt_BR": "Construir máquina de maionese@nAdamantita:                 10@nCusto:                 20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:56",
       "key": 191,
       "en": "Build Cheese Maker@nAdamantite:               10@nCost:                 20,000G@w",
-      "pt_BR": "Criar máquina de queijo@nAdamantita:                 10@nCusto:                 20,000G@w"
+      "pt_BR": "Construir máquina de queijo@nAdamantita:                 10@nCusto:                 20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:57",
       "key": 192,
       "en": "Build Yogurt Maker@nAdamantite:               10@nCost:                 20,000G@w",
-      "pt_BR": "Criar máquina de iogurte@nAdamantita:                 10@nCusto:                 20,000G@w"
+      "pt_BR": "Construir máquina de iogurte@nAdamantita:                 10@nCusto:                 20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:58",
       "key": 193,
       "en": "Build Butter Maker@nAdamantite:               10@nCost:                 20,000G@w",
-      "pt_BR": "Criar máquina de manteiga@nAdamantita:                 10@nCusto:                 20,000G@w"
+      "pt_BR": "Construir máquina de manteiga@nAdamantita:                 10@nCusto:                 20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:59",
       "key": 194,
       "en": "Build Yarn Maker@nAdamantite:               10@nCost:                 20,000G@w",
-      "pt_BR": "Criar máquina de fios@nAdamantita:                 10@nCusto:                 20,000G@w"
+      "pt_BR": "Construir máquina de fios@nAdamantita:                 10@nCusto:                 20,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:60",
       "key": 195,
       "en": "Build Seed Maker@nAdamantite:               10@nCost:                 50,000G@w",
-      "pt_BR": "Criar máquina de sementes@nAdamantita:                 10@nCusto:                 50,000G@w"
+      "pt_BR": "Construir máquina de sementes@nAdamantita:                 10@nCusto:                 50,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:61",
       "key": 196,
       "en": "Build Thresher@nAdamantite:               20@nCost:                100,000G@w",
-      "pt_BR": "Criar debulhadora@nAdamantita:                 20@nCusto:                100,000G@w"
+      "pt_BR": "Construir debulhadora@nAdamantita:                 20@nCusto:                100,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:62",
       "key": 197,
       "en": "Build Flour Mill@nAdamantite:               20@nCost:                100,000G@w",
-      "pt_BR": "Criar moinho de farinha@nAdamantita:                 20@nCusto:                100,000G@w"
+      "pt_BR": "Construir moinho de farinha@nAdamantita:                 20@nCusto:                100,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:63",
       "key": 198,
       "en": "Build Quality Improver@nAdamantite:              100@nCost:              5,000,000G@w",
-      "pt_BR": "Criar máquina de qualidade@nAdamantita:                100@nCusto:              5,000,000G@w"
+      "pt_BR": "Construir máquina de qualidade@nAdamantita:                100@nCusto:              5,000,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:64",
       "key": 200,
       "en": "Lumber:                  500@nUpgrade Cost:         20,000G@n+ Materials:          45,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:     20,000G@n+ Materiais:           45,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:         20.000G@n+ Materiais:           45,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:65",
       "key": 201,
       "en": "Lumber:                  500@nUpgrade Cost:         10,000G@n+ Materials:          35,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:     10,000G@n+ Materiais:           35,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:         10.000G@n+ Materiais:           35,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:66",
       "key": 202,
       "en": "Lumber:                  500@nUpgrade Cost:         30,000G@n+ Materials:          55,000G@w",
-      "pt_BR": "Madeira:                   500@nCusto da melhoria:     30,000G@n+ Materiais:           55,000G@w"
+      "pt_BR": "Madeira:                   500@nCusto da obra:         30.000G@n+ Materiais:           55,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:67",
@@ -16806,97 +16806,97 @@
       "id": "rom/mes/MessageDataUS.bin!92!text:76",
       "key": 251,
       "en": "Lumber:                  100@nUpgrade Cost:              0G@n+ Materials:           1,000G@w",
-      "pt_BR": "Madeira:                   100@nCusto da melhoria:          0G@n+ Materiais:            1,000G@w"
+      "pt_BR": "Madeira:                   100@nCusto da obra:              0G@n+ Materiais:            1,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:77",
       "key": 252,
       "en": "Material Stone:          100@nUpgrade Cost:              0G@n+ Materials:         100,000G@w",
-      "pt_BR": "Pedra de construção:       100@nCusto da melhoria:          0G@n+ Materiais:          100,000G@w"
+      "pt_BR": "Pedra de construção:       100@nCusto da obra:              0G@n+ Materiais:          100,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:78",
       "key": 253,
       "en": "Gold Lumber:             100@nUpgrade Cost:              0G@n+ Materials:       1,000,000G@w",
-      "pt_BR": "Madeira dourada:           100@nCusto da melhoria:          0G@n+ Materiais:        1,000,000G@w"
+      "pt_BR": "Madeira dourada:           100@nCusto da obra:              0G@n+ Materiais:        1,000,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:79",
       "key": 254,
       "en": "Mythic Stone:            100@nUpgrade Cost:      5,000,000G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              100@nCusto da melhoria:  5,000,000G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              100@nCusto da obra:      5.000.000G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:80",
       "key": 255,
       "en": "Lumber:                  100@nUpgrade Cost:              0G@n+ Materials:           1,000G@w",
-      "pt_BR": "Madeira:                   100@nCusto da melhoria:          0G@n+ Materiais:            1,000G@w"
+      "pt_BR": "Madeira:                   100@nCusto da obra:              0G@n+ Materiais:            1,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:81",
       "key": 256,
       "en": "Material Stone:          100@nUpgrade Cost:              0G@n+ Materials:         100,000G@w",
-      "pt_BR": "Pedra de construção:       100@nCusto da melhoria:          0G@n+ Materiais:          100,000G@w"
+      "pt_BR": "Pedra de construção:       100@nCusto da obra:              0G@n+ Materiais:          100,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:82",
       "key": 257,
       "en": "Gold Lumber:             100@nUpgrade Cost:              0G@n+ Materials:       1,000,000G@w",
-      "pt_BR": "Madeira dourada:           100@nCusto da melhoria:          0G@n+ Materiais:        1,000,000G@w"
+      "pt_BR": "Madeira dourada:           100@nCusto da obra:              0G@n+ Materiais:        1,000,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:83",
       "key": 258,
       "en": "Mythic Stone:            100@nUpgrade Cost:      5,000,000G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              100@nCusto da melhoria:  5,000,000G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              100@nCusto da obra:      5.000.000G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:84",
       "key": 259,
       "en": "Lumber:                  200@nUpgrade Cost:              0G@n+ Materials:           1,000G@w",
-      "pt_BR": "Madeira:                   200@nCusto da melhoria:          0G@n+ Materiais:            1,000G@w"
+      "pt_BR": "Madeira:                   200@nCusto da obra:              0G@n+ Materiais:            1,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:85",
       "key": 260,
       "en": "Material Stone:          200@nUpgrade Cost:              0G@n+ Materials:         100,000G@w",
-      "pt_BR": "Pedra de construção:       200@nCusto da melhoria:          0G@n+ Materiais:          100,000G@w"
+      "pt_BR": "Pedra de construção:       200@nCusto da obra:              0G@n+ Materiais:          100,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:86",
       "key": 261,
       "en": "Gold Lumber:             200@nUpgrade Cost:              0G@n+ Materials:       1,000,000G@w",
-      "pt_BR": "Madeira dourada:           200@nCusto da melhoria:          0G@n+ Materiais:        1,000,000G@w"
+      "pt_BR": "Madeira dourada:           200@nCusto da obra:              0G@n+ Materiais:        1,000,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:87",
       "key": 262,
       "en": "Mythic Stone:            200@nUpgrade Cost:      5,000,000G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              200@nCusto da melhoria:  5,000,000G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              200@nCusto da obra:      5.000.000G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:88",
       "key": 263,
       "en": "Lumber:                  300@nUpgrade Cost:              0G@n+ Materials:           1,000G@w",
-      "pt_BR": "Madeira:                   300@nCusto da melhoria:          0G@n+ Materiais:            1,000G@w"
+      "pt_BR": "Madeira:                   300@nCusto da obra:              0G@n+ Materiais:            1,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:89",
       "key": 264,
       "en": "Material Stone:          300@nUpgrade Cost:              0G@n+ Materials:         100,000G@w",
-      "pt_BR": "Pedra de construção:       300@nCusto da melhoria:          0G@n+ Materiais:          100,000G@w"
+      "pt_BR": "Pedra de construção:       300@nCusto da obra:              0G@n+ Materiais:          100,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:90",
       "key": 265,
       "en": "Gold Lumber:             300@nUpgrade Cost:              0G@n+ Materials:       1,000,000G@w",
-      "pt_BR": "Madeira dourada:           300@nCusto da melhoria:          0G@n+ Materiais:        1,000,000G@w"
+      "pt_BR": "Madeira dourada:           300@nCusto da obra:              0G@n+ Materiais:        1,000,000G@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:91",
       "key": 266,
       "en": "Mythic Stone:            300@nUpgrade Cost:      5,000,000G@n+ Materials:              N/A@w",
-      "pt_BR": "Pedra mítica:              300@nCusto da melhoria:  5,000,000G@n+ Materiais:               N/A@w"
+      "pt_BR": "Pedra mítica:              300@nCusto da obra:      5.000.000G@n+ Materiais:               N/A@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:92",
@@ -76008,37 +76008,37 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:9",
       "key": 9,
       "en": "Medium Rancher Lv. 1",
-      "pt_BR": "Fazendeiro Interm. Nv. 1"
+      "pt_BR": "Fazendeiro Médio Nv. 1"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:10",
       "key": 10,
       "en": "Medium Rancher Lv. 2",
-      "pt_BR": "Fazendeiro Interm. Nv. 2"
+      "pt_BR": "Fazendeiro Médio Nv. 2"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:11",
       "key": 11,
       "en": "Medium Rancher Lv. 3",
-      "pt_BR": "Fazendeiro Interm. Nv. 3"
+      "pt_BR": "Fazendeiro Médio Nv. 3"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:12",
       "key": 12,
       "en": "Medium Rancher Lv. 4",
-      "pt_BR": "Fazendeiro Interm. Nv. 4"
+      "pt_BR": "Fazendeiro Médio Nv. 4"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:13",
       "key": 13,
       "en": "Medium Rancher Lv. 5",
-      "pt_BR": "Fazendeiro Interm. Nv. 5"
+      "pt_BR": "Fazendeiro Médio Nv. 5"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:14",
       "key": 14,
       "en": "Medium Rancher Lv. 6",
-      "pt_BR": "Fazendeiro Interm. Nv. 6"
+      "pt_BR": "Fazendeiro Médio Nv. 6"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:15",
@@ -76080,37 +76080,37 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:21",
       "key": 21,
       "en": "Expert Rancher Lv. 1",
-      "pt_BR": "Fazendeiro Perito Nv. 1"
+      "pt_BR": "Fazendeiro Experiente Nv. 1"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:22",
       "key": 22,
       "en": "Expert Rancher Lv. 2",
-      "pt_BR": "Fazendeiro Perito Nv. 2"
+      "pt_BR": "Fazendeiro Experiente Nv. 2"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:23",
       "key": 23,
       "en": "Expert Rancher Lv. 3",
-      "pt_BR": "Fazendeiro Perito Nv. 3"
+      "pt_BR": "Fazendeiro Experiente Nv. 3"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:24",
       "key": 24,
       "en": "Expert Rancher Lv. 4",
-      "pt_BR": "Fazendeiro Perito Nv. 4"
+      "pt_BR": "Fazendeiro Experiente Nv. 4"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:25",
       "key": 25,
       "en": "Expert Rancher Lv. 5",
-      "pt_BR": "Fazendeiro Perito Nv. 5"
+      "pt_BR": "Fazendeiro Experiente Nv. 5"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:26",
       "key": 26,
       "en": "Expert Rancher Lv. 6",
-      "pt_BR": "Fazendeiro Perito Nv. 6"
+      "pt_BR": "Fazendeiro Experiente Nv. 6"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:27",
@@ -76428,7 +76428,7 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:79",
       "key": 79,
       "en": "Aqua",
-      "pt_BR": "Água"
+      "pt_BR": "Azul-água"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:80",
