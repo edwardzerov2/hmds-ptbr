@@ -13962,31 +13962,31 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:0",
       "key": 0,
       "en": "Sickle@nUsed to cut weeds and@nharvest certain crops.@w",
-      "pt_BR": "Foice@nCorta ervas daninhas e@ncolhe certos cultivos.@w"
+      "pt_BR": "Foice@nCorta ervas daninhas e serve@npra colher certas plantações.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:1",
       "key": 1,
       "en": "Hoe@nUsed to cultivate land in@npreparation for harvesting.@w",
-      "pt_BR": "Enxada@nPrepara a terra para@no plantio.@w"
+      "pt_BR": "Enxada@nRevira a terra pro plantio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:2",
       "key": 2,
       "en": "Axe@nUsed for cutting wood@nto make lumber.@w",
-      "pt_BR": "Machado@nCorta troncos para@nobter madeira.@w"
+      "pt_BR": "Machado@nCorta galhos e troncos pra@nconseguir madeira.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:3",
       "key": 3,
       "en": "Hammer@nUsed for making Material@nStone and flattening land.@w",
-      "pt_BR": "Martelo@nProduz pedra de construção@ne nivela o terreno.@w"
+      "pt_BR": "Martelo@nQuebra pedras pra construção e@nnivela o terreno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:4",
       "key": 4,
       "en": "Watering Can@nUsed to water. Has enough@nwater for @! squares.@w",
-      "pt_BR": "Regador@nRega com água suficiente@npara @! espaços.@w"
+      "pt_BR": "Regador@nDá pra regar @!@nespaços.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:5",
@@ -14004,13 +14004,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:7",
       "key": 7,
       "en": "Milker@nUsed for milking grown-up@ncows.@w",
-      "pt_BR": "Ordenhadeira@nServe para ordenhar@nvacas adultas.@w"
+      "pt_BR": "Ordenhadeira@nTira leite de vacas adultas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:8",
       "key": 8,
       "en": "Clipper@nUsed to shear wool from a@ngrown-up sheep.@w",
-      "pt_BR": "Tosquiadeira@nServe para tosquiar@novelhas adultas.@w"
+      "pt_BR": "Tosquiadeira@nTira lã de ovelhas adultas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:9",
@@ -14022,409 +14022,409 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:10",
       "key": 10,
       "en": "Animal Medicine@nUsed to treat animal illness.@w",
-      "pt_BR": "Remédio animal@nTrata doenças dos animais.@w"
+      "pt_BR": "Remédio para animais@nTrata doenças dos bichos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:11",
       "key": 11,
       "en": "Cow Miracle Potion@nMakes grown-up cows@npregnant.@w",
-      "pt_BR": "Poção milagrosa da vaca@nFaz vacas adultas@nficarem prenhas.@w"
+      "pt_BR": "Poção milagrosa da vaca@nFaz uma vaca adulta ficar@nprenhe.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:12",
       "key": 12,
       "en": "Sheep Miracle Potion@nMakes grown-up sheep@npregnant.@w",
-      "pt_BR": "Poção milagrosa da ovelha@nFaz ovelhas adultas@nficarem prenhas.@w"
+      "pt_BR": "Poção milagrosa da ovelha@nFaz uma ovelha adulta ficar@nprenhe.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:13",
       "key": 13,
       "en": "Turnip Seeds (Spring)@nWater: Normal, Light: Normal@nFast growth rate.@w",
-      "pt_BR": "Sementes de nabo (primavera)@nÁgua: normal; luz: normal@nCrescimento rápido.@w"
+      "pt_BR": "Sementes de nabo (primavera)@nÁgua: normal; sol: normal@nCresce rápido.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:14",
       "key": 14,
       "en": "Potato Seeds (Spring)@nWater: Normal, Light: Normal@nNormal growth rate.@w",
-      "pt_BR": "Sementes de batata (primavera)@nÁgua: normal; luz: normal@nCrescimento normal.@w"
+      "pt_BR": "Sementes de batata (primavera)@nÁgua: normal; sol: normal@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:15",
       "key": 15,
       "en": "Cucumber Seeds (Spring)@nWater: Less, Light: More@nNormal growth rate.@w",
-      "pt_BR": "Sementes de pepino (primavera)@nÁgua: pouca; luz: muita@nCrescimento normal.@w"
+      "pt_BR": "Sementes de pepino (primavera)@nÁgua: pouca; sol: muita@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:16",
       "key": 16,
       "en": "Strawberry Seeds (Spring)@nWater: Normal, Light: Less@nNormal growth rate.@w",
-      "pt_BR": "Sem. de morango (primavera)@nÁgua: normal; luz: pouca@nCrescimento normal.@w"
+      "pt_BR": "Sem. de morango (primavera)@nÁgua: normal; sol: pouca@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:17",
       "key": 17,
       "en": "Cabbage Seeds (Spring)@nWater: Less, Light: More@nSlow growth rate.@w",
-      "pt_BR": "Sem. de repolho (primavera)@nÁgua: pouca; luz: muita@nCrescimento lento.@w"
+      "pt_BR": "Sem. de repolho (primavera)@nÁgua: pouca; sol: muita@nDemora pra crescer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:18",
       "key": 18,
       "en": "Tomato Seeds (Summer)@nWater: Normal, Light: More@nNormal growth rate.@w",
-      "pt_BR": "Sementes de tomate (verão)@nÁgua: normal; luz: muita@nCrescimento normal.@w"
+      "pt_BR": "Sementes de tomate (verão)@nÁgua: normal; sol: muita@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:19",
       "key": 19,
       "en": "Corn Seeds (Summer)@nWater: Normal, Light: More@nSlow growth rate.@w",
-      "pt_BR": "Sementes de milho (verão)@nÁgua: normal; luz: muita@nCrescimento lento.@w"
+      "pt_BR": "Sementes de milho (verão)@nÁgua: normal; sol: muita@nDemora pra crescer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:20",
       "key": 20,
       "en": "Onion Seeds (Summer)@nWater: Normal, Light: Normal@nNormal growth rate.@w",
-      "pt_BR": "Sementes de cebola (verão)@nÁgua: normal; luz: normal@nCrescimento normal.@w"
+      "pt_BR": "Sementes de cebola (verão)@nÁgua: normal; sol: normal@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:21",
       "key": 21,
       "en": "Pumpkin Seeds (Summer)@nWater: Normal, Light: More@nSlow growth rate.@w",
-      "pt_BR": "Sementes de abóbora (verão)@nÁgua: normal; luz: muita@nCrescimento lento.@w"
+      "pt_BR": "Sementes de abóbora (verão)@nÁgua: normal; sol: muita@nDemora pra crescer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:22",
       "key": 22,
       "en": "Pineapple Seeds (Summer)@nWater: Normal, Light: More@nSlow growth rate.@w",
-      "pt_BR": "Sementes de abacaxi (verão)@nÁgua: normal; luz: muita@nCrescimento lento.@w"
+      "pt_BR": "Sementes de abacaxi (verão)@nÁgua: normal; sol: muita@nDemora pra crescer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:23",
       "key": 23,
       "en": "Eggplant Seeds (Fall)@nWater: Normal, Light: More@nNormal growth rate.@w",
-      "pt_BR": "Sementes de berinjela (outono)@nÁgua: normal; luz: muita@nCrescimento normal.@w"
+      "pt_BR": "Sementes de berinjela (outono)@nÁgua: normal; sol: muita@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:24",
       "key": 24,
       "en": "Carrot Seeds (Fall)@nWater: Normal, Light: More@nNormal growth rate.@w",
-      "pt_BR": "Sementes de cenoura (outono)@nÁgua: normal; luz: muita@nCrescimento normal.@w"
+      "pt_BR": "Sementes de cenoura (outono)@nÁgua: normal; sol: muita@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:25",
       "key": 25,
       "en": "Yam Seeds (Fall)@nWater: Less, Light: More@nFast growth rate.@w",
-      "pt_BR": "Sem. de batata-doce (outono)@nÁgua: pouca; luz: muita@nCrescimento rápido.@w"
+      "pt_BR": "Sem. de batata-doce (outono)@nÁgua: pouca; sol: muita@nCresce rápido.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:26",
       "key": 26,
       "en": "Spinach Seeds (Fall)@nWater: Normal, Light: Normal@nFast growth rate.@w",
-      "pt_BR": "Sementes de espinafre (outono)@nÁgua: normal; luz: normal@nCrescimento rápido.@w"
+      "pt_BR": "Sementes de espinafre (outono)@nÁgua: normal; sol: normal@nCresce rápido.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:27",
       "key": 27,
       "en": "Bell Pepper Seeds (Fall)@nWater: More, Light: Normal@nNormal growth rate.@w",
-      "pt_BR": "Sementes de pimentão (outono)@nÁgua: muita; luz: normal@nCrescimento normal.@w"
+      "pt_BR": "Sementes de pimentão (outono)@nÁgua: muita; sol: normal@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:28",
       "key": 28,
       "en": "Peach Seeds (all seasons)@nWater: Normal, Light: More@nBears fruit in Summer.@w",
-      "pt_BR": "Sementes de pêssego (ano todo)@nÁgua: normal; luz: muita@nDá frutos no verão.@w"
+      "pt_BR": "Sementes de pêssego (ano todo)@nÁgua: normal; sol: muita@nDá frutos no verão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:29",
       "key": 29,
       "en": "Banana Seeds (all seasons)@nWater: Less, Light: More@nBears fruit in Summer.@w",
-      "pt_BR": "Sementes de banana (ano todo)@nÁgua: pouca; luz: muita@nDá frutos no verão.@w"
+      "pt_BR": "Sementes de banana (ano todo)@nÁgua: pouca; sol: muita@nDá frutos no verão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:30",
       "key": 30,
       "en": "Orange Seeds (all seasons)@nWater: More, Light: Normal@nBears fruit in Summer.@w",
-      "pt_BR": "Sementes de laranja (ano todo)@nÁgua: muita; luz: normal@nDá frutos no verão.@w"
+      "pt_BR": "Sementes de laranja (ano todo)@nÁgua: muita; sol: normal@nDá frutos no verão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:31",
       "key": 31,
       "en": "Apple Seeds (all seasons)@nWater: More, Light: More@nBears fruit in the Fall.@w",
-      "pt_BR": "Sementes de maçã (ano todo)@nÁgua: muita; luz: muita@nDá frutos no outono.@w"
+      "pt_BR": "Sementes de maçã (ano todo)@nÁgua: muita; sol: muita@nDá frutos no outono.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:32",
       "key": 32,
       "en": "Grape Seeds (all seasons)@nWater: More, Light: More@nBears fruit in the Fall.@w",
-      "pt_BR": "Sementes de uva (ano todo)@nÁgua: muita; luz: muita@nDá frutos no outono.@w"
+      "pt_BR": "Sementes de uva (ano todo)@nÁgua: muita; sol: muita@nDá frutos no outono.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:33",
       "key": 33,
       "en": "Shiitake Seeds (all seasons)@nWater: More, Light: Normal@nGrows in the mushroom space.@w",
-      "pt_BR": "Sem. de shiitake (ano todo)@nÁgua: muita; luz: normal@nCresce na área de cogumelos.@w"
+      "pt_BR": "Sem. de shiitake (ano todo)@nÁgua: muita; sol: normal@nCresce na área de cogumelos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:34",
       "key": 34,
       "en": "Toadstool Seeds (all seasons)@nWater: More, Light: Normal@nGrows in the mushroom space.@w",
-      "pt_BR": "Sem. cogum. tóxico (ano todo)@nÁgua: muita; luz: normal@nCresce na área de cogumelos.@w"
+      "pt_BR": "Sem. cogumelo venenoso@nÁgua: muita; sol: normal@nCresce no tronco o ano todo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:35",
       "key": 35,
       "en": "Matsutake Seeds (all seasons)@nWater: More, Light: Normal@nGrows in the mushroom space.@w",
-      "pt_BR": "Sem. de matsutake (ano todo)@nÁgua: muita; luz: normal@nCresce na área de cogumelos.@w"
+      "pt_BR": "Sem. de matsutake (ano todo)@nÁgua: muita; sol: normal@nCresce na área de cogumelos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:36",
       "key": 36,
       "en": "Grass Seeds (all but Winter)@nWater: Less, Light: Normal@nNormal growth rate.@w",
-      "pt_BR": "Sem. de grama (sem inverno)@nÁgua: pouca; luz: normal@nCrescimento normal.@w"
+      "pt_BR": "Sem. de grama (sem inverno)@nÁgua: pouca; sol: normal@nCrescimento normal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:37",
       "key": 37,
       "en": "Rice Seeds (all but Winter)@nWater: None, Light: Normal@nGrows only in Rice Paddy.@w",
-      "pt_BR": "Sem. de arroz (sem inverno)@nÁgua: nenhuma; luz: normal@nCresce só no arrozal.@w"
+      "pt_BR": "Sem. de arroz (sem inverno)@nÁgua: nenhuma; sol: normal@nCresce só no arrozal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:38",
       "key": 38,
       "en": "Wheat Seeds (all but Winter)@nWater: Less, Light: Normal@nVery slow growth rate.@w",
-      "pt_BR": "Sem. de trigo (sem inverno)@nÁgua: pouca; luz: normal@nCrescimento muito lento.@w"
+      "pt_BR": "Sem. de trigo (sem inverno)@nÁgua: pouca; sol: normal@nDemora muito pra crescer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:39",
       "key": 39,
       "en": "Soybean Seeds (Summer, Fall)@nWater: More, Light: More@nAlso makes Edamame.@w",
-      "pt_BR": "Sem. de soja (verão, outono)@nÁgua: muita; luz: muita@nTambém produz edamame.@w"
+      "pt_BR": "Sem. de soja (verão, outono)@nÁgua: muita; sol: muita@nTambém produz edamame.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:40",
       "key": 40,
       "en": "Buckwheat Seeds (Summer, Fall)@nWater: Normal, Light: Normal@nVery slow growth rate.@w",
-      "pt_BR": "Sem. de trigo-sarraceno (V/O)@nÁgua: normal; luz: normal@nCrescimento muito lento.@w"
+      "pt_BR": "Sem. de trigo-sarraceno@nÁgua e sol: normais@nVerão e outono. Demora muito.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:41",
       "key": 41,
       "en": "Teleport Stone@nTravel to any area of the@nisland in a split second.@w",
-      "pt_BR": "Pedra de teletransporte@nViaje para qualquer lugar@nda ilha em um piscar de olhos.@w"
+      "pt_BR": "Pedra de teletransporte@nLeva você a qualquer lugar da@nilha num piscar de olhos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:42",
       "key": 42,
       "en": "Turnip@nA Spring crop.@nRecipe ingredient.@w",
-      "pt_BR": "Nabo@nCultivo de primavera.@nIngrediente culinário.@w"
+      "pt_BR": "Nabo@nColhido na primavera.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:43",
       "key": 43,
       "en": "Potato@nA Spring crop.@nRecipe ingredient.@w",
-      "pt_BR": "Batata@nCultivo de primavera.@nIngrediente culinário.@w"
+      "pt_BR": "Batata@nColhida na primavera.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:44",
       "key": 44,
       "en": "Cucumber@nA Spring crop.@nRecipe ingredient.@w",
-      "pt_BR": "Pepino@nCultivo de primavera.@nIngrediente culinário.@w"
+      "pt_BR": "Pepino@nColhido na primavera.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:45",
       "key": 45,
       "en": "Strawberry@nA Spring crop.@nRecipe ingredient.@w",
-      "pt_BR": "Morango@nCultivo de primavera.@nIngrediente culinário.@w"
+      "pt_BR": "Morango@nColhido na primavera.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:46",
       "key": 46,
       "en": "Cabbage@nA Spring crop.@nRecipe ingredient.@w",
-      "pt_BR": "Repolho@nCultivo de primavera.@nIngrediente culinário.@w"
+      "pt_BR": "Repolho@nColhida na primavera.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:47",
       "key": 47,
       "en": "Tomato@nA Summer crop.@nRecipe ingredient.@w",
-      "pt_BR": "Tomate@nCultivo de verão.@nIngrediente culinário.@w"
+      "pt_BR": "Tomate@nColhido no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:48",
       "key": 48,
       "en": "Corn@nA Summer crop.@nRecipe ingredient.@w",
-      "pt_BR": "Milho@nCultivo de verão.@nIngrediente culinário.@w"
+      "pt_BR": "Milho@nColhido no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:49",
       "key": 49,
       "en": "Onion@nA Summer crop.@nRecipe ingredient.@w",
-      "pt_BR": "Cebola@nCultivo de verão.@nIngrediente culinário.@w"
+      "pt_BR": "Cebola@nColhido no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:50",
       "key": 50,
       "en": "Pumpkin@nA Summer crop.@nRecipe ingredient.@w",
-      "pt_BR": "Abóbora@nCultivo de verão.@nIngrediente culinário.@w"
+      "pt_BR": "Abóbora@nColhida no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:51",
       "key": 51,
       "en": "Pineapple@nA Summer crop.@nRecipe ingredient.@w",
-      "pt_BR": "Abacaxi@nCultivo de verão.@nIngrediente culinário.@w"
+      "pt_BR": "Abacaxi@nColhido no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:52",
       "key": 52,
       "en": "Eggplant@nA Fall crop.@nRecipe ingredient.@w",
-      "pt_BR": "Berinjela@nCultivo de outono.@nIngrediente culinário.@w"
+      "pt_BR": "Berinjela@nColhida no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:53",
       "key": 53,
       "en": "Carrot@nA Fall crop.@nRecipe ingredient.@w",
-      "pt_BR": "Cenoura@nCultivo de outono.@nIngrediente culinário.@w"
+      "pt_BR": "Cenoura@nColhida no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:54",
       "key": 54,
       "en": "Yam@nA Fall crop.@nRecipe ingredient.@w",
-      "pt_BR": "Batata-doce@nCultivo de outono.@nIngrediente culinário.@w"
+      "pt_BR": "Batata-doce@nColhida no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:55",
       "key": 55,
       "en": "Spinach@nA Fall crop.@nRecipe ingredient.@w",
-      "pt_BR": "Espinafre@nCultivo de outono.@nIngrediente culinário.@w"
+      "pt_BR": "Espinafre@nColhido no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:56",
       "key": 56,
       "en": "Bell Pepper@nA Fall crop.@nRecipe ingredient.@w",
-      "pt_BR": "Pimentão@nCultivo de outono.@nIngrediente culinário.@w"
+      "pt_BR": "Pimentão@nColhido no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:57",
       "key": 57,
       "en": "Peach@nFruit grown in Summer.@nRecipe ingredient.@w",
-      "pt_BR": "Pêssego@nFruta que cresce no verão.@nIngrediente culinário.@w"
+      "pt_BR": "Pêssego@nFruta que cresce no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:58",
       "key": 58,
       "en": "Banana@nFruit grown in Summer.@nRecipe ingredient.@w",
-      "pt_BR": "Banana@nFruta que cresce no verão.@nIngrediente culinário.@w"
+      "pt_BR": "Banana@nFruta que cresce no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:59",
       "key": 59,
       "en": "Orange@nFruit grown in Summer.@nRecipe ingredient.@w",
-      "pt_BR": "Laranja@nFruta que cresce no verão.@nIngrediente culinário.@w"
+      "pt_BR": "Laranja@nFruta que cresce no verão.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:60",
       "key": 60,
       "en": "Apple@nFruit grown in Fall.@nRecipe ingredient.@w",
-      "pt_BR": "Maçã@nFruta que cresce no outono.@nIngrediente culinário.@w"
+      "pt_BR": "Maçã@nFruta que cresce no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:61",
       "key": 61,
       "en": "Grape@nFruit grown in Fall.@nRecipe ingredient.@w",
-      "pt_BR": "Uva@nFruta que cresce no outono.@nIngrediente culinário.@w"
+      "pt_BR": "Uva@nFruta que cresce no outono.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:62",
       "key": 62,
       "en": "Shiitake@nGrown in mushroom space.@nRecipe ingredient.@w",
-      "pt_BR": "Shiitake@nCresce na área de cogumelos.@nIngrediente culinário.@w"
+      "pt_BR": "Shiitake@nCresce na área de cogumelos.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:63",
       "key": 63,
       "en": "Toadstool (all seasons)@nWater: More, Light: Normal@nGrown in mushroom space.@w",
-      "pt_BR": "Cogumelo tóxico (ano todo)@nÁgua: muita; luz: normal@nCresce na área de cogumelos.@w"
+      "pt_BR": "Cogumelo venenoso@nÁgua: muita; sol: normal@nCresce no tronco o ano todo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:64",
       "key": 64,
       "en": "Matsutake@nMade in mushroom space@nRecipe ingredient.@w",
-      "pt_BR": "Matsutake@nCresce na área de cogumelos.@nIngrediente culinário.@w"
+      "pt_BR": "Matsutake@nCresce na área de cogumelos.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:65",
       "key": 65,
       "en": "Rice@nMade in a rice field.@nRecipe ingredient.@w",
-      "pt_BR": "Arroz@nCultivado no arrozal.@nIngrediente culinário.@w"
+      "pt_BR": "Arroz@nCultivado no arrozal.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:66",
       "key": 66,
       "en": "Wheat@nMade in a field.@nRecipe ingredient.@w",
-      "pt_BR": "Trigo@nCultivado no campo.@nIngrediente culinário.@w"
+      "pt_BR": "Trigo@nCultivado no campo.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:67",
       "key": 67,
       "en": "Soybean@nMade in a field.@nRecipe ingredient.@w",
-      "pt_BR": "Soja@nCultivado no campo.@nIngrediente culinário.@w"
+      "pt_BR": "Soja@nCultivado no campo.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:68",
       "key": 68,
       "en": "Buckwheat@nMade in a field.@nRecipe ingredient.@w",
-      "pt_BR": "Trigo-sarraceno@nCultivado no campo.@nIngrediente culinário.@w"
+      "pt_BR": "Trigo-sarraceno@nCultivado no campo.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:69",
       "key": 69,
       "en": "Edamame@nMade in a field.@nRecipe ingredient.@w",
-      "pt_BR": "Edamame@nCultivado no campo.@nIngrediente culinário.@w"
+      "pt_BR": "Edamame@nCultivado no campo.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:70",
       "key": 70,
       "en": "Seaweed@nSpring harvest from the sea.@nRecipe ingredient.@w",
-      "pt_BR": "Alga marinha@nColhida no mar na primavera.@nIngrediente culinário.@w"
+      "pt_BR": "Alga marinha@nColhida no mar na primavera.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:71",
       "key": 71,
       "en": "Rice Flour@nRice ground in a Flour Mill.@nRecipe ingredient.@w",
-      "pt_BR": "Farinha de arroz@nArroz moído no moinho.@nIngrediente culinário.@w"
+      "pt_BR": "Farinha de arroz@nArroz moído no moinho.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:72",
       "key": 72,
       "en": "Wheat Flour@nWheat ground in a Flour Mill.@nRecipe ingredient.@w",
-      "pt_BR": "Farinha de trigo@nTrigo moído no moinho.@nIngrediente culinário.@w"
+      "pt_BR": "Farinha de trigo@nTrigo moído no moinho.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:73",
       "key": 73,
       "en": "Soybean Flour@nSoybean ground in a Flour@nMill. Recipe ingredient.@w",
-      "pt_BR": "Farinha de soja@nSoja moída no moinho.@nIngrediente culinário.@w"
+      "pt_BR": "Farinha de soja@nSoja moída no moinho.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:74",
       "key": 74,
       "en": "Buckwheat Flour@nBuckwheat ground in a Flour@nMill. Recipe ingredient.@w",
-      "pt_BR": "Farinha de trigo-sarraceno@nTrigo-sarraceno moído.@nIngrediente culinário.@w"
+      "pt_BR": "Farinha de trigo-sarraceno@nTrigo-sarraceno moído.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:75",
       "key": 75,
       "en": "Bread Crumbs@nBread ground in a Flour Mill.@nRecipe ingredient.@w",
-      "pt_BR": "Farinha de rosca@nPão moído no moinho.@nIngrediente culinário.@w"
+      "pt_BR": "Farinha de rosca@nPão moído no moinho.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:76",
       "key": 76,
       "en": "Sweet Rice Flour@nRice cakes ground in a Flour@nMill. Recipe ingredient.@w",
-      "pt_BR": "Farinha de arroz doce@nBolinho de arroz moído.@nIngrediente culinário.@w"
+      "pt_BR": "Farinha de arroz doce@nBolinho de arroz moído.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:77",
       "key": 77,
       "en": "Egg@nFrom chickens.@nRecipe ingredient.@w",
-      "pt_BR": "Ovo@nVem das galinhas.@nIngrediente culinário.@w"
+      "pt_BR": "Ovo@nVem das galinhas.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:78",
@@ -14436,7 +14436,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:79",
       "key": 79,
       "en": "Milk@nFrom cows.@nRecipe ingredient.@w",
-      "pt_BR": "Leite@nVem das vacas.@nIngrediente culinário.@w"
+      "pt_BR": "Leite@nVem das vacas.@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:80",
@@ -14514,43 +14514,43 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:92",
       "key": 92,
       "en": "Fish (S)@nSmall-sized fish@ncaught in the sea or river.@w",
-      "pt_BR": "Peixe (P)@nPeixe pequeno pescado@nno mar ou rio.@w"
+      "pt_BR": "Peixe (P)@nPeixe pequeno do mar ou rio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:93",
       "key": 93,
       "en": "Fish (M)@nMedium-sized fish@ncaught in the sea or river.@w",
-      "pt_BR": "Peixe (M)@nPeixe médio pescado@nno mar ou rio.@w"
+      "pt_BR": "Peixe (M)@nPeixe médio do mar ou rio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:94",
       "key": 94,
       "en": "Fish (L)@nLarge-sized fish@ncaught in the sea or river.@w",
-      "pt_BR": "Peixe (G)@nPeixe grande pescado@nno mar ou rio.@w"
+      "pt_BR": "Peixe (G)@nPeixe grande do mar ou rio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:95",
       "key": 95,
       "en": "Rice Cake@nFrom the Rice Cake Festival.@w",
-      "pt_BR": "Bolinho de arroz@nDo Festival do Bolinho@nde Arroz.@w"
+      "pt_BR": "Bolo de arroz@nDo Festival do Bolo de Arroz.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:96",
       "key": 96,
       "en": "Oil@nRecipe ingredient.@w",
-      "pt_BR": "Óleo@nIngrediente culinário.@w"
+      "pt_BR": "Óleo@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:97",
       "key": 97,
       "en": "Curry Powder@nRecipe ingredient.@w",
-      "pt_BR": "Curry em pó@nIngrediente culinário.@w"
+      "pt_BR": "Curry em pó@nUse em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:98",
       "key": 98,
       "en": "Chocolate@nEaten as it is or@nused as a recipe ingredient.@w",
-      "pt_BR": "Chocolate@nComa puro ou use@ncomo ingrediente culinário.@w"
+      "pt_BR": "Chocolate@nComa puro ou use em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:99",
@@ -14616,13 +14616,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:109",
       "key": 109,
       "en": "Gazpacho@nSoup made with tomatoes.@w",
-      "pt_BR": "Gaspacho@nSopa feita com tomates.@w"
+      "pt_BR": "Gaspacho@nSopa de tomate.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:110",
       "key": 110,
       "en": "Corn Soup@nSoup made with corn kernels.@w",
-      "pt_BR": "Sopa de milho@nSopa feita com grãos de milho.@w"
+      "pt_BR": "Sopa de milho@nLeva grãos de milho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:111",
@@ -14646,13 +14646,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:114",
       "key": 114,
       "en": "Soy Milk@nDrink made with soybeans.@w",
-      "pt_BR": "Leite de soja@nBebida feita com soja.@w"
+      "pt_BR": "Leite de soja@nBebida à base de soja.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:115",
       "key": 115,
       "en": "Miso Soup@nSoup made with miso.@w",
-      "pt_BR": "Missoshiru@nSopa feita com missô.@w"
+      "pt_BR": "Missoshiru@nSopa à base de missô.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:116",
@@ -14724,7 +14724,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:127",
       "key": 127,
       "en": "Lassi@nDrink made with yogurt.@w",
-      "pt_BR": "Lassi@nBebida feita com iogurte.@w"
+      "pt_BR": "Lassi@nBebida à base de iogurte.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:128",
@@ -14742,25 +14742,25 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:130",
       "key": 130,
       "en": "Mixed Juice@nFruit and veggie mixed drink.@w",
-      "pt_BR": "Suco misto@nBebida de frutas e vegetais.@w"
+      "pt_BR": "Suco misto@nFrutas e legumes no mesmo@ncopo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:131",
       "key": 131,
       "en": "Fruit Smoothie@nFruit and milk blended drink.@w",
-      "pt_BR": "Vitamina de frutas@nBebida de frutas e leite.@w"
+      "pt_BR": "Vitamina de frutas@nFrutas batidas com leite.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:132",
       "key": 132,
       "en": "Vegetable Smoothie@nVeggie and milk blended@ndrink.@w",
-      "pt_BR": "Vitamina de vegetais@nBebida de vegetais e leite.@w"
+      "pt_BR": "Vitamina de vegetais@nLegumes batidos com leite.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:133",
       "key": 133,
       "en": "Mixed Smoothie@nVeggie, fruit and milk@nblended drink.@w",
-      "pt_BR": "Vitamina mista@nBebida de vegetais, frutas@ne leite.@w"
+      "pt_BR": "Vitamina mista@nLeite batido com frutas e@nlegumes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:134",
@@ -14772,7 +14772,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:135",
       "key": 135,
       "en": "Relax Tea@nRelaxing tea.@w",
-      "pt_BR": "Chá relaxante@nChá relaxante.@w"
+      "pt_BR": "Chá relaxante@nUma xícara pra relaxar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:136",
@@ -14784,7 +14784,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:137",
       "key": 137,
       "en": "Hot Chocolate@nDelicious chocolate beverage.@w",
-      "pt_BR": "Chocolate quente@nDeliciosa bebida de chocolate.@w"
+      "pt_BR": "Chocolate quente@nUma bebida de chocolate bem@ngostosa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:138",
@@ -14856,25 +14856,25 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:149",
       "key": 149,
       "en": "Boiled Egg@nA boiled egg.@w",
-      "pt_BR": "Ovo cozido@nUm ovo cozido.@w"
+      "pt_BR": "Ovo cozido@nUm ovo simples, cozido.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:150",
       "key": 150,
       "en": "Spa-Boiled Egg@nEgg boiled spa-style.@w",
-      "pt_BR": "Ovo cozido na fonte termal@nOvo cozido em fonte termal.@w"
+      "pt_BR": "Ovo da fonte termal@nUm ovo cozido na fonte termal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:151",
       "key": 151,
       "en": "Fried Egg@nEgg fried in a pan.@w",
-      "pt_BR": "Ovo frito@nOvo frito em uma frigideira.@w"
+      "pt_BR": "Ovo frito@nFeito na frigideira.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:152",
       "key": 152,
       "en": "Steamed Egg Custard@nEgg custard steamed in a@ntea cup.@w",
-      "pt_BR": "Pudim salgado de ovo@nPudim de ovo cozido no vapor@nem uma xícara de chá.@w"
+      "pt_BR": "Pudim salgado de ovo@nFeito no vapor, numa xícara de@nchá.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:153",
@@ -14886,7 +14886,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:154",
       "key": 154,
       "en": "Fish Sticks@nDish made with mashed fish.@w",
-      "pt_BR": "Palitos de peixe@nPrato feito com peixe moído.@w"
+      "pt_BR": "Palitos de peixe@nPalitos feitos com peixe@nmoído.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:155",
@@ -14904,7 +14904,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:157",
       "key": 157,
       "en": "Mountain Stew@nVegetables fried and@nthen cooked in a sauce.@w",
-      "pt_BR": "Ensopado da montanha@nLegumes fritos e depois@ncozidos em molho.@w"
+      "pt_BR": "Ensopado da montanha@nLegumes fritos e depois@ncozidos num molho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:158",
@@ -14922,13 +14922,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:160",
       "key": 160,
       "en": "Sandwich@nVarious ingredients between@ntwo slices of bread.@w",
-      "pt_BR": "Sanduíche@nVários ingredientes entre@nduas fatias de pão.@w"
+      "pt_BR": "Sanduíche@nRecheio variado entre duas@nfatias de pão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:161",
       "key": 161,
       "en": "Fruit Sandwich@nSandwich made with@nbread and fruit.@w",
-      "pt_BR": "Sanduíche de fruta@nSanduíche feito com@npão e frutas.@w"
+      "pt_BR": "Sanduíche de frutas@nDuas fatias de pão com fruta.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:162",
@@ -14970,7 +14970,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:168",
       "key": 168,
       "en": "Dinner Roll@nDish made with egg,@nmilk, and butter.@w",
-      "pt_BR": "Pãozinho@nPrato feito com ovos,@nleite e manteiga.@w"
+      "pt_BR": "Pãozinho@nLeva ovo, leite e manteiga.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:169",
@@ -14988,7 +14988,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:171",
       "key": 171,
       "en": "Chinese Dumpling@nSteamed Chinese dumpling@nwith veggies.@w",
-      "pt_BR": "Bolinho chinês@nBolinho chinês no vapor@ncom legumes.@w"
+      "pt_BR": "Bolinho chinês@nBolinho de legumes feito no@nvapor.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:172",
@@ -15012,19 +15012,19 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:175",
       "key": 175,
       "en": "Tempura@nBattered deep-fried items.@w",
-      "pt_BR": "Tempurá@nIngredientes empanados@ne fritos em óleo.@w"
+      "pt_BR": "Tempurá@nIngredientes empanados e@nfritos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:176",
       "key": 176,
       "en": "Buckwheat Chips@nDish made with buckwheat.@w",
-      "pt_BR": "Chips de trigo-sarraceno@nPrato de trigo-sarraceno.@w"
+      "pt_BR": "Chips de trigo-sarraceno@nFeitos com trigo-sarraceno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:177",
       "key": 177,
       "en": "Buckwheat Ball@nDish made with buckwheat.@w",
-      "pt_BR": "Bolinho de trigo-sarraceno@nPrato de trigo-sarraceno.@w"
+      "pt_BR": "Bolinho de trigo-sarraceno@nFeito com trigo-sarraceno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:178",
@@ -15042,7 +15042,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:180",
       "key": 180,
       "en": "Spring Roll@nVeggies & meat wrapped in@nrice flour.@w",
-      "pt_BR": "Rolinho primavera@nLegumes e carne envoltos@nem farinha de arroz.@w"
+      "pt_BR": "Rolinho primavera@nLegumes e carne enrolados em@nmassa de arroz.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:181",
@@ -15060,25 +15060,25 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:183",
       "key": 183,
       "en": "Okara@nSoybean pulp dish.@w",
-      "pt_BR": "Okara@nPrato de polpa de soja.@w"
+      "pt_BR": "Okara@nFeito com polpa de soja.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:184",
       "key": 184,
       "en": "Deep-Fried Tofu@nThinly sliced.@w",
-      "pt_BR": "Tofu frito em óleo@nEm fatias finas.@w"
+      "pt_BR": "Tofu frito@nTofu frito em fatias finas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:185",
       "key": 185,
       "en": "Fried Tofu Dumplings@nDeep-fried dumplings made@nwith Tofu and veggies.@w",
-      "pt_BR": "Bolinhos de tofu fritos@nBolinhos fritos de tofu@ne legumes.@w"
+      "pt_BR": "Bolinhos de tofu fritos@nLevam tofu e legumes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:186",
       "key": 186,
       "en": "Freeze-Dried Tofu@nFrozen then thawed tofu.@w",
-      "pt_BR": "Tofu liofilizado@nTofu congelado e descongelado.@w"
+      "pt_BR": "Tofu liofilizado@nTofu que foi congelado e@ndescongelado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:187",
@@ -15096,7 +15096,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:189",
       "key": 189,
       "en": "Dried Bean Curd@nDish made with Soy Milk@w",
-      "pt_BR": "Tofu seco@nPrato feito com leite de soja.@w"
+      "pt_BR": "Tofu seco@nFeito com leite de soja.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:190",
@@ -15132,7 +15132,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:195",
       "key": 195,
       "en": "Red Flower Mix Natto@nMade with various mochi@nand a Red Magic Flower.@w",
-      "pt_BR": "Natto com flor vermelha@nFeito com mochis variados@ne flor mágica vermelha.@w"
+      "pt_BR": "Natto com flor vermelha@nLeva vários tipos de mochi e@nflor mágica vermelha.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:196",
@@ -15150,13 +15150,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:198",
       "key": 198,
       "en": "Fried Egg Over Rice@nCooked eggs over rice.@w",
-      "pt_BR": "Arroz com ovo frito@nOvos cozidos sobre arroz.@w"
+      "pt_BR": "Arroz com ovo frito@nOvo frito por cima do arroz.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:199",
       "key": 199,
       "en": "Egg Over Rice@nRaw egg over rice.@w",
-      "pt_BR": "Arroz com ovo cru@nOvo cru sobre arroz.@w"
+      "pt_BR": "Arroz com ovo cru@nOvo cru por cima do arroz.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:200",
@@ -15168,7 +15168,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:201",
       "key": 201,
       "en": "Gratin@nBaked dish with veggies,@nwhite sauce, and cheese.@w",
-      "pt_BR": "Gratinado@nPrato assado com legumes,@nmolho branco e queijo.@w"
+      "pt_BR": "Gratinado@nLegumes assados com molho@nbranco e queijo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:202",
@@ -15186,7 +15186,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:204",
       "key": 204,
       "en": "Sushi Over Rice@nScattered sushi toppings@nover sushi rice.@w",
-      "pt_BR": "Chirashi sushi@nCoberturas de sushi em cima@ndo arroz de sushi.@w"
+      "pt_BR": "Chirashi sushi@nArroz de sushi com coberturas@nvariadas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:205",
@@ -15222,7 +15222,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:210",
       "key": 210,
       "en": "Rice Ball@nDish made with rice.@w",
-      "pt_BR": "Onigiri@nPrato feito com arroz.@w"
+      "pt_BR": "Onigiri@nBolinho feito com arroz.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:211",
@@ -15234,13 +15234,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:212",
       "key": 212,
       "en": "Toasted Rice Ball@nDish made with rice balls.@w",
-      "pt_BR": "Onigiri tostado@nPrato feito com onigiri.@w"
+      "pt_BR": "Onigiri tostado@nBolinho de arroz tostado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:213",
       "key": 213,
       "en": "Rice Soup@nSimmered soft rice.@w",
-      "pt_BR": "Sopa de arroz@nArroz macio cozido.@w"
+      "pt_BR": "Sopa de arroz@nArroz cozido até ficar macio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:214",
@@ -15264,13 +15264,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:217",
       "key": 217,
       "en": "Doria@nDish made with@nrice and white sauce.@w",
-      "pt_BR": "Doria@nPrato feito com arroz@ne molho branco.@w"
+      "pt_BR": "Doria@nArroz com molho branco.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:218",
       "key": 218,
       "en": "Rice and Beans@nRice cooked with edamame.@w",
-      "pt_BR": "Arroz com soja@nArroz cozido com edamame.@w"
+      "pt_BR": "Arroz com edamame@nArroz cozido com edamame.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:219",
@@ -15300,7 +15300,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:223",
       "key": 223,
       "en": "Tempura Rice@nRice topped with tempura.@w",
-      "pt_BR": "Arroz com tempurá@nArroz coberto com tempurá.@w"
+      "pt_BR": "Arroz com tempurá@nTempurá servido sobre arroz.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:224",
@@ -15312,7 +15312,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:225",
       "key": 225,
       "en": "Dry Curry@nCurry-flavored fried rice.@n@w",
-      "pt_BR": "Curry seco@nArroz frito com curry.@n@w"
+      "pt_BR": "Curry seco@nArroz frito e temperado com@ncurry.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:226",
@@ -15378,19 +15378,19 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:236",
       "key": 236,
       "en": "Rainbow Curry@nRainbow-colored curry.@w",
-      "pt_BR": "Curry arco-íris@nCurry colorido como arco-íris.@w"
+      "pt_BR": "Curry arco-íris@nCurry com as cores do@narco-íris.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:237",
       "key": 237,
       "en": "Ultimate Curry@nDish created after@nmastering curry.@w",
-      "pt_BR": "Curry definitivo@nPrato criado após dominar@na arte do curry.@w"
+      "pt_BR": "Curry definitivo@nReceita de quem já domina a@narte do curry.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:238",
       "key": 238,
       "en": "Finest Curry@nThe best authentic curry.@w",
-      "pt_BR": "Curry supremo@nO melhor curry autêntico.@w"
+      "pt_BR": "Curry supremo@nO melhor dos curries@nautênticos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:239",
@@ -15426,19 +15426,19 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:244",
       "key": 244,
       "en": "Buckwheat Noodles@nDish made with buckwheat.@w",
-      "pt_BR": "Soba@nPrato de trigo-sarraceno.@w"
+      "pt_BR": "Soba@nMacarrão de trigo-sarraceno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:245",
       "key": 245,
       "en": "Tempura Soba@nBuckwheat noodle soup@nwith tempura.@w",
-      "pt_BR": "Soba com tempurá@nSopa de trigo-sarraceno@ncom tempurá.@w"
+      "pt_BR": "Soba com tempurá@nCaldo com soba e tempurá.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:246",
       "key": 246,
       "en": "Fried Noodles@nDish made with buckwheat.@w",
-      "pt_BR": "Soba frito@nPrato de trigo-sarraceno.@w"
+      "pt_BR": "Soba frito@nMacarrão de trigo-sarraceno@nfrito.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:247",
@@ -15456,7 +15456,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:249",
       "key": 249,
       "en": "Fried Rice Noodles@nFried noodles@nmade from rice flour.@w",
-      "pt_BR": "Bifum frito@nMacarrão frito de farinha@nde arroz.@w"
+      "pt_BR": "Bifum frito@nMacarrão de arroz frito.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:250",
@@ -15492,7 +15492,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:255",
       "key": 255,
       "en": "Sweet Yam Dumpling@nSweet dumpling made@nwith yams.@w",
-      "pt_BR": "Bolinho doce de batata-doce@nBolinho doce feito@ncom batata-doce.@w"
+      "pt_BR": "Bolinho doce de batata-doce@nFeito com batata-doce.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:256",
@@ -15516,7 +15516,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:259",
       "key": 259,
       "en": "Strawberry Rice Cake@nStrawberry-stuffed rice cake.@w",
-      "pt_BR": "Mochi com morango@nBolinho de arroz com morango.@w"
+      "pt_BR": "Mochi com morango@nBolinho de arroz recheado com@nmorango.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:260",
@@ -15534,7 +15534,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:262",
       "key": 262,
       "en": "Cheesecake@nFresh cake made with cheese.@w",
-      "pt_BR": "Torta de queijo@nBolo fresco feito com queijo.@w"
+      "pt_BR": "Bolo de queijo@nBolo fresco feito com queijo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:263",
@@ -15546,7 +15546,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:264",
       "key": 264,
       "en": "Donut@nDeep-fried, ring-shaped@ndough.@w",
-      "pt_BR": "Rosquinha@nMassa frita em forma@nde anel.@w"
+      "pt_BR": "Rosquinha@nMassa em forma de anel, frita.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:265",
@@ -15564,7 +15564,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:267",
       "key": 267,
       "en": "Ice Cream@nA delicious frozen dessert.@w",
-      "pt_BR": "Sorvete@nDeliciosa sobremesa gelada.@w"
+      "pt_BR": "Sorvete@nUma delícia gelada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:268",
@@ -15582,7 +15582,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:270",
       "key": 270,
       "en": "Chocolate Cake@nWestern-style dessert.@w",
-      "pt_BR": "Bolo de chocolate@nSobremesa de estilo ocidental.@w"
+      "pt_BR": "Bolo de chocolate@nDoce no estilo ocidental.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:271",
@@ -15606,13 +15606,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:274",
       "key": 274,
       "en": "Green Dumplings@nRice cake mixed with herbs.@w",
-      "pt_BR": "Bolinhos verdes@nBolinho de arroz com ervas.@w"
+      "pt_BR": "Bolinhos verdes@nBolinhos de arroz com ervas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:275",
       "key": 275,
       "en": "Bamboo Dumplings@nSweet dumplings in@nbamboo leaves.@w",
-      "pt_BR": "Bolinhos de bambu@nBolinhos doces em@nfolhas de bambu.@w"
+      "pt_BR": "Bolinhos de bambu@nDoces enrolados em folhas de@nbambu.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:276",
@@ -15672,13 +15672,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:285",
       "key": 285,
       "en": "Eli Leaves@nRevives Stamina & Fullness.@w",
-      "pt_BR": "Folhas de Eli@nRecupera energia e saciedade.@w"
+      "pt_BR": "Folhas de Eli@nRecuperam Energia e Saciedade.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:286",
       "key": 286,
       "en": "Relax Tea Leaf@nTo eat as it is or to use@nas a recipe ingredient.@w",
-      "pt_BR": "Folha de chá relaxante@nComa pura ou use@ncomo ingrediente culinário.@w"
+      "pt_BR": "Folha de chá relaxante@nComa pura ou use em receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:287",
@@ -15708,31 +15708,31 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:291",
       "key": 291,
       "en": "Failed dish@nAn unsuccessfully cooked@ndish. D'oh!@w",
-      "pt_BR": "Prato malfeito@nUm prato que deu errado.@nQue pena!@w"
+      "pt_BR": "Prato que deu errado@nNão saiu como esperado. Ops!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:292",
       "key": 292,
       "en": "Raw Rice@nHarvested rice.@nUnthreshed, can't eat it yet.@w",
-      "pt_BR": "Arroz cru@nArroz colhido.@nNão comestível sem debulhar.@w"
+      "pt_BR": "Arroz cru@nDebulhe antes de comer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:293",
       "key": 293,
       "en": "Raw Wheat@nHarvested wheat.@nRaw, can't eat it yet.@w",
-      "pt_BR": "Trigo cru@nTrigo colhido.@nCru, não é comestível.@w"
+      "pt_BR": "Trigo cru@nColhido no campo. Ainda não dá@npra comer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:294",
       "key": 294,
       "en": "Raw Buckwheat@nHarvested buckwheat.@nRaw, can't eat it yet.@w",
-      "pt_BR": "Trigo-sarraceno cru@nTrigo-sarraceno colhido.@nCru, não é comestível.@w"
+      "pt_BR": "Trigo-sarraceno cru@nColhido no campo. Ainda não dá@npra comer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:295",
       "key": 295,
       "en": "Raw Soybeans@nHarvested soybeans.@nRaw, can't eat it yet.@w",
-      "pt_BR": "Soja crua@nSoja colhida.@nCrua, não é comestível.@w"
+      "pt_BR": "Soja crua@nColhida no campo. Ainda não dá@npra comer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:296",
@@ -15768,19 +15768,19 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:301",
       "key": 301,
       "en": "Wool@nSheared from sheep.@w",
-      "pt_BR": "Lã@nTosquiada de ovelhas.@w"
+      "pt_BR": "Lã@nTirada das ovelhas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:302",
       "key": 302,
       "en": "Yarn@nMade by putting wool@nin a Yarn Maker.@w",
-      "pt_BR": "Fio de lã@nFeito com lã na máquina@nde fios.@w"
+      "pt_BR": "Fio de lã@nFeito de lã na máquina de@nfios.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:303",
       "key": 303,
       "en": "Junk Ore@nFound in mines.@nNot much use, so it's cheap.@w",
-      "pt_BR": "Minério inútil@nEncontrado nas minas.@nPouca utilidade, vale pouco.@w"
+      "pt_BR": "Minério inútil@nSai da mina. Tem pouco uso e@nvale pouco.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:304",
@@ -15810,13 +15810,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:308",
       "key": 308,
       "en": "Orichalc@nFound in a mine.@nNeeded to make accessories.@w",
-      "pt_BR": "Oricalco@nEncontrado nas minas.@nUsado para criar acessórios.@w"
+      "pt_BR": "Oricalco@nMinério da mina usado pra@nfazer acessórios.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:309",
       "key": 309,
       "en": "Adamantite@nRock found in mines. Needed@nto make machines.@w",
-      "pt_BR": "Adamantita@nRocha extraída das minas.@nUsada para fabricar máquinas.@w"
+      "pt_BR": "Adamantita@nPedra da mina usada pra@nfabricar máquinas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:310",
@@ -15834,55 +15834,55 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:312",
       "key": 312,
       "en": "Pink Diamond@nVery rare; found in mines.@nFairly high in value.@w",
-      "pt_BR": "Diamante rosa@nMuito raro, achado nas minas.@nValor bem alto.@w"
+      "pt_BR": "Diamante rosa@nMuito raro na mina. Vale um@nbom dinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:313",
       "key": 313,
       "en": "Alexandrite@nVery rare; found in mines.@nFairly high in value.@w",
-      "pt_BR": "Alexandrita@nMuito raro, achado nas minas.@nValor bem alto.@w"
+      "pt_BR": "Alexandrita@nMuito rara na mina. Vale um@nbom dinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:314",
       "key": 314,
       "en": "Alexandrite@nVery rare rock found in mines.@nFairly high in value.@w",
-      "pt_BR": "Alexandrita@nRocha muito rara das minas.@nValor bem alto.@w"
+      "pt_BR": "Alexandrita@nMuito rara na mina. Vale um@nbom dinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:315",
       "key": 315,
       "en": "Mythic Stone@nVery rare rock found in mines.@nUsed to upgrade furniture.@w",
-      "pt_BR": "Pedra mítica@nRocha muito rara das minas.@nServe para melhorar móveis.@w"
+      "pt_BR": "Pedra mítica@nMuito rara na mina. Serve pra@nmelhorar móveis.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:316",
       "key": 316,
       "en": "Diamond@nRare rock found in mines.@nRelatively high in value.@w",
-      "pt_BR": "Diamante@nRocha rara das minas.@nValor relativamente alto.@w"
+      "pt_BR": "Diamante@nRaro na mina. Vale um bom@ndinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:317",
       "key": 317,
       "en": "Emerald@nRare; found in mines.@nRelatively high value.@w",
-      "pt_BR": "Esmeralda@nRara, encontrada nas minas.@nValor relativamente alto.@w"
+      "pt_BR": "Esmeralda@nRara na mina. Vale um bom@ndinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:318",
       "key": 318,
       "en": "Ruby@nFound in mines.@nMedium value.@w",
-      "pt_BR": "Rubi@nEncontrada nas minas.@nValor médio.@w"
+      "pt_BR": "Rubi@nEncontrado na mina.@nValor médio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:319",
       "key": 319,
       "en": "Topaz@nFound in mines.@nMedium value.@w",
-      "pt_BR": "Topázio@nEncontrada nas minas.@nValor médio.@w"
+      "pt_BR": "Topázio@nEncontrado na mina.@nValor médio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:320",
       "key": 320,
       "en": "Peridot@nFound in mines.@nMedium value.@w",
-      "pt_BR": "Peridoto@nEncontrada nas minas.@nValor médio.@w"
+      "pt_BR": "Peridoto@nEncontrado na mina.@nValor médio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:321",
@@ -15906,61 +15906,61 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:324",
       "key": 324,
       "en": "The Spring Sun@nStone used for indoor sunlight@nin the Greenhouse.@w",
-      "pt_BR": "Sol da primavera@nPedra que dá luz do sol@nno interior da estufa.@w"
+      "pt_BR": "Sol da primavera@nDá à estufa o sol da@nprimavera.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:325",
       "key": 325,
       "en": "The Summer Sun@nStone used for indoor sunlight@nin the Greenhouse.@w",
-      "pt_BR": "Sol do verão@nPedra que dá luz do sol@nno interior da estufa.@w"
+      "pt_BR": "Sol do verão@nDá à estufa o sol do verão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:326",
       "key": 326,
       "en": "The Fall Sun@nStone used for indoor sunlight@nin the Greenhouse.@w",
-      "pt_BR": "Sol do outono@nPedra que dá luz do sol@nno interior da estufa.@w"
+      "pt_BR": "Sol do outono@nDá à estufa o sol do outono.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:327",
       "key": 327,
       "en": "The Winter sun@nStone used for indoor sunlight@nin the Greenhouse.@w",
-      "pt_BR": "Sol do inverno@nPedra que dá luz do sol@nno interior da estufa.@w"
+      "pt_BR": "Sol do inverno@nDá à estufa o sol do inverno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:328",
       "key": 328,
       "en": "Weeds@nGrows from Spring to Fall.@nCan be pulled or cut.@w",
-      "pt_BR": "Ervas daninhas@nCresce da primavera ao outono.@nPode ser arrancada ou cortada.@w"
+      "pt_BR": "Ervas daninhas@nCrescem da primavera ao@noutono. Arranque ou corte.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:329",
       "key": 329,
       "en": "Weeds@nGrows from Spring to Fall.@nCan be pulled or cut.@w",
-      "pt_BR": "Ervas daninhas@nCresce da primavera ao outono.@nPode ser arrancada ou cortada.@w"
+      "pt_BR": "Ervas daninhas@nCrescem da primavera ao@noutono. Arranque ou corte.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:330",
       "key": 330,
       "en": "Stone@nUse a hammer on it to break@nit into Material Stone.@w",
-      "pt_BR": "Pedra@nUse o martelo para obter@nPedra de construção.@w"
+      "pt_BR": "Pedra@nQuebre com o martelo pra@nconseguir pedra de construção.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:331",
       "key": 331,
       "en": "Branch@nUse an axe on it to turn it@ninto Lumber.@w",
-      "pt_BR": "Galho@nUse o machado para obter@nMadeira.@w"
+      "pt_BR": "Galho@nCorte com o machado pra@nconseguir madeira.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:332",
       "key": 332,
       "en": "Lumber@nUsed to make buildings and@nfences.@w",
-      "pt_BR": "Madeira@nUsada para fazer construções@ne cercas.@w"
+      "pt_BR": "Madeira@nServe pra fazer cercas e@nconstruções.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:333",
       "key": 333,
       "en": "Material Stone@nUsed to make buildings and@nfences.@w",
-      "pt_BR": "Pedra de construção@nUsada para fazer construções@ne cercas.@w"
+      "pt_BR": "Pedra de construção@nServe pra fazer cercas e@nconstruções.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:334",
@@ -15972,7 +15972,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:335",
       "key": 335,
       "en": "Lithograph@nFound in mines.@nWhat does it do...?@w",
-      "pt_BR": "Litografia@nEncontrada nas minas.@nPara que serve...?@w"
+      "pt_BR": "Litografia@nEncontrada na mina.@nPra que será que serve?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:336",
@@ -15984,13 +15984,13 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:337",
       "key": 337,
       "en": "Pirate Treasure@nPirates' hidden treasure.@nFairly high in value.@w",
-      "pt_BR": "Tesouro pirata@nTesouro escondido de piratas.@nValor bem alto.@w"
+      "pt_BR": "Tesouro pirata@nTesouro escondido por piratas.@nVale um bom dinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:338",
       "key": 338,
       "en": "Fossil of Fish@nFish fossil from ancient days.@nFairly high in value.@w",
-      "pt_BR": "Fóssil de peixe@nFóssil de peixe antigo.@nValor bem alto.@w"
+      "pt_BR": "Fóssil de peixe@nPeixe de muito tempo atrás.@nVale um bom dinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:339",
@@ -16014,91 +16014,91 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:342",
       "key": 342,
       "en": "Fodder@nFeed for cows and sheep.@nPut in Feeder.@w",
-      "pt_BR": "Forragem@nComida para vacas e ovelhas.@nColoque no comedouro.@w"
+      "pt_BR": "Forragem@nPonha no comedouro das vacas e@novelhas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:343",
       "key": 343,
       "en": "Bird Feed@nPut in Feeders in the chicken@ncoop to feed chickens.@w",
-      "pt_BR": "Ração de aves@nColoque no comedouro do@ngalinheiro para as aves.@w"
+      "pt_BR": "Ração de aves@nPonha nos comedouros do@ngalinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:344",
       "key": 344,
       "en": "Bird Feed@nPut in Feeders in the chicken@ncoop to feed chickens.@w",
-      "pt_BR": "Ração de aves@nColoque no comedouro do@ngalinheiro para as aves.@w"
+      "pt_BR": "Ração de aves@nPonha nos comedouros do@ngalinheiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:345",
       "key": 345,
       "en": "Pet Food@nFood for dogs and horses. Put@nin Feeders.@w",
-      "pt_BR": "Ração para pets@nComida para cães e cavalos.@nColoque nos comedouros.@w"
+      "pt_BR": "Ração de cães e cavalos@nPonha nos comedouros.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:346",
       "key": 346,
       "en": "Pet Food@nFood for dogs and horses. Put@nin Feeders.@w",
-      "pt_BR": "Ração para pets@nComida para cães e cavalos.@nColoque nos comedouros.@w"
+      "pt_BR": "Ração de cães e cavalos@nPonha nos comedouros.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:347",
       "key": 347,
       "en": "10,000G ticket@nWorth 10,000G if sold.@w",
-      "pt_BR": "Vale de 10,000G@nVale 10,000G se vendido.@w"
+      "pt_BR": "Vale de 10.000G@nVenda pra receber 10.000G.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:348",
       "key": 348,
       "en": "1,000,000G ticket@nWorth 1,000,000G if sold.@w",
-      "pt_BR": "Vale de 1,000,000G@nVale 1,000,000G se vendido.@w"
+      "pt_BR": "Vale de 1.000.000G@nVenda pra receber 1.000.000G.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:349",
       "key": 349,
       "en": "Blue Feather@nGive it to your true love to@npropose to them.@w",
-      "pt_BR": "Pena azul@nDê ao seu grande amor para@npedir em casamento.@w"
+      "pt_BR": "Pena Azul@nEntregue à pessoa amada pra@npedir em casamento.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:350",
       "key": 350,
       "en": "Blue Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa azul@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha azul@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:351",
       "key": 351,
       "en": "Green Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa verde@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha verde@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:352",
       "key": 352,
       "en": "Red Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa vermelha@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha vermelha@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:353",
       "key": 353,
       "en": "Yellow Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa amarela@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha amarela@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:354",
       "key": 354,
       "en": "Orange Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa laranja@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha laranja@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:355",
       "key": 355,
       "en": "Purple Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa roxa@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha roxa@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:356",
       "key": 356,
       "en": "Indigo Wonderful@nEquip a tool with this to@nenhance the tool.@w",
-      "pt_BR": "Pedra maravilhosa índigo@nEquipe em uma ferramenta@npara melhorá-la.@w"
+      "pt_BR": "Maravilha índigo@nMelhora uma ferramenta quando@nequipada nela.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:357",
@@ -16110,7 +16110,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:358",
       "key": 358,
       "en": "Godhand@nLets you pick up items@nthat are far away.@w",
-      "pt_BR": "Mão divina@nPermite recolher objetos@nque estão longe.@w"
+      "pt_BR": "Mão divina@nPega itens fora do alcance.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:359",
@@ -16170,37 +16170,37 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:368",
       "key": 368,
       "en": "Friendship Pendant@nBoosts Friendship level.@nEffect: Small@w",
-      "pt_BR": "Pingente da amizade@nAumenta o nível de amizade.@nEfeito: pequeno.@w"
+      "pt_BR": "Pingente da amizade@nAjuda a ganhar amizade.@nEfeito: pequeno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:369",
       "key": 369,
       "en": "Friendship Pendant@nBoosts Friendship level.@nEffect: Medium@w",
-      "pt_BR": "Pingente da amizade@nAumenta o nível de amizade.@nEfeito: médio.@w"
+      "pt_BR": "Pingente da amizade@nAjuda a ganhar amizade.@nEfeito: médio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:370",
       "key": 370,
       "en": "Friendship Pendant@nBoosts Friendship level.@nEffect: Big@w",
-      "pt_BR": "Pingente da amizade@nAumenta o nível de amizade.@nEfeito: grande.@w"
+      "pt_BR": "Pingente da amizade@nAjuda a ganhar amizade.@nEfeito: grande.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:371",
       "key": 371,
       "en": "Turbo Shoes@nIncreases travel speed.@w",
-      "pt_BR": "Sapatos turbo@nAumenta a velocidade.@w"
+      "pt_BR": "Sapatos turbo@nVocê se move mais depressa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:372",
       "key": 372,
       "en": "Time Slowing Ring@nSlows down time.@w",
-      "pt_BR": "Anel de tempo lento@nRetarda a passagem do tempo.@w"
+      "pt_BR": "Anel do tempo lento@nFaz o tempo passar mais@ndevagar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:373",
       "key": 373,
       "en": "Time Quickening Ring@nSpeeds up time.@w",
-      "pt_BR": "Anel de tempo rápido@nAcelera a passagem do tempo.@w"
+      "pt_BR": "Anel do tempo rápido@nFaz o tempo passar mais@ndepressa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:374",
@@ -16242,19 +16242,19 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:380",
       "key": 380,
       "en": "Witch P. Pendant@nBoosts max Stamina & Fullness.@nEffect: Small@w",
-      "pt_BR": "Pingente da Princesa Bruxa@nEleva energia e saciedade máx.@nEfeito: pequeno.@w"
+      "pt_BR": "Pingente da Princesa Bruxa@nEleva Energia e Saciedade máx.@nEfeito: pequeno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:381",
       "key": 381,
       "en": "Witch P. Pendant@nBoosts max Stamina & Fullness.@nEffect: Medium@w",
-      "pt_BR": "Pingente da Princesa Bruxa@nEleva energia e saciedade máx.@nEfeito: médio.@w"
+      "pt_BR": "Pingente da Princesa Bruxa@nEleva Energia e Saciedade máx.@nEfeito: médio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:382",
       "key": 382,
       "en": "Witch P. Pendant@nBoosts max Stamina & Fullness.@nEffect: Big@w",
-      "pt_BR": "Pingente da Princesa Bruxa@nEleva energia e saciedade máx.@nEfeito: grande.@w"
+      "pt_BR": "Pingente da Princesa Bruxa@nEleva Energia e Saciedade máx.@nEfeito: grande.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:383",
@@ -16356,7 +16356,7 @@
       "id": "rom/mes/MessageDataUS.bin!92!text:1",
       "key": 1,
       "en": "Big Rucksack@nHolds even more items than@nthe Medium Rucksack.@w",
-      "pt_BR": "Mochila grande@nCabe ainda mais que@nna mochila média.@w"
+      "pt_BR": "Mochila grande@nCabe mais coisa do que na@nmochila média.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:2",
@@ -16368,7 +16368,7 @@
       "id": "rom/mes/MessageDataUS.bin!92!text:3",
       "key": 3,
       "en": "Beauty Box@nBox to store accessories.@n@w",
-      "pt_BR": "Caixa de acessórios@nCaixa para guardar acessórios.@n@w"
+      "pt_BR": "Caixa de acessórios@nPra guardar acessórios.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:4",
@@ -16380,13 +16380,13 @@
       "id": "rom/mes/MessageDataUS.bin!92!text:5",
       "key": 5,
       "en": "Cabinet@nPlace to store items.@w",
-      "pt_BR": "Armário@nLocal para guardar objetos.@w"
+      "pt_BR": "Armário@nPra guardar objetos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:6",
       "key": 6,
       "en": "Kitchen@nPlace where you can cook food.@n@w",
-      "pt_BR": "Cozinha@nOnde você pode cozinhar.@n@w"
+      "pt_BR": "Cozinha@nPrepare as receitas aqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:7",
@@ -16404,7 +16404,7 @@
       "id": "rom/mes/MessageDataUS.bin!92!text:9",
       "key": 9,
       "en": "Child's Bed@nBed for your child.@n@w",
-      "pt_BR": "Cama da criança@nCama para sua criança.@n@w"
+      "pt_BR": "Cama da criança@nÉ onde sua criança dorme.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!92!text:10",
