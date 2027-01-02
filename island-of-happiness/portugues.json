@@ -2778,7 +2778,7 @@
       "id": "rom/mes/MessageDataUS.bin!38!text:0",
       "key": 0,
       "en": "I love you, Lanna!<0x81>?@w@pOh, sorry... My name is@nLloyd. I'm a fan of Lanna's.@nA superfan, you might say...@w@pI've followed Lanna since@nher first single, and I'll@nfollow her till her last!@w@pI don't care what my family@nthinks of me! Lanna is my@nlife!@w",
-      "pt_BR": "Eu te amo, Lanna!<0x81>?@w@pAh, desculpe... Sou Lloyd. Fã@nda Lanna. Um superfã, pode-se@ndizer...@w@pAcompanho a Lanna desde o@nprimeiro sucesso e vou até o@núltimo!@w@pNão ligo para o que a família@npensa! Lanna é minha vida!@w"
+      "pt_BR": "Eu te amo, Lanna!<0x81>?@w@pAh, desculpa... Sou o Lloyd.@nSou fã da Lanna. Quer dizer,@nsuperfã...@w@pSigo a Lanna desde a primeira@nmúsica e vou seguir até a@núltima!@w@pNem ligo pro que minha família@nacha! A Lanna é a minha vida!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!38!text:1",
@@ -2790,7 +2790,7 @@
       "id": "rom/mes/MessageDataUS.bin!38!text:2",
       "key": 2,
       "en": "Lanna is my angel...@nMy precious, precious@nangel...@w",
-      "pt_BR": "Lanna é meu anjo... Meu anjo@nprecioso, tão precioso...@w"
+      "pt_BR": "A Lanna é meu anjo... Meu@nanjinho precioso...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!38!text:3",
@@ -2802,7 +2802,7 @@
       "id": "rom/mes/MessageDataUS.bin!38!text:4",
       "key": 4,
       "en": "I have lots of Lanna@ncollectibles at my parents'@nhouse. Visit! I can show you!@w",
-      "pt_BR": "Tenho uma coleção da Lanna na@ncasa dos meus pais. Visite!@nPosso mostrar!@w"
+      "pt_BR": "Coleciono coisas da Lanna. Tá@ntudo na casa dos meus pais.@nPassa lá que eu te mostro!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!38!text:5",
@@ -2814,7 +2814,7 @@
       "id": "rom/mes/MessageDataUS.bin!38!text:6",
       "key": 101,
       "en": "This is great! But it@nwould've been nicer if@nit was from Lanna...@w",
-      "pt_BR": "Que legal! Mas seria melhor se@nviesse da Lanna...@w"
+      "pt_BR": "Que legal! Mas, se tivesse@nvindo da Lanna, aí sim...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!38!text:7",
@@ -2826,7 +2826,7 @@
       "id": "rom/mes/MessageDataUS.bin!38!text:8",
       "key": 103,
       "en": "It's cute.@nBut Lanna is@neven cuter.@w",
-      "pt_BR": "É fofo. Mas a Lanna é ainda@nmais fofa.@w"
+      "pt_BR": "É fofo. Mas a Lanna é muito@nmais.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!38!text:9",
@@ -2838,13 +2838,13 @@
       "id": "rom/mes/MessageDataUS.bin!38!text:10",
       "key": 105,
       "en": "I'll give one of those to@nLanna some day.@n*sigh*@w",
-      "pt_BR": "Um dia vou dar uma dessas para@na Lanna. *Suspiro*@w"
+      "pt_BR": "Um dia vou dar uma dessas pra@nLanna... Ai, ai.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!39!text:0",
       "key": 0,
       "en": "Oh, you're a resident here?@nMy name is Daniel. Nice@nto meet you!@w@pThere are lots of people@non this island now. There@nused to be so few!@w@pYep, that settles it...@nI think I'll make this my@nhome for awhile.@w",
-      "pt_BR": "Ah, mora aqui? Sou Daniel.@nPrazer!@w@pAgora tem muita gente na ilha.@nAntes tinha tão pouca!@w@pPois é, resolvido... Acho que@nvou morar aqui por um tempo.@w"
+      "pt_BR": "Ah, você mora aqui? Sou o@nDaniel. Prazer!@w@pOlha quanta gente na ilha.@nAntes não tinha quase ninguém!@w@pPronto, decidi. Vou morar por@naqui um tempo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!39!text:1",
@@ -2856,19 +2856,19 @@
       "id": "rom/mes/MessageDataUS.bin!39!text:2",
       "key": 2,
       "en": "How do you like the island?@w@pI'm from a big city, so it's@na nice change for me. There's@nso much open space...@w",
-      "pt_BR": "O que acha da ilha?@w@pVim de uma cidade grande. É@numa mudança agradável. Tem@ntanto espaço...@w"
+      "pt_BR": "O que acha da ilha?@w@pVenho de cidade grande. Aqui é@noutra vida. Tem espaço pra@ntodo lado...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!39!text:3",
       "key": 3,
       "en": "I recall there was a guy who@nran a ranch on this island.@w@pBut I heard he left this@nisland to live the city life.@w",
-      "pt_BR": "Lembro que um homem cuidava de@numa fazenda nesta ilha.@w@pMas ouvi dizer que foi embora@npara morar na cidade.@w"
+      "pt_BR": "Lembro que tinha um sujeito@nque tocava uma fazenda aqui.@w@pPelo que ouvi, largou a ilha@npra morar na cidade.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!39!text:4",
       "key": 4,
       "en": "Fishing was the biggest@nindustry in this area once.@nThere were so many boats!@w",
-      "pt_BR": "A pesca já foi a maior@nindústria daqui. Eram tantos@nbarcos!@w"
+      "pt_BR": "Antigamente, era a pesca que@nsustentava a ilha. Tinha barco@npra todo lado!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!39!text:5",
@@ -2886,7 +2886,7 @@
       "id": "rom/mes/MessageDataUS.bin!39!text:7",
       "key": 102,
       "en": "Ah...this...@nIt's no good...@nI'll throw it away later.@w",
-      "pt_BR": "Ah... isso... Não presta...@nVou jogar fora depois.@w"
+      "pt_BR": "Ah... Isso não presta...@nDepois eu jogo fora.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!39!text:8",
@@ -2904,13 +2904,13 @@
       "id": "rom/mes/MessageDataUS.bin!39!text:10",
       "key": 105,
       "en": "Wow, you're going to@npropose the old-fashioned@nway? Good luck!@w",
-      "pt_BR": "Uau, vai pedir em casamento à@nmoda antiga? Boa sorte!@w"
+      "pt_BR": "Vai pedir em casamento à moda@nantiga? Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:0",
       "key": 0,
       "en": "Hi. I'm Logan.@w@pI heard a thrilling new road@nwas built on this island, so I@njust had to come check it out!@w@p......@nMy life is pretty boring,@nisn't it?@w@p*sigh* Oh well. In any case,@nI'm going to hang around and@nwatch this road in action!@w",
-      "pt_BR": "Oi. Sou Logan.@w@pSoube que fizeram uma nova@nestrada na ilha e tive de vir@nver!@w@p...... Minha vida é bem chata,@nnão é?@w@p*Suspiro* Bem, vou ficar por@naqui para ver essa estrada em@nação!@w"
+      "pt_BR": "Oi. Sou o Logan.@w@pSoube que fizeram uma estrada@nnova e incrível na ilha. Tive@nque vir ver!@w@p...Minha vida é bem parada,@nnão é?@w@pEnfim. Vou ficar aqui um tempo@npra ver o movimento nessa@nestrada!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:1",
@@ -2922,61 +2922,61 @@
       "id": "rom/mes/MessageDataUS.bin!40!text:2",
       "key": 2,
       "en": "I heard you were the one who@npaid to build the roads here.@nHow impressive!@w",
-      "pt_BR": "Ouvi dizer que você pagou@npelas estradas daqui.@nImpressionante!@w"
+      "pt_BR": "Soube que foi você quem pagou@npelas estradas daqui. Que@nfeito!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:3",
       "key": 3,
       "en": "Your devotion to the fine art@nof road construction should@nbe an inspiration to all.@w",
-      "pt_BR": "Sua dedicação à arte de@nconstruir estradas devia@ninspirar a todos.@w"
+      "pt_BR": "Sua dedicação à nobre arte de@nfazer estrada devia servir de@nexemplo pra todo mundo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:4",
       "key": 4,
       "en": "I'd love to build a road some@nday... But maybe that would@ntake the magic out of it...@w",
-      "pt_BR": "Queria construir uma estrada@num dia... Mas talvez perdesse@na magia...@w"
+      "pt_BR": "Um dia eu ainda faço uma@nestrada... Mas vai que perde a@ngraça?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:5",
       "key": 100,
       "en": "No thanks. It would only@ndistract me from this@nglorious road.@w",
-      "pt_BR": "Não, obrigado. Só me@ndistrairia desta estrada@nmagnífica.@w"
+      "pt_BR": "Não, obrigado. Não quero tirar@nos olhos dessa maravilha de@nestrada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:6",
       "key": 101,
       "en": "This is great! It's almost@nas exciting as a fresh@nnew road!@w",
-      "pt_BR": "Que demais! Quase tão@nemocionante quanto uma estrada@nnova!@w"
+      "pt_BR": "Que demais! Quase tão bom@nquanto estrear uma estrada!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:7",
       "key": 102,
       "en": "This gift is almost as@ndepressing as potholes.@w",
-      "pt_BR": "Este presente é quase tão@ndeprimente quanto um buraco na@nestrada.@w"
+      "pt_BR": "Esse presente me dá a mesma@ntristeza que um buraco na@npista.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:8",
       "key": 103,
       "en": "What a great face!@nHe's adorable!@w",
-      "pt_BR": "Que carinha linda! Ele é@nadorável!@w"
+      "pt_BR": "Olha só essa carinha! É uma@ngraça!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:9",
       "key": 104,
       "en": "Can you take it away?@nIt's blocking my view of@nthe road.@w",
-      "pt_BR": "Pode levar embora? Está@ntapando a vista da estrada.@w"
+      "pt_BR": "Pode tirar ele daqui? Não tô@nconseguindo ver a estrada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!40!text:10",
       "key": 105,
       "en": "A blue feather? I hope@nit paves the way to@nmarital bliss.@w",
-      "pt_BR": "Uma pena azul? Que ela@npavimente o caminho da@nfelicidade no casamento.@w"
+      "pt_BR": "Uma Pena Azul? Que ela abra@ncaminho pra um casamento@nfeliz!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:0",
       "key": 0,
       "en": "Howdy, I'm Jake.@nI came to the island after@nhearing a road was built.@w@pI'm a road worker, so I@nhad to come and see it@nfor myself.@w",
-      "pt_BR": "Olá, sou Jake. Vim à ilha@nquando soube que fizeram uma@nestrada.@w@pTrabalho com estradas, então@nprecisei vir ver com meus@nolhos.@w"
+      "pt_BR": "Opa, sou o Jake. Ouvi falar@nque abriram uma estrada na@nilha e vim ver.@w@pTrabalho abrindo estrada.@nQueria conferir de perto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:1",
@@ -2988,19 +2988,19 @@
       "id": "rom/mes/MessageDataUS.bin!41!text:2",
       "key": 2,
       "en": "I heard Gannon, who built@nthe road, is a carpenter.@nYou know, he is incredible.@w",
-      "pt_BR": "Soube que Gannon, quem fez a@nestrada, é carpinteiro. Ele é@nincrível.@w"
+      "pt_BR": "Quem fez a estrada foi o@nGannon, né? O homem é@ncarpinteiro! Que talento.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:3",
       "key": 3,
       "en": "I think the island road is@nterrific. There is no doubt@nabout it. I should know.@w",
-      "pt_BR": "A estrada da ilha é@nfantástica. Sem dúvida, e eu@nentendo disso.@w"
+      "pt_BR": "A estrada ficou boa demais. E@nolha que eu entendo do@nassunto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:4",
       "key": 4,
       "en": "The workmen on the island are@nall skilled. I'm impressed@nwhenever I watch them work.@w",
-      "pt_BR": "Os operários da ilha são@nhabilidosos. Impressionante@nver todos trabalhando.@w"
+      "pt_BR": "O pessoal das obras aqui leva@njeito. Dá gosto de ver.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:5",
@@ -3018,7 +3018,7 @@
       "id": "rom/mes/MessageDataUS.bin!41!text:7",
       "key": 102,
       "en": "I have no use@nfor this...@w",
-      "pt_BR": "Não tenho utilidade para@nisso...@w"
+      "pt_BR": "Não tenho como usar isso...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:8",
@@ -3030,19 +3030,19 @@
       "id": "rom/mes/MessageDataUS.bin!41!text:9",
       "key": 104,
       "en": "No offense, but it's making@nme uncomfortable.@w",
-      "pt_BR": "Sem ofensa, mas está me@ndeixando desconfortável.@w"
+      "pt_BR": "Sem ofensa, mas prefiro que@nele não chegue perto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!41!text:10",
       "key": 105,
       "en": "Getting married?@nThat's the road to happiness!@w",
-      "pt_BR": "Vai casar? É o caminho da@nfelicidade!@w"
+      "pt_BR": "Vai casar? Aí é que começa o@ncaminho da felicidade!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:0",
       "key": 0,
       "en": "Me? My name is Hiro.@nI'm the president of a famous@ncompany.@w@pI was so tired from work that@nI'm taking a break. My son is@nrunning the company for now.@w@pThis island is a great place@nfor a vacation. I can relax@nand forget about work for now!@w",
-      "pt_BR": "Eu? Sou Hiro. Presido uma@nempresa famosa.@w@pCansei do trabalho e tirei@numas férias. Meu filho cuida@nda empresa por ora.@w@pA ilha é ótima para férias.@nPosso descansar e esquecer o@ntrabalho!@w"
+      "pt_BR": "Eu? Sou o Hiro. Sou presidente@nde uma empresa famosa.@w@pO trabalho me cansou. Tirei@nférias e deixei meu filho no@ncomando.@w@pA ilha é perfeita pra férias.@nDá pra descansar e esquecer o@ntrabalho!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:1",
@@ -3054,19 +3054,19 @@
       "id": "rom/mes/MessageDataUS.bin!42!text:2",
       "key": 2,
       "en": "Ah, it's so relaxing on this@nisland! I should've taken a@nvacation here years ago!@w",
-      "pt_BR": "Ah, que paz nesta ilha! Devia@nter vindo de férias há anos!@w"
+      "pt_BR": "Que sossego! Devia ter vindo@npra cá de férias faz anos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:3",
       "key": 3,
       "en": "People in big cities seem@nso disconnected from each@nother.@w@pEveryone on this island just@nfeels more neighborly.@w",
-      "pt_BR": "Nas cidades grandes, as@npessoas parecem tão distantes.@w@pTodos nesta ilha parecem muito@nmais unidos.@w"
+      "pt_BR": "Na cidade grande, o pessoal@nmal sabe quem mora do lado.@w@pAqui na ilha, parece que todo@nmundo olha um pelo outro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:4",
       "key": 4,
       "en": "Somehow, you feel like an old@nfriend to me, @l. I'm@nglad we met.@w",
-      "pt_BR": "É como se fôssemos velhos@namigos, @l. Fico feliz@nem te conhecer.@w"
+      "pt_BR": "Parece que conheço você de@noutros tempos, @l. Que@nbom que a gente se encontrou.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:5",
@@ -3078,19 +3078,19 @@
       "id": "rom/mes/MessageDataUS.bin!42!text:6",
       "key": 101,
       "en": "How do you know what I like?@nThank you.@w",
-      "pt_BR": "Como sabe do que gosto?@nObrigado.@w"
+      "pt_BR": "Como é que acertou em cheio no@nmeu gosto? Obrigado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:7",
       "key": 102,
       "en": "That's a nice gesture, but I@njust don't like this very@nmuch.@w",
-      "pt_BR": "Que gentileza, mas não gosto@nmuito disso.@w"
+      "pt_BR": "Que gentileza. É que eu não@ngosto muito disso.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:8",
       "key": 103,
       "en": "He's adorable! He reminds@nme of a pet I used to have.@w",
-      "pt_BR": "É adorável! Lembra um bichinho@nque eu já tive.@w"
+      "pt_BR": "Que graça! Me lembra um@nbichinho que eu tinha.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!42!text:9",
@@ -3102,13 +3102,13 @@
       "id": "rom/mes/MessageDataUS.bin!42!text:10",
       "key": 105,
       "en": "A blue feather?@nThat's how I proposed@nto my wife!@w",
-      "pt_BR": "Uma pena azul? Foi assim que@npedi minha esposa em@ncasamento!@w"
+      "pt_BR": "Uma Pena Azul? Foi com uma@ndessas que pedi minha mulher@nem casamento!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!43!text:0",
       "key": 0,
       "en": "Are you a miner, too?@nMy name's Brent. Mining's@nhow I make my living.@w@pI heard I can get good food@nand a job here on the island,@nso here I am.@w@pYou can bet yer keister I'm@ngonna work hard!@w",
-      "pt_BR": "Também é minerador? Sou Brent.@nVivo da mineração.@w@pSoube que tem comida boa e@ntrabalho na ilha, então vim.@w@pPode apostar que vou trabalhar@nduro!@w"
+      "pt_BR": "Você também minera? Sou o@nBrent. É assim que ganho a@nvida.@w@pSoube que na ilha tem comida@nboa e serviço. Vim pra cá na@nhora.@w@pPode apostar que eu vou dar@nduro!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!43!text:1",
@@ -3126,13 +3126,13 @@
       "id": "rom/mes/MessageDataUS.bin!43!text:3",
       "key": 3,
       "en": "If you fall in a pitfall,@nyou'll lose lots of stamina.@nWatch your step.@w",
-      "pt_BR": "Se cair num buraco, vai perder@nmuita energia. Cuidado ao@nandar.@w"
+      "pt_BR": "Se cair num buraco, perde um@nbocado de energia. Olha onde@npisa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!43!text:4",
       "key": 4,
       "en": "If you're looking for material@nto improve furniture, you'll@nfind it past the 25th floor.@w",
-      "pt_BR": "Para melhorar os móveis, o@nmaterial está depois do andar@n25.@w"
+      "pt_BR": "Quer minério pra melhorar os@nmóveis? Procure depois do@nandar 25.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!43!text:5",
@@ -3162,7 +3162,7 @@
       "id": "rom/mes/MessageDataUS.bin!43!text:9",
       "key": 104,
       "en": "It's not too friendly... You@noughta train it.@w",
-      "pt_BR": "Não é muito amigável... Devia@ntreiná-lo.@w"
+      "pt_BR": "Ih, ele não é dos mais mansos.@nDevia ensinar uns truques.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!43!text:10",
@@ -3174,7 +3174,7 @@
       "id": "rom/mes/MessageDataUS.bin!44!text:0",
       "key": 0,
       "en": "Workin' hard? You're the@none I keep hearing about.@nThe boss told me about ya.@w@pMy name is Gail.@nI'm a miner, as you can see.@w@pThis is a great island,@nthe food's good, too.@nGlad to meet you.@w",
-      "pt_BR": "Trabalhando duro? É de você@nque tanto ouço falar. O chefe@nme contou.@w@pSou Gail. Minerador, como pode@nver.@w@pIlha ótima e comida boa.@nPrazer em conhecer você.@w"
+      "pt_BR": "Na lida? Ah, é de você que o@nchefe vive falando.@w@pSou o Gail. Mineiro, como dá@npra ver.@w@pA ilha é boa e a comida é@nmelhor ainda. Prazer!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!44!text:1",
@@ -3192,19 +3192,19 @@
       "id": "rom/mes/MessageDataUS.bin!44!text:3",
       "key": 3,
       "en": "You'll find coins by digging@nin the ground. They go right@ninto your bank account.@w",
-      "pt_BR": "Ao cavar, vai achar moedas.@nElas vão direto para a sua@nconta.@w"
+      "pt_BR": "Às vezes sai moeda quando você@ncava. O dinheiro vai direto@npra sua conta.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!44!text:4",
       "key": 4,
       "en": "You can find coins of four@ndifferent values when you're@ndigging in the mine.@w",
-      "pt_BR": "Há moedas de quatro valores@ndiferentes ao cavar na mina.@w"
+      "pt_BR": "Na mina, dá pra cavar moedas@nde quatro valores diferentes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!44!text:5",
       "key": 100,
       "en": "No, thanks.@nYou keep it, @l.@w",
-      "pt_BR": "Não, obrigado. Fique com isso,@n@l.@w"
+      "pt_BR": "Ah, pode ficar com ele,@n@l.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!44!text:6",
@@ -3222,13 +3222,13 @@
       "id": "rom/mes/MessageDataUS.bin!44!text:8",
       "key": 103,
       "en": "He looks obedient.@nMust be well-disciplined.@w",
-      "pt_BR": "Parece obediente. Deve ser bem@ntreinado.@w"
+      "pt_BR": "Tá quietinho. Deve ter sido@nbem treinado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!44!text:9",
       "key": 104,
       "en": "What an ugly face!@nKeep it away!@w",
-      "pt_BR": "Que cara feia! Leve embora!@w"
+      "pt_BR": "Que bicho feio! Tira ele@ndaqui!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!44!text:10",
@@ -3240,49 +3240,49 @@
       "id": "rom/mes/MessageDataUS.bin!45!text:0",
       "key": 0,
       "en": "I'm Nima. I love tea and@nmining. It's an odd@ncombination, I know.@w@pThis island has great tea and@ngreat mining, so it's like my@nown personal paradise!@w",
-      "pt_BR": "Sou Nima. Adoro chá e@nmineração. Combinação@nestranha, eu sei.@w@pA ilha tem ótimo chá e@nmineração. É o meu paraíso!@w"
+      "pt_BR": "Sou o Nima. Adoro chá e gosto@nde trabalhar na mina.@nCombinação estranha, eu sei.@w@pAqui tem chá gostoso e mina@nboa. Tô no paraíso!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:1",
       "key": 1,
       "en": "Came to say hi to me...?@nGreat!@w",
-      "pt_BR": "Veio me visitar...? Que legal!@w"
+      "pt_BR": "Veio só dar um oi? Que bom!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:2",
       "key": 2,
       "en": "There aren't any ores at all@non the 75th floor, you know.@nIt's pretty disappointing.@w",
-      "pt_BR": "Não tem nenhum minério no@nandar 75, sabia? É bem@ndecepcionante.@w"
+      "pt_BR": "No andar 75? Não tem minério@nnenhum. Que decepção, viu.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:3",
       "key": 3,
       "en": "Each floor has one buried@nstaircase that'll take you@ndown to the next floor.@w",
-      "pt_BR": "Cada andar tem uma escada@nenterrada para descer ao@npróximo.@w"
+      "pt_BR": "Todo andar tem uma escada@nenterrada que leva pro andar@nde baixo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:4",
       "key": 4,
       "en": "Junk ore is totally useless.@w",
-      "pt_BR": "Minério inútil não serve pra@nnada.@w"
+      "pt_BR": "Minério inútil? Não serve pra@ncoisa nenhuma.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:5",
       "key": 100,
       "en": "That's a nice thought, but I@nreally couldn't.@w",
-      "pt_BR": "Muito gentil, mas não posso@naceitar.@w"
+      "pt_BR": "É gentil da sua parte, mas@npode ficar com ele.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:6",
       "key": 101,
       "en": "It's just what I wanted.@nThat's amazing!@nThank you.@w",
-      "pt_BR": "É exatamente o que queria.@nIncrível! Obrigado.@w"
+      "pt_BR": "É o que eu mais queria! Como@nvocê acertou? Obrigado!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:7",
       "key": 102,
       "en": "Dang! Like I don't mine enough@nuseless junk already...@w",
-      "pt_BR": "Droga! Como se já não@nminerasse lixo inútil o@nbastante...@w"
+      "pt_BR": "Aff, já tiro tanta porcaria da@nmina... Ainda me dá mais?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:8",
@@ -3294,19 +3294,19 @@
       "id": "rom/mes/MessageDataUS.bin!45!text:9",
       "key": 104,
       "en": "Take him away!@w",
-      "pt_BR": "Leve embora!@w"
+      "pt_BR": "Tira ele daqui!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!45!text:10",
       "key": 105,
       "en": "A blue feather...@nHope it brings you happiness.@w",
-      "pt_BR": "Uma pena azul... Que traga@nfelicidade.@w"
+      "pt_BR": "Uma Pena Azul... Que traga@nfelicidade pra vocês dois.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:0",
       "key": 0,
       "en": "You're a rancher AND a miner?@nThat's amazing!@w@pSorry.@nI didn't introduce myself.@nMy name is Joshua.@w@pI'm a miner, obviously.@nIt's great to meet you!@w",
-      "pt_BR": "Cuida da fazenda E minera?@nIncrível!@w@pDesculpe. Não me apresentei.@nSou Joshua.@w@pSou minerador, é claro. Muito@nprazer!@w"
+      "pt_BR": "Você toca a fazenda E trabalha@nna mina? Aí sim!@w@pOpa, esqueci de dizer meu@nnome. Sou o Joshua.@w@pTrabalho na mina. Mas você já@ndevia ter percebido! Prazer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:1",
@@ -3318,7 +3318,7 @@
       "id": "rom/mes/MessageDataUS.bin!46!text:2",
       "key": 2,
       "en": "People say you@ncan find mythic stones@non the 100th floor.@w",
-      "pt_BR": "Dizem que no andar 100 tem@npedras míticas.@w"
+      "pt_BR": "Dizem que tem pedra mítica no@nandar 100.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:3",
@@ -3336,43 +3336,43 @@
       "id": "rom/mes/MessageDataUS.bin!46!text:5",
       "key": 100,
       "en": "Nah. That's awful@nkind, though.@w",
-      "pt_BR": "Não. Mas muito gentil.@w"
+      "pt_BR": "Ah, não. Mas valeu por@noferecer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:6",
       "key": 101,
       "en": "Thank you.@nI like this.@w",
-      "pt_BR": "Obrigado. Gosto disso.@w"
+      "pt_BR": "Puxa, gostei. Obrigado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:7",
       "key": 102,
       "en": "Can't say this is my favorite,@nbut thanks...@w",
-      "pt_BR": "Não é meu favorito, mas@nobrigado...@w"
+      "pt_BR": "Não é bem do meu gosto... Mas@nvaleu.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:8",
       "key": 103,
       "en": "Oh, yeah? He's your pet?@nGood fella.@w",
-      "pt_BR": "Ah, é? Seu bichinho? Bonzinho.@w"
+      "pt_BR": "É seu bichinho? Parece gente@nboa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:9",
       "key": 104,
       "en": "It's doesn't seem to like@nme much. Sorry.@w",
-      "pt_BR": "Não parece gostar muito de@nmim. Desculpe.@w"
+      "pt_BR": "Acho que ele não foi com a@nminha cara. Desculpe.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!46!text:10",
       "key": 105,
       "en": "Oh, yeah? A blue feather@nfor a marriage proposal?@nGood luck!@w",
-      "pt_BR": "Ah, é? Pena azul para pedir em@ncasamento? Boa sorte!@w"
+      "pt_BR": "Pena Azul? Então vai pedir em@ncasamento? Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:0",
       "key": 0,
       "en": "I love ores.@nI guess that's why I've always@nwanted to be a miner.@w@pThey say this mine is full of@nvaluable stuff, so Regis is@nhiring miners like crazy.@w@pBy the way, I'm Dominic.@nNice to meet you.@w",
-      "pt_BR": "Adoro minérios. Acho que por@nisso sempre quis ser@nminerador.@w@pDizem que a mina tem muita@ncoisa valiosa, então Regis@ncontrata gente aos montes.@w@pAliás, sou Dominic. Prazer.@w"
+      "pt_BR": "Adoro minério. Acho que foi@npor isso que eu quis ser@nmineiro.@w@pDizem que aqui tem minério que@nvale dinheiro. O Regis anda@ncontratando gente direto.@w@pAh, sou o Dominic. Prazer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:1",
@@ -3390,13 +3390,13 @@
       "id": "rom/mes/MessageDataUS.bin!47!text:3",
       "key": 3,
       "en": "Man, I hate junk ore.@nIt's just plain useless.@w",
-      "pt_BR": "Detesto minério inútil. Não@nserve para nada.@w"
+      "pt_BR": "Não suporto minério inútil. Só@nocupa espaço.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:4",
       "key": 4,
       "en": "The deeper you go,@nthe better the stuff@nyou'll find.@w",
-      "pt_BR": "Quanto mais fundo, melhores as@ncoisas que encontrará.@w"
+      "pt_BR": "Quanto mais fundo você descer,@nmelhor o que vai achar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:5",
@@ -3408,19 +3408,19 @@
       "id": "rom/mes/MessageDataUS.bin!47!text:6",
       "key": 101,
       "en": "Are you giving this to me?@nThat's very kind of you.@w",
-      "pt_BR": "Vai me dar isso? Que@ngentileza.@w"
+      "pt_BR": "É pra mim? Que gentileza.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:7",
       "key": 102,
       "en": "Umm... Thanks... I guess.@w",
-      "pt_BR": "Hum... Obrigado... Acho.@w"
+      "pt_BR": "Hm... Obrigado, eu acho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:8",
       "key": 103,
       "en": "I don't like usually like@nanimals, but this fella is@npretty cute.@w",
-      "pt_BR": "Não costumo gostar de animais,@nmas esse é bem fofo.@w"
+      "pt_BR": "Não sou de gostar de bicho,@nmas esse aí é uma graça.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!47!text:9",
@@ -3432,13 +3432,13 @@
       "id": "rom/mes/MessageDataUS.bin!47!text:10",
       "key": 105,
       "en": "Oh, yes, a blue feather.@nGood luck!@w",
-      "pt_BR": "Ah, sim, uma pena azul. Boa@nsorte!@w"
+      "pt_BR": "Ah, uma Pena Azul. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:0",
       "key": 0,
       "en": "I'm Rob. Mr. Regis hired me@nto do some mining around here.@w@pThis mine looks like a@ntough one. Hah! Nothin'@nlike a good challenge...@w",
-      "pt_BR": "Sou Rob. O Sr. Regis me@ncontratou para minerar por@naqui.@w@pEsta mina parece difícil. Ha!@nNada como um bom desafio...@w"
+      "pt_BR": "Sou o Rob. O seu Regis me@nchamou pra minerar por aqui.@w@pEssa mina parece puxada. Ha!@nGosto de um bom desafio...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:1",
@@ -3450,13 +3450,13 @@
       "id": "rom/mes/MessageDataUS.bin!48!text:2",
       "key": 2,
       "en": "They say you can find@npink diamonds on the@n150th floor.@w",
-      "pt_BR": "Dizem que tem diamantes rosas@nno andar 150.@w"
+      "pt_BR": "No andar 150, dizem que tem@ndiamante rosa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:3",
       "key": 3,
       "en": "If you're looking for material@nto improve furniture, you'll@nfind it on the 200th floor.@w",
-      "pt_BR": "Para melhorar os móveis, o@nmaterial está no andar 200.@w"
+      "pt_BR": "Se o que você quer é material@npra melhorar os móveis, vá até@no andar 200.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:4",
@@ -3468,19 +3468,19 @@
       "id": "rom/mes/MessageDataUS.bin!48!text:5",
       "key": 100,
       "en": "Nah. I don't need nothin'.@w",
-      "pt_BR": "Não. Não preciso de nada.@w"
+      "pt_BR": "Não, pode guardar. Não me@nfalta nada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:6",
       "key": 101,
       "en": "For me? I'll be danged.@nThanks!@w",
-      "pt_BR": "Pra mim? Ora essa. Valeu!@w"
+      "pt_BR": "É pra mim? Ora, quem diria.@nValeu!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:7",
       "key": 102,
       "en": "Not really my thing,@nbut thanks anyway.@w",
-      "pt_BR": "Não faz meu estilo, mas@nobrigado mesmo assim.@w"
+      "pt_BR": "Não é bem a minha praia, mas@nobrigado mesmo assim.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!48!text:8",
@@ -3498,13 +3498,13 @@
       "id": "rom/mes/MessageDataUS.bin!48!text:10",
       "key": 105,
       "en": "A blue feather? Good luck.@nI can't imagine getting@nhitched myself.@w",
-      "pt_BR": "Uma pena azul? Boa sorte. Não@nconsigo me imaginar casado.@w"
+      "pt_BR": "Uma Pena Azul? Boa sorte. Eu@nmesmo não me imagino casando.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:0",
       "key": 0,
       "en": "My name is James!@nMining is my life!@nPleased to meet you!@w",
-      "pt_BR": "Sou James! Mineração é minha@nvida! Muito prazer!@w"
+      "pt_BR": "Sou o James! Vivo pra cavar!@nMuito prazer!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:1",
@@ -3516,19 +3516,19 @@
       "id": "rom/mes/MessageDataUS.bin!49!text:2",
       "key": 2,
       "en": "The 175th floor is nothing but@njunk ore. So don't even@nbother mining there...@w",
-      "pt_BR": "O andar 175 só tem minério@ninútil. Nem perca tempo lá...@w"
+      "pt_BR": "No andar 175 só tem minério@ninútil. Nem vale perder tempo@ncavando lá.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:3",
       "key": 3,
       "en": "I hear you can find great@nstuff below the 250th@nfloor!@w",
-      "pt_BR": "Dizem que tem coisas ótimas@nabaixo do andar 250!@w"
+      "pt_BR": "Pelo que contaram, tem coisa@nboa depois do andar 250!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:4",
       "key": 4,
       "en": "I hear the Harvest Goddess@nappears on the 255th floor.@nI'd love to see her!@w",
-      "pt_BR": "Dizem que a Deusa da Colheita@naparece no andar 255. Queria@nvê-la!@w"
+      "pt_BR": "Dizem que a Deusa da Colheita@naparece no andar 255. Queria@ntanto ver ela!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:5",
@@ -3540,31 +3540,31 @@
       "id": "rom/mes/MessageDataUS.bin!49!text:6",
       "key": 101,
       "en": "Oh, it's my favorite!@nYou're the bestest!@w",
-      "pt_BR": "Ah, é meu favorito! Você é o@nmáximo!@w"
+      "pt_BR": "Ah, é do que eu mais gosto!@nVocê é demais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:7",
       "key": 102,
       "en": "Oh my goodness!@nThis is simply terrible!@w",
-      "pt_BR": "Minha nossa! É simplesmente@nterrível!@w"
+      "pt_BR": "Minha nossa! Que coisa@nhorrível!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:8",
       "key": 103,
       "en": "Oh, it's just the cutest@nwiddle thing in the whole@nwide world!@w",
-      "pt_BR": "Ah, é o bichinho mais fofo de@ntodo o mundo!@w"
+      "pt_BR": "Ai, é o bichinho mais fofo do@nmundo inteirinho!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:9",
       "key": 104,
       "en": "Oh, how frightful!@w",
-      "pt_BR": "Ah, que assustador!@w"
+      "pt_BR": "Ai, que medo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!49!text:10",
       "key": 105,
       "en": "Happy, happy!@nCongratulations!@w",
-      "pt_BR": "Felicidades, felicidades!@nParabéns!@w"
+      "pt_BR": "Eba! Que alegria! Parabéns!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!50!text:0",
