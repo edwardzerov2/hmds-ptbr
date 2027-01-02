@@ -5718,37 +5718,37 @@
       "id": "rom/mes/MessageDataUS.bin!80!text:0",
       "key": 0,
       "en": "Why hello!@w@pIs this Pierre's number?@nThis is the Gourmet@nfrom Mineral Town...@w",
-      "pt_BR": "Ora, olá!@w@pÉ o número de Pierre?@nÉ o Gourmet de Mineral Town...@w"
+      "pt_BR": "Ora, olá!@w@pÉ da casa do Pierre? Aqui é o@nGourmet de Mineral Town...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:1",
       "key": 1,
       "en": "Could you please bring Pierre@nto the phone? I'll wait.@w",
-      "pt_BR": "Pode chamar Pierre ao@ntelefone, por favor? Espero.@w"
+      "pt_BR": "Pode chamar o Pierre, por@nfavor? Eu espero.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:2",
       "key": 10,
       "en": "Okay, let's begin the wedding@nceremony now!@w",
-      "pt_BR": "Muito bem, vamos começar a@ncerimônia de casamento!@w"
+      "pt_BR": "Muito bem. Vamos dar início ao@ncasamento!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:3",
       "key": 11,
       "en": "@l, do you take the@nWitch Princess to be your wife@nand love her forever?@w",
-      "pt_BR": "@l, você aceita a@nPrincesa Bruxa como esposa@ne promete amá-la para sempre?@w"
+      "pt_BR": "@l, aceita a Princesa@nBruxa como esposa e promete@namá-la pra sempre?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:4",
       "key": 12,
       "en": "...W-Witch Princess, maybe@nI don't even need to ask you,@nbut...@w@pWill you take @l@nto be your husband, and@nlove him forever...?@w",
-      "pt_BR": "...P-Princesa Bruxa, talvez eu@nnem precise perguntar, mas...@w@pAceita @l como marido@ne promete amá-lo@npara sempre...?@w"
+      "pt_BR": "P-Princesa Bruxa... Acho que@nnem preciso perguntar, mas...@w@pAceita @l como marido@ne promete amá-lo pra sempre?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:5",
       "key": 13,
       "en": "I now pronounce @l@nand the Witch Princess@nman and wife.@w@pCongratulations to you both!@w",
-      "pt_BR": "Declaro @l e a@nPrincesa Bruxa marido@ne mulher.@w@pParabéns aos dois!@w"
+      "pt_BR": "Declaro @l e a@nPrincesa Bruxa marido e@nmulher.@w@pParabéns aos dois!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:6",
@@ -5766,13 +5766,13 @@
       "id": "rom/mes/MessageDataUS.bin!80!text:8",
       "key": 40,
       "en": "We're raising anchor!@nAll aboard!@w",
-      "pt_BR": "Vamos levantar âncora!@nTodos a bordo!@w"
+      "pt_BR": "Vamos içar a âncora! Todos a@nbordo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:9",
       "key": 41,
       "en": "Hello! Good timing.@nWe were just about to leave@nwithout you.@w@pNow I just need you to sign@nin on our passenger log.@w",
-      "pt_BR": "Olá! Chegou bem na hora.@nEstávamos prestes a partir@nsem você.@w@pSó preciso que assine o@nregistro de passageiros.@w"
+      "pt_BR": "Opa, chegou bem na hora! A@ngente já ia partir sem você.@w@pSó falta assinar aqui na lista@nde passageiros.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:10",
@@ -5784,31 +5784,31 @@
       "id": "rom/mes/MessageDataUS.bin!80!text:11",
       "key": 43,
       "en": "What's your birthday?@w",
-      "pt_BR": "Quando é seu aniversário?@w"
+      "pt_BR": "Que dia é o seu aniversário?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:12",
       "key": 44,
       "en": "Okay, you're all set.@nIt's gonna be some@nadventure, huh?@w@pLeaving the city behind to@nstart a new life on one of@nthe islands... How exciting!@w",
-      "pt_BR": "Pronto, tudo certo.@nVai ser uma aventura, né?@w@pDeixar a cidade e começar@nvida nova numa das ilhas...@nQue empolgante!@w"
+      "pt_BR": "Pronto, tudo em ordem. Vai ser@numa aventura e tanto, hein?@w@pDeixar a cidade pra recomeçar@nnuma das ilhas... Que coisa@nboa!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:13",
       "key": 45,
       "en": "Attention all hands!@nWe are now embarking!@w",
-      "pt_BR": "Atenção, tripulação!@nEstamos partindo!@w"
+      "pt_BR": "Atenção, tripulação! Vamos@npartir!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:14",
       "key": 46,
       "en": "What a storm! We're getting@ntossed around like a@nfeather in a typhoon!@w@pAll hands...er...@nhang on tight!@w",
-      "pt_BR": "Que tempestade! Estamos sendo@njogados de um lado para outro@ncomo uma pena num tufão!@w@pTodos... ah...@nSegurem firme!@w"
+      "pt_BR": "Que tempestade! O barco tá@nsacudindo feito pena num@ntufão!@w@pTodo mundo... Ãh... Se segura!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:15",
       "key": 47,
       "en": "And get those lifeboats ready!@nI've got a bad feeling@nabout this...@w",
-      "pt_BR": "Preparem os botes salva-vidas!@nTenho um mau pressentimento...@w"
+      "pt_BR": "Deixem os botes salva-vidas@nprontos! Tô com um mau@npressentimento...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!80!text:16",
@@ -6438,7 +6438,7 @@
       "id": "rom/mes/MessageDataUS.bin!84!text:0",
       "key": 0,
       "en": "Select@nSave or Load.",
-      "pt_BR": "Selecione@nSalvar ou Carregar."
+      "pt_BR": "Escolha Salvar ou Carregar."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!84!text:1",
@@ -6462,7 +6462,7 @@
       "id": "rom/mes/MessageDataUS.bin!84!text:4",
       "key": 10,
       "en": "Do you want to overwrite@nthis save data?@s",
-      "pt_BR": "Deseja sobrescrever@nos dados salvos?@s"
+      "pt_BR": "Substituir este jogo salvo?@s"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!84!text:5",
@@ -6492,7 +6492,7 @@
       "id": "rom/mes/MessageDataUS.bin!84!text:9",
       "key": 15,
       "en": "Couldn't save data.@nTurn power OFF and@nreinsert Game Card.",
-      "pt_BR": "Não foi possível salvar.@nDesligue e reinsira@no cartucho do jogo."
+      "pt_BR": "Não deu pra salvar.@nDesligue o console e recoloque@no cartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!84!text:10",
@@ -6522,19 +6522,19 @@
       "id": "rom/mes/MessageDataUS.bin!84!text:14",
       "key": 24,
       "en": "Couldn't read data.@nTurn power OFF and@nreinsert Game Card.",
-      "pt_BR": "Não foi possível ler os dados.@nDesligue e reinsira@no cartucho do jogo."
+      "pt_BR": "Não deu pra ler o jogo salvo.@nDesligue o console e recoloque@no cartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!84!text:15",
       "key": 25,
       "en": "Which file will you use?",
-      "pt_BR": "Qual arquivo deseja usar?"
+      "pt_BR": "Qual arquivo quer usar?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!84!text:16",
       "key": 26,
       "en": "This data will be overwritten@nwhen you save the game.@nStill use this file?@s",
-      "pt_BR": "Os dados serão sobrescritos@nao salvar o jogo.@nUsar este arquivo?@s"
+      "pt_BR": "Ao salvar, este arquivo será@nsubstituído. Usar mesmo assim?@s"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:0",
@@ -6564,13 +6564,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:4",
       "key": 12,
       "en": "Wait a little longer.",
-      "pt_BR": "Espere mais um pouco."
+      "pt_BR": "Só mais um pouquinho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:5",
       "key": 13,
       "en": "Start making.",
-      "pt_BR": "Começar a fazer."
+      "pt_BR": "Começar."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:6",
@@ -6588,7 +6588,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:8",
       "key": 30,
       "en": "I brought something.",
-      "pt_BR": "Trouxe algo."
+      "pt_BR": "Trouxe uma coisa."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:9",
@@ -6600,7 +6600,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:10",
       "key": 40,
       "en": "Ask to H. Goddess Festival?",
-      "pt_BR": "Convidar ao festival da Deusa?"
+      "pt_BR": "Convidar pro festival da@nDeusa?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:11",
@@ -6612,7 +6612,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:12",
       "key": 42,
       "en": "Ask to make a snowman?",
-      "pt_BR": "Convidar para fazer um boneco?"
+      "pt_BR": "Convidar pro boneco de neve?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:13",
@@ -6630,13 +6630,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:15",
       "key": 50,
       "en": "Have item for stew.",
-      "pt_BR": "Tenho algo para o cozido."
+      "pt_BR": "Trouxe algo pro ensopado."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:16",
       "key": 51,
       "en": "Don't have item for stew.",
-      "pt_BR": "Não tenho nada para o cozido."
+      "pt_BR": "Não trouxe nada pro ensopado."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:17",
@@ -6690,13 +6690,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:25",
       "key": 72,
       "en": "Need the instruction first.",
-      "pt_BR": "Preciso de instruções antes."
+      "pt_BR": "Quero ouvir as regras."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:26",
       "key": 73,
       "en": "Need the instruction again.",
-      "pt_BR": "Quero ouvir as instruções."
+      "pt_BR": "Repete as regras?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:27",
@@ -6798,7 +6798,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:43",
       "key": 119,
       "en": "Equipped Item Slot",
-      "pt_BR": "Espaço de item equipado"
+      "pt_BR": "Espaço de equipamento"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:44",
@@ -6810,7 +6810,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:45",
       "key": 1001,
       "en": "Well, good luck!",
-      "pt_BR": "Bem, boa sorte!"
+      "pt_BR": "Então boa sorte!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:46",
@@ -6834,7 +6834,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:49",
       "key": 1013,
       "en": "Elliot, it's important to@nwork quickly so you can...",
-      "pt_BR": "Elliot, é importante trabalhar@nrápido para poder..."
+      "pt_BR": "Elliot, é bom fazer rápido@npra..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:50",
@@ -6846,19 +6846,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:51",
       "key": 1015,
       "en": "Go do something more fun.",
-      "pt_BR": "Ir fazer algo mais divertido."
+      "pt_BR": "Sobrar tempo pra se divertir."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:52",
       "key": 1016,
       "en": "Natalie, it's important to be@ncareful and avoid mistakes,@nbecause...",
-      "pt_BR": "Natalie, é importante ter@ncuidado e evitar erros,@nporque..."
+      "pt_BR": "Natalie, é bom fazer com@ncuidado, porque..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:53",
       "key": 1017,
       "en": "Mistakes are embarrassing.",
-      "pt_BR": "Erros são constrangedores."
+      "pt_BR": "Errar dá vergonha."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:54",
@@ -6876,7 +6876,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:56",
       "key": 1021,
       "en": "Have things to do...",
-      "pt_BR": "Tenho coisas para fazer..."
+      "pt_BR": "Tenho coisa pra fazer..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:57",
@@ -6900,25 +6900,25 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:60",
       "key": 1031,
       "en": "You seem lost in thought...",
-      "pt_BR": "Parece estar distraído..."
+      "pt_BR": "Tá pensando em quê...?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:61",
       "key": 1040,
       "en": "I'd love to try it!",
-      "pt_BR": "Adoraria experimentar!"
+      "pt_BR": "Quero provar!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:62",
       "key": 1041,
       "en": "Smells funky. No thanks.",
-      "pt_BR": "Cheiro estranho. Obrigado."
+      "pt_BR": "Que cheiro esquisito.@nDispenso."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:63",
       "key": 1042,
       "en": "Wow. This is really terrible.@nWhat should I do?",
-      "pt_BR": "Nossa. Isso está horrível.@nO que fazer?"
+      "pt_BR": "Nossa, isso tá horrível. O que@neu faço?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:64",
@@ -6942,7 +6942,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:67",
       "key": 1051,
       "en": "Why do you like Winter?",
-      "pt_BR": "Por que gosta do inverno?"
+      "pt_BR": "O que você gosta no inverno?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:68",
@@ -6966,7 +6966,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:71",
       "key": 1101,
       "en": "Nah, not so much.",
-      "pt_BR": "Não muito."
+      "pt_BR": "Ah, nem tanto."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:72",
@@ -7008,13 +7008,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:78",
       "key": 1130,
       "en": "Pick the one I would like.",
-      "pt_BR": "Escolha o que eu gostaria."
+      "pt_BR": "Escolhe o que você acha que eu@nvou gostar."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:79",
       "key": 1131,
       "en": "Pick the one Julia picked.",
-      "pt_BR": "Escolha o que Julia escolheu."
+      "pt_BR": "Escolhe o que a Julia pegou."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:80",
@@ -7038,7 +7038,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:83",
       "key": 1142,
       "en": "You should obey Mirabelle.",
-      "pt_BR": "Deve obedecer à Mirabelle."
+      "pt_BR": "Faça o que a Mirabelle pediu."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:84",
@@ -7050,25 +7050,25 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:85",
       "key": 1151,
       "en": "I'm busy today...",
-      "pt_BR": "Estou ocupado hoje..."
+      "pt_BR": "Hoje não dá..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:86",
       "key": 1152,
       "en": "Write your friends a letter.",
-      "pt_BR": "Escreva aos seus amigos."
+      "pt_BR": "Mande uma carta pros amigos."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:87",
       "key": 1153,
       "en": "Want to go get some cake?",
-      "pt_BR": "Quer ir comer um bolo?"
+      "pt_BR": "Quer ir comer bolo?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:88",
       "key": 1160,
       "en": "Your hair's longer?",
-      "pt_BR": "Seu cabelo está mais longo?"
+      "pt_BR": "Seu cabelo cresceu?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:89",
@@ -7086,7 +7086,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:91",
       "key": 1200,
       "en": "...It's a little foolish.",
-      "pt_BR": "...É meio bobagem."
+      "pt_BR": "...É meio bobo."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:92",
@@ -7104,19 +7104,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:94",
       "key": 1211,
       "en": "I'm busier than I look.",
-      "pt_BR": "Trabalho mais do que parece."
+      "pt_BR": "Eu tenho mais coisa pra fazer@ndo que parece."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:95",
       "key": 1212,
       "en": "B...better practice more.",
-      "pt_BR": "M...melhor praticar mais."
+      "pt_BR": "M-Melhor treinar mais."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:96",
       "key": 1213,
       "en": "Did you know you're tone-deaf?",
-      "pt_BR": "Sabia que você é desafinado?"
+      "pt_BR": "Já te disseram que você@ndesafina?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:97",
@@ -7140,7 +7140,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:100",
       "key": 1231,
       "en": "I don't want any hassle.",
-      "pt_BR": "Não quero problemas."
+      "pt_BR": "Não quero dor de cabeça."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:101",
@@ -7158,7 +7158,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:103",
       "key": 1240,
       "en": "Hmm, that's great!",
-      "pt_BR": "Hmm, que ótimo!"
+      "pt_BR": "Hm, que ótimo!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:104",
@@ -7188,7 +7188,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:108",
       "key": 1301,
       "en": "Why not appreciate it here?",
-      "pt_BR": "Por que não apreciar daqui?"
+      "pt_BR": "Por que não olhar daqui?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:109",
@@ -7206,7 +7206,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:111",
       "key": 1320,
       "en": "I wanted to hang out...",
-      "pt_BR": "Queria passar um tempo junto."
+      "pt_BR": "Queria ficar um pouco com@nvocê..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:112",
@@ -7224,7 +7224,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:114",
       "key": 1323,
       "en": "Oops! I've got things to do.",
-      "pt_BR": "Opa! Tenho o que fazer."
+      "pt_BR": "Ih! Ainda tenho coisa pra@nfazer."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:115",
@@ -7236,7 +7236,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:116",
       "key": 1331,
       "en": "Sorry. I'm busy today.",
-      "pt_BR": "Desculpe. Estou ocupado hoje."
+      "pt_BR": "Foi mal, hoje não dá."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:117",
@@ -7248,7 +7248,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:118",
       "key": 1341,
       "en": "...I was just passing by.",
-      "pt_BR": "...Só estava de passagem."
+      "pt_BR": "...Só tava passando."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:119",
@@ -7272,13 +7272,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:122",
       "key": 1351,
       "en": "That was really insulting.",
-      "pt_BR": "Foi mesmo um insulto."
+      "pt_BR": "Isso foi bem ofensivo."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:123",
       "key": 1352,
       "en": "You are pretty depressing...",
-      "pt_BR": "Você é meio deprimente..."
+      "pt_BR": "Você dá uma desanimada na@ngente..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:124",
@@ -7302,7 +7302,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:127",
       "key": 1402,
       "en": "She's a fashion fiasco!",
-      "pt_BR": "Ela é um desastre na moda!"
+      "pt_BR": "Ela não sabe se vestir!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:128",
@@ -7320,7 +7320,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:130",
       "key": 1405,
       "en": "Her arms do seem a bit scrawny",
-      "pt_BR": "Os braços dela são fininhos."
+      "pt_BR": "Ela tem o braço meio fino."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:131",
@@ -7332,7 +7332,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:132",
       "key": 1407,
       "en": "She rubs me the wrong way...",
-      "pt_BR": "Ela me deixa irritado..."
+      "pt_BR": "Ela me tira do sério..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:133",
@@ -7344,7 +7344,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:134",
       "key": 1411,
       "en": "Ugh, my chronic stomachache...",
-      "pt_BR": "Ugh, minha dor de barriga..."
+      "pt_BR": "Ai, essa dor de barriga de@nnovo..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:135",
@@ -7398,19 +7398,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:143",
       "key": 1421,
       "en": "I did need a little courage...",
-      "pt_BR": "Eu precisava de coragem..."
+      "pt_BR": "Precisei criar coragem..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:144",
       "key": 1422,
       "en": "You are a little mysterious.",
-      "pt_BR": "Você é um pouco misterioso."
+      "pt_BR": "Você tem um ar de mistério."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:145",
       "key": 1423,
       "en": "You're fun to be around.",
-      "pt_BR": "É divertido estar com você."
+      "pt_BR": "Gosto de ficar com você."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:146",
@@ -7434,7 +7434,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:149",
       "key": 1427,
       "en": "I don't really \"get\" you...",
-      "pt_BR": "Não entendo muito bem você..."
+      "pt_BR": "Não sei bem o que pensar de@nvocê..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:150",
@@ -7458,13 +7458,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:153",
       "key": 1440,
       "en": "I want to go home!",
-      "pt_BR": "Quero ir para casa!"
+      "pt_BR": "Quero ir pra casa!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:154",
       "key": 1441,
       "en": "Make it sunny with your magic!",
-      "pt_BR": "Use sua magia para fazer sol!"
+      "pt_BR": "Faz sair o sol com sua magia!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:155",
@@ -7476,13 +7476,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:156",
       "key": 1450,
       "en": "You look busy, so I'm leaving.",
-      "pt_BR": "Parece ocupado. Vou embora."
+      "pt_BR": "Você tem coisa pra fazer. Vou@nindo."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:157",
       "key": 1451,
       "en": "If it's within my limit.",
-      "pt_BR": "Se estiver ao meu alcance."
+      "pt_BR": "Se eu puder, sim."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:158",
@@ -7494,7 +7494,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:159",
       "key": 1501,
       "en": "I'm a bit busy...",
-      "pt_BR": "Estou meio ocupado..."
+      "pt_BR": "Agora não dá..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:160",
@@ -7506,7 +7506,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:161",
       "key": 1511,
       "en": "Sure, I've still got chores.",
-      "pt_BR": "Claro, ainda tenho tarefas."
+      "pt_BR": "Claro, ainda tenho serviço."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:162",
@@ -7518,13 +7518,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:163",
       "key": 1521,
       "en": "I've got chores.",
-      "pt_BR": "Tenho tarefas."
+      "pt_BR": "Tenho serviço."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:164",
       "key": 1530,
       "en": "Happy crops.",
-      "pt_BR": "Plantações felizes."
+      "pt_BR": "Plantas bem cuidadas."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:165",
@@ -7554,7 +7554,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:169",
       "key": 1542,
       "en": "Days off...? No such thing!",
-      "pt_BR": "Folga...? Nem pensar!"
+      "pt_BR": "Folga? Que folga?!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:170",
@@ -7578,7 +7578,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:173",
       "key": 1601,
       "en": "Okay, then. Good luck!",
-      "pt_BR": "Certo, então. Boa sorte!"
+      "pt_BR": "Então tá. Boa sorte!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:174",
@@ -7590,19 +7590,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:175",
       "key": 1611,
       "en": "Actually, Elliot said...",
-      "pt_BR": "Na verdade, Elliot disse..."
+      "pt_BR": "É que o Elliot disse..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:176",
       "key": 1620,
       "en": "So THAT'S why you're so short.",
-      "pt_BR": "ENTÃO é por isso que é baixo."
+      "pt_BR": "Ah, então é por isso que você@nnão cresceu."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:177",
       "key": 1621,
       "en": "Actually, you should drink it.",
-      "pt_BR": "Na verdade, deve beber isso."
+      "pt_BR": "Eu acho que você devia beber."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:178",
@@ -7620,7 +7620,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:180",
       "key": 1630,
       "en": "You should both butt out.",
-      "pt_BR": "Vocês dois, não se metam."
+      "pt_BR": "Vocês dois, não se metam@nnisso."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:181",
@@ -7650,7 +7650,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:185",
       "key": 1641,
       "en": "Sorry. I'm busy today.",
-      "pt_BR": "Desculpe. Estou ocupado hoje."
+      "pt_BR": "Foi mal, hoje não dá."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:186",
@@ -7680,7 +7680,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:190",
       "key": 1650,
       "en": "Maybe Taro is right...",
-      "pt_BR": "Talvez Taro tenha razão..."
+      "pt_BR": "Talvez o Taro tenha razão..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:191",
@@ -7692,13 +7692,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:192",
       "key": 1700,
       "en": "I don't get your attitude...",
-      "pt_BR": "Não entendo sua atitude..."
+      "pt_BR": "Não entendo esse seu jeito..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:193",
       "key": 1701,
       "en": "I'll look for it with you.",
-      "pt_BR": "Vou ajudar você a procurar."
+      "pt_BR": "Eu procuro com você."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:194",
@@ -7710,19 +7710,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:195",
       "key": 1711,
       "en": "Well, you could smile more.",
-      "pt_BR": "Bem, poderia sorrir mais."
+      "pt_BR": "Podia sorrir mais."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:196",
       "key": 1712,
       "en": "But people won't like you.",
-      "pt_BR": "Mas ninguém vai gostar de você"
+      "pt_BR": "Mas vão acabar antipatizando@ncom você."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:197",
       "key": 1713,
       "en": "But I'd like to see you smile!",
-      "pt_BR": "Mas eu quero ver você sorrir!"
+      "pt_BR": "Mas eu queria ver seu sorriso!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:198",
@@ -7746,7 +7746,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:201",
       "key": 1731,
       "en": "I'm scared! Take them away!",
-      "pt_BR": "Tenho medo! Tire eles daqui!"
+      "pt_BR": "Que medo! Tira eles daqui!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:202",
@@ -7764,13 +7764,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:204",
       "key": 1750,
       "en": "Maybe YOU should try fish!",
-      "pt_BR": "Talvez VOCÊ deva provar peixe!"
+      "pt_BR": "Talvez VOCÊ devesse provar o@npeixe!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:205",
       "key": 1751,
       "en": "Yeah! Eat them, Vaughn!",
-      "pt_BR": "Sim! Coma, Vaughn!"
+      "pt_BR": "Isso! Prova, Vaughn!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:206",
@@ -7806,19 +7806,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:211",
       "key": 1813,
       "en": "Yeah! I believe in you!",
-      "pt_BR": "Sim! Eu acredito em você!"
+      "pt_BR": "Eu acredito em você, sim!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:212",
       "key": 1820,
       "en": "You should be more careful.",
-      "pt_BR": "Deveria ter mais cuidado."
+      "pt_BR": "Tome mais cuidado."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:213",
       "key": 1821,
       "en": "Well, I'm glad you're okay.",
-      "pt_BR": "Bem, que bom que está bem."
+      "pt_BR": "Que bom que você tá bem."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:214",
@@ -7836,13 +7836,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:216",
       "key": 1840,
       "en": "You're better than that.",
-      "pt_BR": "Você é melhor do que isso."
+      "pt_BR": "Você é capaz de coisa melhor."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:217",
       "key": 1841,
       "en": "Just forget about it.",
-      "pt_BR": "Esqueça isso."
+      "pt_BR": "Deixa pra lá."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:218",
@@ -7860,13 +7860,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:220",
       "key": 1852,
       "en": "Actually, I don't like fish.",
-      "pt_BR": "Não gosto de peixe, na verdade"
+      "pt_BR": "Pra falar a verdade, não gosto@nde peixe."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:221",
       "key": 1900,
       "en": "I'll help Pierre.",
-      "pt_BR": "Vou ajudar Pierre."
+      "pt_BR": "Vou ajudar o Pierre."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:222",
@@ -7878,7 +7878,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:223",
       "key": 1910,
       "en": "That's impressive!",
-      "pt_BR": "Isso é impressionante!"
+      "pt_BR": "Que feito!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:224",
@@ -7890,13 +7890,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:225",
       "key": 1920,
       "en": "Stop Lanna",
-      "pt_BR": "Parar Lanna"
+      "pt_BR": "Segurar a Lanna"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:226",
       "key": 1921,
       "en": "Help Lanna",
-      "pt_BR": "Ajudar Lanna"
+      "pt_BR": "Ajudar a Lanna"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:227",
@@ -7932,13 +7932,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:232",
       "key": 1951,
       "en": "I'm too tired. Bye.",
-      "pt_BR": "Estou cansado. Tchau."
+      "pt_BR": "Tô sem energia. Até mais."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:233",
       "key": 1952,
       "en": "Which ingredient@nshould I choose?",
-      "pt_BR": "Qual ingrediente devo@nescolher?"
+      "pt_BR": "Qual ingrediente eu escolho?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:234",
@@ -7974,19 +7974,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:239",
       "key": 2010,
       "en": "Yeah. That was interesting!",
-      "pt_BR": "Sim. Foi interessante!"
+      "pt_BR": "Sim, achei interessante!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:240",
       "key": 2011,
       "en": "It was too hard to understand.",
-      "pt_BR": "Foi difícil demais entender."
+      "pt_BR": "Não consegui entender direito."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:241",
       "key": 2020,
       "en": "I could make us some rice.",
-      "pt_BR": "Posso fazer arroz para nós."
+      "pt_BR": "Posso fazer arroz pra gente."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:242",
@@ -7998,13 +7998,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:243",
       "key": 2030,
       "en": "Maybe he just got lucky...",
-      "pt_BR": "Talvez ele só teve sorte..."
+      "pt_BR": "Vai ver foi só sorte..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:244",
       "key": 2031,
       "en": "Can't always be the strongest.",
-      "pt_BR": "Nem sempre dá pra ser o forte."
+      "pt_BR": "Ninguém é o mais forte sempre."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:245",
@@ -8028,7 +8028,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:248",
       "key": 2051,
       "en": "I don't need your help.",
-      "pt_BR": "Não preciso de sua ajuda."
+      "pt_BR": "Não preciso de ajuda."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:249",
@@ -8040,7 +8040,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:250",
       "key": 2101,
       "en": "Sorry. I'm busy.",
-      "pt_BR": "Desculpe. Estou ocupado."
+      "pt_BR": "Foi mal, ainda tenho serviço."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:251",
@@ -8070,7 +8070,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:255",
       "key": 2114,
       "en": "Push moderately.",
-      "pt_BR": "Empurrar moderadamente."
+      "pt_BR": "Empurrar sem muita força."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:256",
@@ -8100,7 +8100,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:260",
       "key": 2131,
       "en": "I'm a bit busy...",
-      "pt_BR": "Estou meio ocupado..."
+      "pt_BR": "Agora não dá..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:261",
@@ -8118,7 +8118,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:263",
       "key": 2142,
       "en": "Please do!",
-      "pt_BR": "Por favor!"
+      "pt_BR": "Pode, sim!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:264",
@@ -8130,13 +8130,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:265",
       "key": 2150,
       "en": "What do you have in mind?",
-      "pt_BR": "O que tem em mente?"
+      "pt_BR": "O que você tá pensando?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:266",
       "key": 2151,
       "en": "I've got work to do still...",
-      "pt_BR": "Ainda tenho o que fazer..."
+      "pt_BR": "Ainda tenho serviço..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:267",
@@ -8166,7 +8166,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:271",
       "key": 2164,
       "en": "Our anniversary.",
-      "pt_BR": "Aniversário de casamento."
+      "pt_BR": "Nosso aniversário de@ncasamento."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:272",
@@ -8334,19 +8334,19 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:299",
       "key": 2201,
       "en": "I still have work to do...",
-      "pt_BR": "Ainda tenho trabalho..."
+      "pt_BR": "Ainda tenho serviço..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:300",
       "key": 2202,
       "en": "Let's go to the forest.",
-      "pt_BR": "Vamos à floresta."
+      "pt_BR": "Bora pra floresta."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:301",
       "key": 2203,
       "en": "Let's go to the sea.",
-      "pt_BR": "Vamos ao mar."
+      "pt_BR": "Bora pra praia."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:302",
@@ -8358,7 +8358,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:303",
       "key": 2205,
       "en": "I haven't finished my work... ",
-      "pt_BR": "Ainda não acabei o trabalho..."
+      "pt_BR": "Ainda não terminei o@nserviço..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:304",
@@ -8382,7 +8382,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:307",
       "key": 4000,
       "en": "Please teach me.",
-      "pt_BR": "Por favor, me ensine."
+      "pt_BR": "Quero aprender."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:308",
@@ -8394,13 +8394,13 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:309",
       "key": 4002,
       "en": "I changed my mind. Teach me.",
-      "pt_BR": "Mudei de ideia. Me ensine."
+      "pt_BR": "Mudei de ideia. Quero@naprender."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:310",
       "key": 4003,
       "en": "I'm sure. Skip the tutorial.",
-      "pt_BR": "Tenho certeza. Pule o tutorial"
+      "pt_BR": "Tenho certeza. Pular tutorial."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!86!text:0",
