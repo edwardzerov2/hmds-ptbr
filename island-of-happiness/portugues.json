@@ -906,7 +906,7 @@
       "id": "rom/mes/MessageDataUS.bin!15!text:0",
       "key": 0,
       "en": "......Who are you?@w@pDada's friend...?@n...I'm Emma.@w",
-      "pt_BR": "......Quem é você?@w@pAmigo do papai...? ...Sou@nEmma.@w"
+      "pt_BR": "...Quem é você?@w@pVocê conhece o papai...? Eu@nsou a Emma...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!15!text:1",
@@ -918,13 +918,13 @@
       "id": "rom/mes/MessageDataUS.bin!15!text:2",
       "key": 2,
       "en": "...Dada's friend, but@nI don't like you.@w",
-      "pt_BR": "...Amigo do papai, mas não@ngosto de você.@w"
+      "pt_BR": "Você conhece o papai... Mas eu@nnão gosto de você.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!15!text:3",
       "key": 3,
       "en": "......@nLiar, liar!@w",
-      "pt_BR": "......Mentiroso! Mentiroso!@w"
+      "pt_BR": "...É mentira! É mentira!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!15!text:4",
@@ -960,7 +960,7 @@
       "id": "rom/mes/MessageDataUS.bin!15!text:9",
       "key": 104,
       "en": "....Eeeeek!@nScary! Dada!!!@w",
-      "pt_BR": "....Aaaai! Que medo! Papai!!!@w"
+      "pt_BR": "Aaaai! Que medo! Papai!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!15!text:10",
@@ -972,7 +972,7 @@
       "id": "rom/mes/MessageDataUS.bin!16!text:0",
       "key": 0,
       "en": "Who are you...?@nYou are a friend of@nMommy and Daddy?@w@pMy name is...Kelly.@w",
-      "pt_BR": "Quem é você...? É amigo da@nmamãe e do papai?@w@pMeu nome é... Kelly.@w"
+      "pt_BR": "Quem é você...? Conhece a@nmamãe e o papai?@w@pEu sou... a Kelly.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!16!text:1",
@@ -984,7 +984,7 @@
       "id": "rom/mes/MessageDataUS.bin!16!text:2",
       "key": 2,
       "en": "My mommy and daddy@nare always mad at me.@w",
-      "pt_BR": "Mamãe e papai sempre brigam@ncomigo.@w"
+      "pt_BR": "A mamãe e o papai vivem@nbrigando comigo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!16!text:3",
@@ -996,7 +996,7 @@
       "id": "rom/mes/MessageDataUS.bin!16!text:4",
       "key": 4,
       "en": "Kelly and @l are@ngood friends!@w",
-      "pt_BR": "Kelly e @l são grandes@namigos!@w"
+      "pt_BR": "Kelly e @l são amigos!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!16!text:5",
@@ -1014,7 +1014,7 @@
       "id": "rom/mes/MessageDataUS.bin!16!text:7",
       "key": 102,
       "en": "You're mean! I'm gonna tell@nmy daddy!@w",
-      "pt_BR": "Você é malvado! Vou contar pro@npapai!@w"
+      "pt_BR": "Que maldade! Vou contar pro@npapai!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!16!text:8",
@@ -1032,43 +1032,43 @@
       "id": "rom/mes/MessageDataUS.bin!16!text:10",
       "key": 105,
       "en": "Ooh... Pretty!@w",
-      "pt_BR": "Oh... Que lindo!@w"
+      "pt_BR": "Ooooh... Que bonito!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:0",
       "key": 0,
       "en": "My name?@nRosa.@w@pYou're a friend of Dad and@nLanny, hm?@w",
-      "pt_BR": "Meu nome? Rosa.@w@pÉ amigo do papai e da Lanny,@nné?@w"
+      "pt_BR": "Meu nome? Rosa.@w@pConhece o papai e a Lanny, né?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:1",
       "key": 1,
       "en": "@l!@nYou play?@w",
-      "pt_BR": "@l! Vai brincar?@w"
+      "pt_BR": "@l! Bora brincar?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:2",
       "key": 2,
       "en": "I call my mommy Lanny.@nShe gets mad at me if I don't.@w",
-      "pt_BR": "Chamo minha mamãe de Lanny.@nEla fica brava se eu não@nchamar.@w"
+      "pt_BR": "Eu chamo a mamãe de Lanny. Ela@nfica brava se eu chamo de@noutro nome.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:3",
       "key": 3,
       "en": "My daddy and Lanny@ngo fishie.@nBut not me....@w",
-      "pt_BR": "Papai e Lanny vão pescá. Mas@neu não....@w"
+      "pt_BR": "Papai e Lanny vão pescá. Eu@nnão vou...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:4",
       "key": 4,
       "en": "Lanny sings me songs.@nIt's fun. I like!@n@w",
-      "pt_BR": "A Lanny canta pra mim. É@ndivertido. Eu gosto!@n@w"
+      "pt_BR": "A Lanny canta pra mim. É@nlegal. Eu gosto!@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:5",
       "key": 100,
       "en": "No thanks.@nDon't need stuff.@w",
-      "pt_BR": "Não, obrigada. Não preciso.@w"
+      "pt_BR": "Não, bigada. Num quero.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:6",
@@ -1080,7 +1080,7 @@
       "id": "rom/mes/MessageDataUS.bin!17!text:7",
       "key": 102,
       "en": "This is lame.@nI'm gonna give to Daddy...@w",
-      "pt_BR": "Isso é chato. Vou dar pro@npapai...@w"
+      "pt_BR": "Que chato. Vou dar pro@npapai...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!17!text:8",
@@ -1104,7 +1104,7 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:0",
       "key": 0,
       "en": "Are you @l?@nI'm Jean. My dad and mom@nalways talk about you.@w",
-      "pt_BR": "Você é @l? Sou Jean.@nMeus pais sempre falam de@nvocê.@w"
+      "pt_BR": "Você é @l? Eu sou@nJean. Papai e mamãe vivem@nfalando de você.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:1",
@@ -1116,19 +1116,19 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:2",
       "key": 2,
       "en": "My dad is a great cook!@nMy mom is...@w",
-      "pt_BR": "Papai cozinha muito bem! Mamãe@né...@w"
+      "pt_BR": "Papai cozinha tão bem! Já a@nmamãe...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:3",
       "key": 3,
       "en": "Dad wants me to be a cook,@nbut it looks really hard.@w",
-      "pt_BR": "Papai quer que eu cozinhe, mas@nparece difícil.@w"
+      "pt_BR": "Papai quer que eu cresça e@nvire cozinheiro. Parece tão@ndifícil...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:4",
       "key": 4,
       "en": "My dad can't do anything@nbesides cooking. It's sad...@w",
-      "pt_BR": "Papai não sabe fazer nada além@nde cozinhar. É triste...@w"
+      "pt_BR": "Papai só sabe cozinhar. É@ntriste...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:5",
@@ -1140,7 +1140,7 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:6",
       "key": 101,
       "en": "Did my dad tell you what my@nfavorite is?@nGreat!!!@w",
-      "pt_BR": "Papai contou o que eu mais@ngosto? Que legal!!!@w"
+      "pt_BR": "Papai contou que eu adoro@nisso? Que legal!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:7",
@@ -1152,7 +1152,7 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:8",
       "key": 103,
       "en": "I can't have animals at home@n'cause hair gets into cooking.@nBut I wish I had this one!@w",
-      "pt_BR": "Não posso ter bichos em casa@nporque soltam pelos na comida.@nMas queria tanto esse!@w"
+      "pt_BR": "Em casa não pode ter bicho.@nCai pelo na comida. Queria@ntanto ter esse!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:9",
@@ -1164,7 +1164,7 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:10",
       "key": 105,
       "en": "It's really shiny!@nIt's neat.@w",
-      "pt_BR": "É tão brilhante! Que legal.@w"
+      "pt_BR": "Olha como brilha! Que legal!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!19!text:0",
@@ -1182,19 +1182,19 @@
       "id": "rom/mes/MessageDataUS.bin!19!text:2",
       "key": 2,
       "en": "Wuv, Gramma, Thelma.@w",
-      "pt_BR": "Amo a vovó Thelma.@w"
+      "pt_BR": "Amo a vovó. Vovó Thelma.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!19!text:3",
       "key": 3,
       "en": "Eveyone, uppie, uppie, Rita.@w",
-      "pt_BR": "Todo mundo, colo, colo, Rita.@w"
+      "pt_BR": "Todo mundo dá colo pra Rita!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!19!text:4",
       "key": 4,
       "en": "Wuv everyone!!@nWuv @l, too.@w",
-      "pt_BR": "Amo todo mundo!! Amo @l@ntambém.@w"
+      "pt_BR": "Amo todo mundo! Amo @l@ntambém!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!19!text:5",
@@ -1218,7 +1218,7 @@
       "id": "rom/mes/MessageDataUS.bin!19!text:8",
       "key": 103,
       "en": "Wow, doggie!!!@nCute!@w",
-      "pt_BR": "Uau, au-au!!! Fofo!@w"
+      "pt_BR": "Olha, um au-au! Fofinho!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!19!text:9",
@@ -1242,7 +1242,7 @@
       "id": "rom/mes/MessageDataUS.bin!20!text:1",
       "key": 1,
       "en": "Hi! You're big. You must@nbe super old!@w",
-      "pt_BR": "Oi! Você é grande. Deve ser@nmuito velho!@w"
+      "pt_BR": "Oi! Você é tão grande! Deve@nter um montão de anos!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!20!text:2",
@@ -1254,13 +1254,13 @@
       "id": "rom/mes/MessageDataUS.bin!20!text:3",
       "key": 3,
       "en": "Everyone comes to inn.@nIt's neato.@w",
-      "pt_BR": "Todo mundo vem pra pousada. É@nlegal.@w"
+      "pt_BR": "Todo mundo vem pra pousada. Eu@nacho muito legal!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!20!text:4",
       "key": 4,
       "en": "When I'm big,@nI'll be boss!@w",
-      "pt_BR": "Quando crescer, vou mandar!@w"
+      "pt_BR": "Quando eu crescer, vou ser a@nchefe!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!20!text:5",
@@ -1302,7 +1302,7 @@
       "id": "rom/mes/MessageDataUS.bin!20!text:11",
       "key": 7200,
       "en": "We are all busy now!@nDaria busy, too!@w",
-      "pt_BR": "Todos tão ocupados! Daria@ntambém!@w"
+      "pt_BR": "Tá todo mundo ocupado! Daria@ntambém!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!21!text:0",
@@ -1332,7 +1332,7 @@
       "id": "rom/mes/MessageDataUS.bin!21!text:4",
       "key": 4,
       "en": "Me think....@n.....you nice.@w",
-      "pt_BR": "Acho.... .....você legal.@w"
+      "pt_BR": "Eu acho... você legal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!21!text:5",
@@ -1344,7 +1344,7 @@
       "id": "rom/mes/MessageDataUS.bin!21!text:6",
       "key": 101,
       "en": "...Ooh! Yay!@w",
-      "pt_BR": "...Oh! Eba!@w"
+      "pt_BR": "...Ah! Eba!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!21!text:7",
@@ -1374,7 +1374,7 @@
       "id": "rom/mes/MessageDataUS.bin!22!text:0",
       "key": 0,
       "en": "I'm Kaleb. I just got laid@noff... It was completely out@nof the blue... *sniff*@w@pSo, I took this chance to@nstart fishing, as I've always@nwanted to give it a try...@w@pHey, so if you happen@nto know any good fishing@nspots, please let me know.@w",
-      "pt_BR": "Sou Kaleb. Fui demitido... Foi@ncompletamente de surpresa...@n*snif*@w@pAproveitei para começar a@npescar. Sempre quis tentar...@w@pSe souber onde tem um bom@nlugar para pescar, me avise.@w"
+      "pt_BR": "Sou o Kaleb. Me mandaram@nembora do trabalho... Assim,@ndo nada... Snif.@w@pAí resolvi aprender a pescar.@nEra uma coisa que eu sempre@nquis tentar...@w@pSe souber de um lugar bom pra@njogar a linha, me avise, tá?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:1",
@@ -1386,19 +1386,19 @@
       "id": "rom/mes/MessageDataUS.bin!22!text:2",
       "key": 2,
       "en": "You can catch@n@!@nat the beach.@w",
-      "pt_BR": "Dá para pescar @! na@npraia.@w"
+      "pt_BR": "Na praia dá pra pescar@n@!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:3",
       "key": 3,
       "en": "I caught a @!@nat the beach. You should@ntry fishing there!@w",
-      "pt_BR": "Pesquei @! na praia.@nTente pescar lá também!@w"
+      "pt_BR": "Pesquei @! na praia.@nTente lá também!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:4",
       "key": 4,
       "en": "You can catch@n@!@nat the beach.@w@pHave you caught any yet,@n@l?@w",
-      "pt_BR": "Dá para pescar @! na@npraia.@w@pJá pescou algum, @l?@w"
+      "pt_BR": "Na praia dá pra pescar@n@!.@w@pJá pescou algum, @l?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:5",
@@ -1416,55 +1416,55 @@
       "id": "rom/mes/MessageDataUS.bin!22!text:7",
       "key": 102,
       "en": "What are you, some@nkind of joker?@w",
-      "pt_BR": "O que você é, um piadista?@w"
+      "pt_BR": "Tá tirando com a minha cara?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:8",
       "key": 103,
       "en": "Heh. It's quite cute.@nIts eyes are really nice.@w",
-      "pt_BR": "Hé. É bem fofo. Tem olhos@nmuito bonitos.@w"
+      "pt_BR": "Hehe. Que gracinha. Olha só@nesses olhos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:9",
       "key": 104,
       "en": "Umm...could you please take@nit away? I don't like the@nlook in its eyes.@w",
-      "pt_BR": "Hum... Pode tirar isso daqui?@nNão gostei do olhar dele.@w"
+      "pt_BR": "Hm... Tira ele daqui, por@nfavor? Não gostei desse olhar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:10",
       "key": 105,
       "en": "That's a nice blue feather.@nGood luck!@w",
-      "pt_BR": "Que bela pena azul. Boa sorte!@w"
+      "pt_BR": "Que bonita essa Pena Azul! Boa@nsorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:0",
       "key": 0,
       "en": "Hey, are you from this island?@nDo you know any good fishing@nspots?@w@pBy the way, my name is Shane.@nI'm here doing coverage for@na fishing magazine.@w@pI'll be here awhile. Tell me@nif you find a good spot, okay?@w",
-      "pt_BR": "Ei, é desta ilha? Sabe de@nalgum bom lugar para pescar?@w@pAh, sou Shane. Vim fazer uma@nreportagem para uma revista de@npesca.@w@pVou ficar um tempo. Se achar@num bom lugar, me avise, tá?@w"
+      "pt_BR": "Ei, você é daqui? Sabe de@nalgum canto bom pra jogar a@nlinha?@w@pAh, sou o Shane. Vim fazer uma@nmatéria pra uma revista de@npesca.@w@pVou ficar por aqui uns dias.@nSe achar um bom lugar, me dá@num toque, tá?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:1",
       "key": 1,
       "en": "Hey there, @l.@nAny big catches today,@nyou ask? Not so much...@w",
-      "pt_BR": "E aí, @l. Grandes@npescarias hoje? Nem tanto...@w"
+      "pt_BR": "E aí, @l. Peixe grande@nhoje? Que nada...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:2",
       "key": 2,
       "en": "Did you know that you@ncan catch @!@nat the beach?@w",
-      "pt_BR": "Sabia que dá para pescar@n@! na praia?@w"
+      "pt_BR": "Sabia que na praia dá pra@npescar @!?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:3",
       "key": 3,
       "en": "I heard you can catch@n@! at the@nbeach.@w@pBoy, this island has an@namazing variety of fish!@w",
-      "pt_BR": "Ouvi dizer que dá para pescar@n@! na praia.@w@pRapaz, a ilha tem uma@nvariedade incrível de peixes!@w"
+      "pt_BR": "Soube que na praia dá pra@npegar @!.@w@pNunca vi tanto tipo de peixe@nnuma ilha só!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:4",
       "key": 4,
       "en": "@l, did you know@nyou can catch@n@! at the beach?@w@pThey say that he's the@nbeach's King Fish.@w",
-      "pt_BR": "@l, sabia que dá para@npescar @! na praia?@w@pDizem que ele é o peixe-rei da@npraia.@w"
+      "pt_BR": "@l, sabia que na praia@ndá pra pescar @!?@w@pDizem que é o peixe-rei da@npraia.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:5",
@@ -1488,49 +1488,49 @@
       "id": "rom/mes/MessageDataUS.bin!23!text:8",
       "key": 103,
       "en": "Aww. Heh heh. What@na nice fella.@w",
-      "pt_BR": "Ah. Hehe. Que bichinho legal.@w"
+      "pt_BR": "Ah, mas que bichinho@nsimpático!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:9",
       "key": 104,
       "en": "Hey! I think it wants to@nbite me! Take it away...@w",
-      "pt_BR": "Ei! Acho que quer me morder!@nLeve embora...@w"
+      "pt_BR": "Ei! Vai me morder! Tira ele@ndaqui...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:10",
       "key": 105,
       "en": "A blue feather? That's an old@ncustom. How quaint.@w",
-      "pt_BR": "Uma pena azul? Que costume@nantigo. Que curioso.@w"
+      "pt_BR": "Uma Pena Azul? Olha só, ainda@nseguem essa tradição por aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:0",
       "key": 0,
       "en": "I'm Tyler. I've been chasing@na legendary King Fish all@nmy life.@w@pI think the King Fish came@nto this island.@nIt's going down!@w",
-      "pt_BR": "Sou Tyler. Passei a vida atrás@nde um lendário peixe-rei.@w@pAcho que ele veio para esta@nilha. Vou pegá-lo!@w"
+      "pt_BR": "Sou o Tyler. Passei a vida@natrás de um peixe-rei que@nvirou lenda.@w@pAcho que ele veio pra cá.@nDessa vez, ele não escapa!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:1",
       "key": 1,
       "en": "Ahoy, @l.@w",
-      "pt_BR": "Olá, marujo @l.@w"
+      "pt_BR": "Na escuta, @l?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:2",
       "key": 2,
       "en": "You can catch@n@!@nat the spring...@n@w",
-      "pt_BR": "Dá para pescar @! na@nnascente...@n@w"
+      "pt_BR": "Na nascente dá pra pescar@n@!...@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:3",
       "key": 3,
       "en": "You can catch Rainbow@nTrout at the spring...@w@p*sigh*. But still, no sign of@nthe King Fish... Wily devil!@nHow does he elude me so?!@w",
-      "pt_BR": "Dá para pegar truta-arco-íris@nna nascente...@w@p*Suspiro*. Ainda sem sinal do@npeixe-rei... Maldito! Como ele@nsempre foge de mim?!@w"
+      "pt_BR": "Na nascente tem@ntruta-arco-íris...@w@pAi... Nem sinal do peixe-rei.@nComo é que aquele danado@nsempre me escapa?!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:4",
       "key": 4,
       "en": "At last, I met and did battle@nwith that accursed King Fish!@w@pIt was a great, ferocious@ncarp. I nearly landed it...@nbut it got away...@w",
-      "pt_BR": "Enfim, encontrei e batalhei@ncom aquele maldito peixe-rei!@w@pEra uma carpa enorme e feroz.@nQuase a tirei da água... mas@nfugiu...@w"
+      "pt_BR": "Enfim fisguei o maldito@npeixe-rei! Foi uma luta!@w@pEra uma carpa enorme, brava@nque só. Quase tirei da água,@nmas ela escapou...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:5",
@@ -1542,61 +1542,61 @@
       "id": "rom/mes/MessageDataUS.bin!24!text:6",
       "key": 101,
       "en": "For me? Really?@nYou have my thanks.@w",
-      "pt_BR": "Para mim? Sério? Muito@nobrigado.@w"
+      "pt_BR": "É pra mim? Sério? Agradeço de@ncoração.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:7",
       "key": 102,
       "en": "What? How horrible! Are@nyou trying to incite my wrath?@w",
-      "pt_BR": "O quê? Horrível! Quer provocar@nminha ira?@w"
+      "pt_BR": "O quê? Que horror! Quer me ver@nbravo?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:8",
       "key": 103,
       "en": "It's quite cute. It almost@nmakes me forget about that@ndastardly King Fish!@w",
-      "pt_BR": "É bem fofo. Quase me faz@nesquecer aquele peixe-rei@nmaldito!@w"
+      "pt_BR": "Até que é fofo. Quase me fez@nesquecer aquele peixe-rei@ndesgraçado!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:9",
       "key": 104,
       "en": "Why are you wasting my time@nwith this? Take it away!@w",
-      "pt_BR": "Por que desperdiça meu tempo@ncom isso? Tire daqui!@w"
+      "pt_BR": "Por que tá tomando meu tempo@ncom isso? Leva embora!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!24!text:10",
       "key": 105,
       "en": "A feather. And it's blue.@nSo what?@w",
-      "pt_BR": "Uma pena. E é azul. E daí?@w"
+      "pt_BR": "Uma pena azul. E daí?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:0",
       "key": 0,
       "en": "Hmm, where can I find good@nfish? I love cooking fish.@nIt's my hobby.@w@pOh, me?@nMy name is Yoshi.@nNice to meet you.@w",
-      "pt_BR": "Hum, onde acho peixes bons?@nAdoro cozinhar peixes. É meu@npassatempo.@w@pEu? Sou Yoshi. Prazer em te@nconhecer.@w"
+      "pt_BR": "Hm, onde será que tem peixe@nbom? Cozinhar peixe é meu@npassatempo.@w@pEu? Sou o Yoshi. Muito prazer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:1",
       "key": 1,
       "en": "Hey, @l.@nYou catch anything good@nlately?@w",
-      "pt_BR": "E aí, @l. Pescou algo@nbom esses dias?@w"
+      "pt_BR": "E aí, @l. Pescou coisa@nboa esses dias?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:2",
       "key": 2,
       "en": "I heard you can catch@n@! on the@nwest side of town.@w",
-      "pt_BR": "Dizem que dá para pescar@n@! no lado oeste da@nvila.@w"
+      "pt_BR": "Dizem que na Vila Oeste dá pra@npescar @!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:3",
       "key": 3,
       "en": "I also caught @!@nin West Town.@nIt was quite lively.@w",
-      "pt_BR": "Também pesquei @! na@nVila Oeste. Estava bem@nagitado.@w"
+      "pt_BR": "Também tirei @! da@nágua na Vila Oeste. Deu@ntrabalho pra segurar!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:4",
       "key": 4,
       "en": "The King Fish of West Town@nis a Huchen. I hope to@ncatch it one day...@w",
-      "pt_BR": "O peixe-rei da Vila Oeste é o@nhucho. Espero pescá-lo um@ndia...@w"
+      "pt_BR": "O peixe-rei da Vila Oeste é o@nhucho. Um dia eu pego um...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:5",
@@ -1608,7 +1608,7 @@
       "id": "rom/mes/MessageDataUS.bin!25!text:6",
       "key": 101,
       "en": "Oh, thank you!@nThis is excellent.@w",
-      "pt_BR": "Ah, obrigado! É excelente.@w"
+      "pt_BR": "Ah, obrigado! Caiu muito bem.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:7",
@@ -1620,13 +1620,13 @@
       "id": "rom/mes/MessageDataUS.bin!25!text:8",
       "key": 103,
       "en": "Oho! What a cute one!@nHello, hello.@w",
-      "pt_BR": "Oho! Que fofinho! Oi, oi.@w"
+      "pt_BR": "Opa, que fofura! Oi, bichinho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:9",
       "key": 104,
       "en": "Honestly, I'm not a big fan.@w",
-      "pt_BR": "Na verdade, não gosto muito.@w"
+      "pt_BR": "Pra falar a verdade, não sou@nmuito fã de bicho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:10",
@@ -1638,7 +1638,7 @@
       "id": "rom/mes/MessageDataUS.bin!26!text:0",
       "key": 0,
       "en": "I heard that all sorts of@nfish can be caught on this@nisland.@w@pI've been fishing for years,@nand I've never found a place@nwith such variety!@w@pOh, I didn't even introduce@nmyself. My name is Iku.@nIt's a pleasure to meet you.@w",
-      "pt_BR": "Dizem que dá para pescar todo@ntipo de peixe nesta ilha.@w@pPesco há anos, mas nunca achei@num lugar com tanta variedade!@w@pAh, nem me apresentei. Sou@nIku. É um prazer te conhecer.@w"
+      "pt_BR": "Soube que tem peixe de todo@ntipo nesta ilha.@w@pPesco há anos e nunca achei um@nlugar com tanto peixe@ndiferente!@w@pAh, nem me apresentei. Sou o@nIku. Muito prazer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!26!text:1",
@@ -1650,25 +1650,25 @@
       "id": "rom/mes/MessageDataUS.bin!26!text:2",
       "key": 2,
       "en": "You can catch@n@! on the@neast side of town.@w@pI'm looking forward to@nfishing in other areas,@ntoo.@w",
-      "pt_BR": "Dá para pescar @! no@nlado leste da vila.@w@pQuero pescar em outras áreas@ntambém.@w"
+      "pt_BR": "Na Vila Leste dá pra pescar@n@!.@w@pQuero jogar a linha em outros@ncantos também.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!26!text:3",
       "key": 3,
       "en": "I once caught a Rainbow Trout@nin East Town.@w@pIt was huge! Quite the catch,@nif I do say so myself.@w",
-      "pt_BR": "Uma vez pesquei uma@ntruta-arco-íris na Vila Leste.@w@pEra enorme! Uma bela pescaria,@nse me permite dizer.@w"
+      "pt_BR": "Uma vez tirei uma@ntruta-arco-íris da Vila Leste.@w@pEra enorme! Modéstia à parte,@nfoi uma bela pescaria.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!26!text:4",
       "key": 4,
       "en": "I hear that the King Fish@nof East Town is huge.@w@pIt's a real leviathan. It's@nway bigger than those@nRainbow Trout.@w",
-      "pt_BR": "Dizem que o peixe-rei da Vila@nLeste é enorme.@w@pUm verdadeiro leviatã. Muito@nmaior que a truta-arco-íris.@w"
+      "pt_BR": "Dizem que o peixe-rei da Vila@nLeste é enorme.@w@pUm monstro mesmo. Perto dele,@nas trutas-arco-íris parecem@npequenas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!26!text:5",
       "key": 100,
       "en": "That's very kind of you...@nbut I'll pass.@w",
-      "pt_BR": "Que gentileza... Mas vou@ndispensar.@w"
+      "pt_BR": "Agradeço a gentileza... Mas@npode guardar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!26!text:6",
@@ -1680,7 +1680,7 @@
       "id": "rom/mes/MessageDataUS.bin!26!text:7",
       "key": 102,
       "en": "I don't like this at all.@nThanks for trying, I guess.@w",
-      "pt_BR": "Não gosto nada disso. Mas@nvaleu a tentativa.@w"
+      "pt_BR": "Não gostei nem um pouco. Mas@nvaleu pela intenção.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!26!text:8",
@@ -1704,31 +1704,31 @@
       "id": "rom/mes/MessageDataUS.bin!27!text:0",
       "key": 0,
       "en": "Hey, sport, are you from@nthis little burg?@w@pI'm Kent, game fisher@nextraordinaire. Here, have@none of my business cards...@w@pNuts! I'm fresh outta cards.@nGuess you'll have to remember@nme the old-fashioned way!@w",
-      "pt_BR": "Ei, campeão, é desta@ncidadezinha?@w@pSou Kent, mestre da pesca@nesportiva. Aqui, pegue um dos@nmeus cartões...@w@pDroga! Meus cartões acabaram.@nVai ter que lembrar de mim à@nmoda antiga!@w"
+      "pt_BR": "E aí, fera, você é daqui da@nvila?@w@pSou o Kent. Pesca esportiva é@ncomigo mesmo! Toma aqui meu@ncartão...@w@pIh, acabou! Vai ter que@nguardar meu nome de cabeça!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:1",
       "key": 1,
       "en": "Hey, sport!@w",
-      "pt_BR": "E aí, campeão!@w"
+      "pt_BR": "E aí, fera!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:2",
       "key": 2,
       "en": "Didja know you can catch@n@! in the@nriver by your ranch?@w",
-      "pt_BR": "Sabia que dá para pescar@n@! no rio da sua@nfazenda?@w"
+      "pt_BR": "Sabia que tem @! no@nrio que passa pela sua@nfazenda?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:3",
       "key": 3,
       "en": "I hear you can catch@n@! in the@nriver near your ranch.@w@pI haven't yet caught one@nmyself, though. I don't@nknow what the deal is...@w",
-      "pt_BR": "Dizem que dá para pescar@n@! no rio perto da sua@nfazenda.@w@pAinda não pesquei nenhum, não@nsei por quê...@w"
+      "pt_BR": "Soube que dá pra pescar@n@! no rio perto da sua@nfazenda.@w@pAté hoje não peguei nenhum.@nVai entender...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:4",
       "key": 4,
       "en": "Hey! There's no King Fish in@nthe river at your ranch!@nWhat's the deal?@w",
-      "pt_BR": "Ei! Não tem peixe-rei no rio@nda sua fazenda! Qual é a@ndessa?@w"
+      "pt_BR": "Ei, cadê o peixe-rei no rio da@nsua fazenda? Não vi nenhum!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:5",
@@ -1740,37 +1740,37 @@
       "id": "rom/mes/MessageDataUS.bin!27!text:6",
       "key": 101,
       "en": "Hey, for me?! Thanks!@nThis is pretty swell!@w",
-      "pt_BR": "Oh, pra mim?! Obrigado! Muito@nbacana!@w"
+      "pt_BR": "É pra mim?! Valeu! Gostei@ndemais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:7",
       "key": 102,
       "en": "Am I supposed to like this?@nWhat do you take me for?@nSome kind of rube?@w",
-      "pt_BR": "Era pra eu gostar disso? O que@npensa que sou? Um caipira?@w"
+      "pt_BR": "Era pra eu gostar disso? Tá me@nachando com cara de bobo?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:8",
       "key": 103,
       "en": "Say, that's a swell pet you@ngot there, sport.@w",
-      "pt_BR": "Você tem um bichinho muito@nlegal, campeão.@w"
+      "pt_BR": "Ô, fera, que bichinho legal@nvocê tem aí.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:9",
       "key": 104,
       "en": "Yow. Is that what passes@nfor a decent pet out here in@nthe sticks? That's sad.@w",
-      "pt_BR": "Puxa. É isso que chamam de bom@nbichinho no interior? Que@ntristeza.@w"
+      "pt_BR": "É esse o melhor bicho que@narranjaram nesse fim de mundo?@nQue dó.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:10",
       "key": 105,
       "en": "Gonna get hitched, huh?@nThat's swell, sport!@w",
-      "pt_BR": "Vai casar, hein? Que beleza,@ncampeão!@w"
+      "pt_BR": "Vai casar, hein? Que beleza,@nfera!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:0",
       "key": 0,
       "en": "Hi! I'm Harvey, ace angling@naficionado!@w@pI've been all over the world@nworld in search of worthy@nfish to battle!@w@pI hear this island has an@nincredible variety of fish!@nI can't wait to get fishing!@w",
-      "pt_BR": "Oi! Sou Harvey, um ás da@npesca!@w@pViajei o mundo todo em busca@nde peixes dignos de uma@nbatalha!@w@pDizem que a ilha tem uma@nvariedade incrível de peixes!@nQuero logo pescar!@w"
+      "pt_BR": "Oi! Sou o Harvey. Pescador dos@nbons!@w@pJá rodei o mundo atrás de@npeixe que desse briga!@w@pSoube que aqui tem peixe de@ntodo tipo. Não vejo a hora de@njogar a linha!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:1",
@@ -1788,25 +1788,25 @@
       "id": "rom/mes/MessageDataUS.bin!28!text:3",
       "key": 3,
       "en": "I hear some people have caught@nsnakehead fish in the Jungle!@w@pThose things are huge, and@nthey put up one heck of a@nfight!@w",
-      "pt_BR": "Dizem que já pegaram@npeixe-cabeça-de-cobra na@nselva!@w@pSão enormes e dão um trabalhão@npara pescar!@w"
+      "pt_BR": "Dizem que já pescaram@npeixe-cabeça-de-cobra na@nselva!@w@pSão enormes! Quando mordem a@nisca, começa a briga de@nverdade!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:4",
       "key": 4,
       "en": "I caught a coelacanth@nin the Jungle!@w@pPeople thought the coelacanth@nwas extinct for a long time,@nyou know.@w",
-      "pt_BR": "Pesquei um celacanto na selva!@w@pPor muito tempo, as pessoas@npensaram que ele estava@nextinto, sabia?@w"
+      "pt_BR": "Pesquei um celacanto na selva!@w@pSabia que por muito tempo@nacharam que ele tinha sido@nextinto?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:5",
       "key": 100,
       "en": "No, thank you. I appreciate@nthe offer, though.@w",
-      "pt_BR": "Não, obrigado. Agradeço a@noferta, mesmo assim.@w"
+      "pt_BR": "Não, obrigado. Mas valeu por@noferecer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:6",
       "key": 101,
       "en": "Wow! This is quite nifty!@nThanks!@w",
-      "pt_BR": "Uau! Isso é muito legal!@nObrigado!@w"
+      "pt_BR": "Puxa, que legal! Obrigado!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:7",
@@ -1818,19 +1818,19 @@
       "id": "rom/mes/MessageDataUS.bin!28!text:8",
       "key": 103,
       "en": "What a perfectly precious pet!@w",
-      "pt_BR": "Que pet mais precioso!@w"
+      "pt_BR": "Mas que bichinho mais lindo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:9",
       "key": 104,
       "en": "Your pet is kind of scaring@nme. Please take it away.@w",
-      "pt_BR": "Seu bichinho está me dando@nmedo. Tire ele daqui.@w"
+      "pt_BR": "Esse bichinho tá me@nassustando. Pode levar ele@nembora?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:10",
       "key": 105,
       "en": "A blue feather? What a nice@ntradition. Good luck.@w",
-      "pt_BR": "Uma pena azul? Que bela@ntradição. Boa sorte.@w"
+      "pt_BR": "Uma Pena Azul? Que tradição@nbonita. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:0",
