@@ -74934,31 +74934,31 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:0",
       "key": 0,
       "en": "Rancher Title Rank",
-      "pt_BR": "Ranking de título"
+      "pt_BR": "Títulos de fazendeiro"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:1",
       "key": 1,
       "en": "Shipment Value Rank",
-      "pt_BR": "Ranking de vendas"
+      "pt_BR": "Vendas acumuladas"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:2",
       "key": 2,
       "en": "Pedometer Count Rank",
-      "pt_BR": "Ranking de passos"
+      "pt_BR": "Passos no pedômetro"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:3",
       "key": 3,
       "en": "Festival Points Rank",
-      "pt_BR": "Ranking de pontos de festival"
+      "pt_BR": "Pontos em festivais"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:4",
       "key": 4,
       "en": "Rank Rank",
-      "pt_BR": "Ranking de classificação"
+      "pt_BR": "Pontos dos rankings"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:5",
@@ -74970,409 +74970,409 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:6",
       "key": 6,
       "en": "Bankroll Rank",
-      "pt_BR": "Ranking de patrimônio"
+      "pt_BR": "Maior fortuna"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:7",
       "key": 7,
       "en": "Star Shopper Rank",
-      "pt_BR": "Ranking de melhores clientes"
+      "pt_BR": "Maior freguês"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:8",
       "key": 8,
       "en": "Spring Income Rank",
-      "pt_BR": "Ranking de renda da primavera"
+      "pt_BR": "Renda na primavera"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:9",
       "key": 9,
       "en": "Summer Income Rank",
-      "pt_BR": "Ranking de renda do verão"
+      "pt_BR": "Renda no verão"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:10",
       "key": 10,
       "en": "Fall Income Rank",
-      "pt_BR": "Ranking de renda do outono"
+      "pt_BR": "Renda no outono"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:11",
       "key": 11,
       "en": "Winter Income Rank",
-      "pt_BR": "Ranking de renda do inverno"
+      "pt_BR": "Renda no inverno"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:12",
       "key": 12,
       "en": "King of Tragedy Rank",
-      "pt_BR": "Ranking do rei das tragédias"
+      "pt_BR": "Rei das tragédias"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:13",
       "key": 13,
       "en": "Top Shipper Rank",
-      "pt_BR": "Ranking de remessas"
+      "pt_BR": "Maiores envios"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:14",
       "key": 14,
       "en": "Quality Rank",
-      "pt_BR": "Ranking de qualidade"
+      "pt_BR": "Melhor qualidade"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:15",
       "key": 15,
       "en": "Weekly Milk Shipment Rank",
-      "pt_BR": "Ranking semanal de leite"
+      "pt_BR": "Leite enviado na semana"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:16",
       "key": 16,
       "en": "Weekly Wool Shipment Rank",
-      "pt_BR": "Ranking semanal de lã"
+      "pt_BR": "Lã enviada na semana"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:17",
       "key": 17,
       "en": "Weekly Egg Shipment Rank",
-      "pt_BR": "Ranking semanal de ovos"
+      "pt_BR": "Ovos enviados na semana"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:18",
       "key": 18,
       "en": "Animal Awards Rank",
-      "pt_BR": "Ranking de prêmios de animais"
+      "pt_BR": "Prêmios dos animais"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:19",
       "key": 19,
       "en": "Animal Affection Rank",
-      "pt_BR": "Ranking de afeto dos animais"
+      "pt_BR": "Afeição dos animais"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:20",
       "key": 20,
       "en": "Animal Petting Rank",
-      "pt_BR": "Ranking de carinho nos animais"
+      "pt_BR": "Carinho nos animais"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:21",
       "key": 21,
       "en": "Weekly Fish Shipment Rank",
-      "pt_BR": "Ranking semanal de peixes"
+      "pt_BR": "Peixes enviados na semana"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:22",
       "key": 22,
       "en": "Daily Fish Catch Rank",
-      "pt_BR": "Ranking diário de pesca"
+      "pt_BR": "Pesca do dia"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:23",
       "key": 23,
       "en": "Trash Fishing Rank",
-      "pt_BR": "Ranking de pesca de lixo"
+      "pt_BR": "Pescaria de lixo"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:24",
       "key": 24,
       "en": "Career Fisher Rank",
-      "pt_BR": "Ranking geral de pesca"
+      "pt_BR": "Total de peixes pescados"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:25",
       "key": 25,
       "en": "Weekly Mining Shipment Rank",
-      "pt_BR": "Ranking semanal de mineração"
+      "pt_BR": "Minérios enviados na semana"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:26",
       "key": 26,
       "en": "Marathon Miner Rank",
-      "pt_BR": "Ranking de maratona de mina"
+      "pt_BR": "Maratona na mina"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:27",
       "key": 27,
       "en": "Mine Pitfall Finder Rank",
-      "pt_BR": "Ranking de buracos da mina"
+      "pt_BR": "Tombos na mina"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:28",
       "key": 28,
       "en": "Master Chef Rank",
-      "pt_BR": "Ranking de mestre-cuca"
+      "pt_BR": "Mestre-cuca"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:29",
       "key": 29,
       "en": "Lousy Chef Rank",
-      "pt_BR": "Ranking de péssimos chefs"
+      "pt_BR": "Desastre na cozinha"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:30",
       "key": 30,
       "en": "Well-Fed Rancher Rank",
-      "pt_BR": "Ranking de boa alimentação"
+      "pt_BR": "Fazendeiro bem alimentado"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:31",
       "key": 31,
       "en": "Wonderfuls Collection Rank",
-      "pt_BR": "Ranking de pedras maravilhosas"
+      "pt_BR": "Coleção de Maravilhas"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:32",
       "key": 32,
       "en": "Natto Collector Rank",
-      "pt_BR": "Ranking de coleção de natto"
+      "pt_BR": "Coleção de natto"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:33",
       "key": 33,
       "en": "Weekly Dish Shipment Rank",
-      "pt_BR": "Ranking semanal de pratos"
+      "pt_BR": "Pratos enviados na semana"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:34",
       "key": 34,
       "en": "Popularity Rank",
-      "pt_BR": "Ranking de popularidade"
+      "pt_BR": "Popularidade"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:35",
       "key": 35,
       "en": "Flirt Rank",
-      "pt_BR": "Ranking de paquera"
+      "pt_BR": "Paquera"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:36",
       "key": 36,
       "en": "Birthday Gifter Rank",
-      "pt_BR": "Ranking de presentes"
+      "pt_BR": "Presentes de aniversário"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:37",
       "key": 100,
       "en": "Rancher Title Rank@nWho has the highest@nrancher title?",
-      "pt_BR": "Ranking de título@nQuem tem o maior título@nde fazendeiro?"
+      "pt_BR": "Títulos de fazendeiro@nQuem chegou ao título mais@nalto?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:38",
       "key": 101,
       "en": "Shipment Value Rank@nCumulative Rank@nWho has made the most from@nshipping?",
-      "pt_BR": "Ranking de vendas@nRanking acumulado@nQuem mais ganhou com@nas remessas?"
+      "pt_BR": "Vendas acumuladas@nRanking acumulado@nQuem mais ganhou vendendo pela@ncaixa de envios?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:39",
       "key": 102,
       "en": "Pedometer Count Rank@nCumulative Rank@nWhose pedometer has@ncounted the most steps?",
-      "pt_BR": "Ranking de passos@nRanking acumulado@nDe quem é o pedômetro que@ncontou mais passos?"
+      "pt_BR": "Passos no pedômetro@nRanking acumulado@nQuem deu mais passos?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:40",
       "key": 103,
       "en": "Festival Points Rank@nCumulative Rank@nCompete on points earned@nin festivals.",
-      "pt_BR": "Ranking de pontos de festival@nRanking acumulado@nDispute os pontos ganhos@nnos festivais."
+      "pt_BR": "Pontos em festivais@nRanking acumulado@nQuem somou mais pontos nos@nfestivais?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:41",
       "key": 104,
       "en": "Rank Rank@nCumulative Rank@nCompete on points gained@nfrom Weekly Rank scores.",
-      "pt_BR": "Ranking de classificação@nRanking acumulado@nDispute os pontos obtidos@nnos rankings semanais."
+      "pt_BR": "Pontos dos rankings@nRanking acumulado@nQuem somou mais pontos nos@nrankings semanais?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:42",
       "key": 105,
       "en": "Worker of the Week Rank@nWho used tools effectively@nthe most times?",
-      "pt_BR": "Trabalhador da semana@nQuem usou ferramentas@neficazmente mais vezes?"
+      "pt_BR": "Trabalhador da semana@nQuem fez melhor uso das@nferramentas mais vezes?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:43",
       "key": 106,
       "en": "Bankroll Rank@nWho has the most money?",
-      "pt_BR": "Ranking de patrimônio@nQuem tem mais dinheiro?"
+      "pt_BR": "Maior fortuna@nQuem tem mais dinheiro?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:44",
       "key": 107,
       "en": "Star Shopper Rank@nWho has spent the most money@nin shops?",
-      "pt_BR": "Ranking de melhores clientes@nQuem gastou mais dinheiro@nnas lojas?"
+      "pt_BR": "Maior freguês@nQuem mais gastou nas lojas?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:45",
       "key": 108,
       "en": "Spring Income Rank@nWho made the most money in@ntheir last Spring?",
-      "pt_BR": "Ranking de renda da primavera@nQuem ganhou mais dinheiro@nna última primavera?"
+      "pt_BR": "Renda na primavera@nQuem mais ganhou na última@nprimavera?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:46",
       "key": 109,
       "en": "Summer Income Rank@nWho made the most money in@ntheir last Summer?",
-      "pt_BR": "Ranking de renda do verão@nQuem ganhou mais dinheiro@nno último verão?"
+      "pt_BR": "Renda no verão@nQuem mais ganhou no último@nverão?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:47",
       "key": 110,
       "en": "Fall Income Rank@nWho made the most money in@ntheir last Fall?",
-      "pt_BR": "Ranking de renda do outono@nQuem ganhou mais dinheiro@nno último outono?"
+      "pt_BR": "Renda no outono@nQuem mais ganhou no último@noutono?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:48",
       "key": 111,
       "en": "Winter Income Rank@nWho made the most money in@ntheir last Winter?",
-      "pt_BR": "Ranking de renda do inverno@nQuem ganhou mais dinheiro@nno último inverno?"
+      "pt_BR": "Renda no inverno@nQuem mais ganhou no último@ninverno?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:49",
       "key": 112,
       "en": "King of Tragedy Rank@nCumulative Rank@nWho has suffered the most@ndamage from storms and@nnatural disasters?",
-      "pt_BR": "Ranking do rei das tragédias@nRanking acumulado@nQuem sofreu mais danos@ncom tempestades e@ndesastres naturais?"
+      "pt_BR": "Rei das tragédias@nRanking acumulado@nQuem teve mais prejuízo com@ntempestades e desastres?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:50",
       "key": 113,
       "en": "Top Shipper Rank: @!@nCompete to ship the most@n@! in a week.",
-      "pt_BR": "Remessas: @!@nDispute quem envia mais@n@! em uma semana."
+      "pt_BR": "Envios: @!@nQuem envia mais @!@nnuma semana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:51",
       "key": 114,
       "en": "Quality Ran: @!k@nWho can ship the highest-@nquality @!@nthis week?",
-      "pt_BR": "Qualidade: @!@nQuem consegue enviar@n@! da melhor qualidade@nesta semana?"
+      "pt_BR": "Qualidade: @!@nQuem envia @! da@nmelhor qualidade nesta semana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:52",
       "key": 115,
       "en": "Weekly Milk Shipment Rank@nWho can ship the most@nmilk this week?",
-      "pt_BR": "Ranking semanal de leite@nQuem pode enviar mais@nleite nesta semana?"
+      "pt_BR": "Leite enviado na semana@nQuem envia mais leite nesta@nsemana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:53",
       "key": 116,
       "en": "Weekly Wool shipment Rank@nWho can ship the most@nwool this week?",
-      "pt_BR": "Ranking semanal de lã@nQuem pode enviar mais@nlã nesta semana?"
+      "pt_BR": "Lã enviada na semana@nQuem envia mais lã nesta@nsemana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:54",
       "key": 117,
       "en": "Weekly Egg shipment Rank@nWho can ship the most@neggs this week?",
-      "pt_BR": "Ranking semanal de ovos@nQuem pode enviar mais@novos nesta semana?"
+      "pt_BR": "Ovos enviados na semana@nQuem envia mais ovos nesta@nsemana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:55",
       "key": 118,
       "en": "Animal Awards Rank@nCumulative Rank@nWho has the most animals@nwho have taken top honors@nat festivals?",
-      "pt_BR": "Ranking de prêmios de animais@nRanking acumulado@nQuem tem mais animais@nque venceram em festivais?"
+      "pt_BR": "Prêmios dos animais@nRanking acumulado@nQuem tem mais animais campeões@nde festivais?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:56",
       "key": 119,
       "en": "Animal Affection Rank@nWho has the highest total@naffection from their@nranch animals?",
-      "pt_BR": "Ranking de afeto dos animais@nQuem tem o maior nível total@nde afeto dos animais@nda fazenda?"
+      "pt_BR": "Afeição dos animais@nDe quem os bichos da fazenda@nmais gostam?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:57",
       "key": 120,
       "en": "Animal Petting Rank@nCumulative Rank@nWho has earned the most@ntotal petting points?",
-      "pt_BR": "Ranking de carinho nos animais@nRanking acumulado@nQuem ganhou mais pontos@npor acariciar os animais?"
+      "pt_BR": "Carinho nos animais@nRanking acumulado@nQuem somou mais pontos fazendo@ncarinho nos bichos?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:58",
       "key": 121,
       "en": "Weekly Fish Shipment Rank@nWho can ship the most@nfish in a week?",
-      "pt_BR": "Ranking semanal de peixes@nQuem pode enviar mais@npeixes em uma semana?"
+      "pt_BR": "Peixes enviados na semana@nQuem envia mais peixes numa@nsemana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:59",
       "key": 122,
       "en": "Daily Fish Catch Rank@nCompete to see who can catch@nthe most fish in one day.",
-      "pt_BR": "Ranking diário de pesca@nDispute quem consegue pescar@nmais peixes em um dia."
+      "pt_BR": "Pesca do dia@nQuem pesca mais num dia só?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:60",
       "key": 123,
       "en": "Trash Fishing Rank@nCumulative Rank@nWho has caught the most@ngarbage while fishing?",
-      "pt_BR": "Ranking de pesca de lixo@nRanking acumulado@nQuem pescou mais lixo?"
+      "pt_BR": "Pescaria de lixo@nRanking acumulado@nQuem pescou mais lixo?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:61",
       "key": 124,
       "en": "Career Fisher Rank@nCumulative Rank@nWho has caught the most@nfish total?",
-      "pt_BR": "Ranking geral de pesca@nRanking acumulado@nQuem pescou mais peixes@nao todo?"
+      "pt_BR": "Total de peixes pescados@nRanking acumulado@nQuem pescou mais peixes ao@ntodo?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:62",
       "key": 125,
       "en": "Weekly Mining Shipment Rank@nWho can ship the most mined@nmaterial in a week?",
-      "pt_BR": "Ranking semanal de mineração@nQuem pode enviar mais minérios@nem uma semana?"
+      "pt_BR": "Minérios enviados na semana@nQuem envia mais material da@nmina numa semana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:63",
       "key": 126,
       "en": "Marathon Miner Rank@nWho can mine the most@ndifferent types of material@nin one trip to the mine?",
-      "pt_BR": "Ranking de maratona de mina@nQuem consegue minerar mais@ntipos de materiais em@numa só ida à mina?"
+      "pt_BR": "Maratona na mina@nQuem tira mais tipos de@nmaterial numa só ida à mina?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:64",
       "key": 127,
       "en": "Mine Pitfall Finder Rank@nCumulative Rank@nWho has fallen into the most@npitfalls in the mine?",
-      "pt_BR": "Ranking de buracos da mina@nRanking acumulado@nQuem caiu em mais buracos@nna mina?"
+      "pt_BR": "Tombos na mina@nRanking acumulado@nQuem caiu em mais buracos na@nmina?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:65",
       "key": 128,
       "en": "Master Chef Rank@nCumulative Rank@nWho has cooked@nthe most dishes?",
-      "pt_BR": "Ranking de mestre-cuca@nRanking acumulado@nQuem preparou mais pratos?"
+      "pt_BR": "Mestre-cuca@nRanking acumulado@nQuem preparou mais pratos?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:66",
       "key": 129,
       "en": "Lousy Chef Rank@nWho made the most failed@ndishes in a week?",
-      "pt_BR": "Ranking de péssimos chefs@nQuem fez mais pratos ruins@nem uma semana?"
+      "pt_BR": "Desastre na cozinha@nQuem erra mais receitas numa@nsemana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:67",
       "key": 130,
       "en": "Well-Fed Rancher Rank@nWho can recover the most@nFullness in a day?",
-      "pt_BR": "Ranking de boa alimentação@nQuem recuperou mais saciedade@nem um dia?"
+      "pt_BR": "Fazendeiro bem alimentado@nQuem recupera mais Saciedade@nnum dia?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:68",
       "key": 131,
       "en": "Wonderfuls Collection Rank@nWho currently has the most@nWonderfuls?",
-      "pt_BR": "Ranking de pedras maravilhosas@nQuem tem mais pedras@nmaravilhosas no momento?"
+      "pt_BR": "Coleção de Maravilhas@nQuem tem mais Maravilhas no@nmomento?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:69",
       "key": 132,
       "en": "Natto Collector Rank@nWho currently has@nthe most Natto?",
-      "pt_BR": "Ranking de coleção de natto@nQuem tem mais natto agora?"
+      "pt_BR": "Coleção de natto@nQuem tem mais natto agora?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:70",
       "key": 133,
       "en": "Weekly Dish Shipment Rank@nWho can ship the most@ndishes in a week?",
-      "pt_BR": "Ranking semanal de pratos@nQuem pode enviar mais pratos@nem uma semana?"
+      "pt_BR": "Pratos enviados na semana@nQuem envia mais pratos numa@nsemana?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:71",
       "key": 134,
       "en": "Popularity Rank@nWho is the most liked by@nthe island's residents?",
-      "pt_BR": "Ranking de popularidade@nQuem é o mais querido pelos@nmoradores da ilha?"
+      "pt_BR": "Popularidade@nDe quem o pessoal da ilha mais@ngosta?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:72",
       "key": 135,
       "en": "Flirt Rank@nWho is the most liked by@nmembers of the opposite sex@non the island?",
-      "pt_BR": "Ranking de paquera@nQuem é o mais querido pelas@npessoas do sexo oposto@nna ilha?"
+      "pt_BR": "Paquera@nQuem é a pessoa mais querida@nentre os moradores do sexo@noposto?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:73",
       "key": 136,
       "en": "Birthday Gifter Rank@nCumulative Rank@nWho has given the most@nbirthday presents to@nisland residents?",
-      "pt_BR": "Ranking de presentes@nRanking acumulado@nQuem deu mais presentes de@naniversário aos moradores?"
+      "pt_BR": "Presentes de aniversário@nRanking acumulado@nQuem mais deu presentes de@naniversário na ilha?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:74",
@@ -75390,7 +75390,7 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:76",
       "key": 139,
       "en": "<string> Weekly Rank Count ",
-      "pt_BR": "Contagem semanal: <string> "
+      "pt_BR": "Contagem semanal: <string>"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:77",
@@ -75402,7 +75402,7 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:78",
       "key": 200,
       "en": "You can't use the phone with@na full Rucksack.@w",
-      "pt_BR": "Não dá para usar o telefone@ncom a mochila cheia.@w"
+      "pt_BR": "A mochila tá cheia. Primeiro@nabra espaço pra usar o@ntelefone.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:79",
@@ -75432,7 +75432,7 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:83",
       "key": 205,
       "en": "Register/Update Rankings  ",
-      "pt_BR": "Registrar/Atualizar ranking  "
+      "pt_BR": "Inscrever/Atualizar ranking"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:84",
@@ -75444,7 +75444,7 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:85",
       "key": 207,
       "en": "Explanation",
-      "pt_BR": "Explicação"
+      "pt_BR": "Como funciona"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:86",
@@ -75462,61 +75462,61 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:88",
       "key": 210,
       "en": "Info updated. No new Weekly@nRankings info available;@nyour Weekly Rankings info@nis already current.@w",
-      "pt_BR": "Informações atualizadas.@nNão há novos dados do ranking@nsemanal. Seus dados já@nestão atualizados.@w"
+      "pt_BR": "Dados atualizados.@nO ranking semanal continua o@nmesmo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:89",
       "key": 211,
       "en": "You haven't registered to@nenter the rankings for this@nweek yet. Select \"Register/@nUpdate Ranking\" to register.",
-      "pt_BR": "Você ainda não se registrou@nno ranking desta semana.@nEscolha \"Registrar/Atualizar@nranking\" para se registrar."
+      "pt_BR": "Você ainda não tá no ranking@ndesta semana. Pra entrar,@nescolha@n\"Inscrever/Atualizar ranking\"."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:90",
       "key": 212,
       "en": "You are now registered for@nthis week's Weekly Rankings.@nGetting results from last@nweek's Weekly Rankings...@w",
-      "pt_BR": "Você se registrou no ranking@ndesta semana.@nBuscando os resultados@nda semana passada...@w"
+      "pt_BR": "Inscrição feita pro ranking@ndesta semana. Buscando o@nresultado da semana passada...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:91",
       "key": 213,
       "en": "You have won a prize at the@n@! weekly Rank.@w",
-      "pt_BR": "Você ganhou um prêmio no@nranking semanal @!.@w"
+      "pt_BR": "Você ganhou um prêmio no@nranking semanal:@n@!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:92",
       "key": 214,
       "en": "You receive \"@!\"@nas a prize.@w",
-      "pt_BR": "Você ganhou \"@!\"@ncomo prêmio.@w"
+      "pt_BR": "Seu prêmio é@n\"@!\".@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:93",
       "key": 215,
       "en": "The Weekly Rankings you@nregistered for last week@nhave been judged.@w",
-      "pt_BR": "Já saíram os resultados dos@nrankings em que se registrou@nna semana passada.@w"
+      "pt_BR": "Saíram os resultados dos@nrankings da semana passada em@nque você entrou.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:94",
       "key": 216,
       "en": "You haven't registered for@nthis week's Weekly Rankings.@w",
-      "pt_BR": "Você não se registrou no@nranking desta semana.@w"
+      "pt_BR": "Você ainda não entrou nos@nrankings desta semana.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:95",
       "key": 217,
       "en": "Do you want to update ranking@ninformation and register for@nthis week's Weekly Rankings?@w",
-      "pt_BR": "Quer atualizar os rankings@ne se registrar nos rankings@ndesta semana?@w"
+      "pt_BR": "Atualizar os dados e entrar@nnos rankings desta semana?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:96",
       "key": 218,
       "en": "Registration Complete.@nWeekly Ranking info updated.@w",
-      "pt_BR": "Registro concluído.@nRanking semanal atualizado.@w"
+      "pt_BR": "Inscrição feita.@nRanking semanal atualizado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:97",
       "key": 219,
       "en": "Come back again to register.@w",
-      "pt_BR": "Volte depois para o registro.@w"
+      "pt_BR": "Volte mais tarde pra se@ninscrever.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:98",
@@ -75534,19 +75534,19 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:100",
       "key": 222,
       "en": "You can't voice chat if your@nfriend roster is empty.@nDo you still want to connect?",
-      "pt_BR": "Não dá para conversar por voz@ncom a lista de amigos vazia.@nAinda quer se conectar?"
+      "pt_BR": "Sem amigos na lista, não dá@npra falar por voz. Conectar@nmesmo assim?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:101",
       "key": 223,
       "en": "You do not have a friend code.@nYou cannot enter without@na friend code.@w",
-      "pt_BR": "Você não tem código de amigo.@nNão é possível entrar sem@num código de amigo.@w"
+      "pt_BR": "Você precisa de um código de@namigo pra entrar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:102",
       "key": 230,
       "en": "The friend roster is full.@nTry again after making@nspace on the friend roster.",
-      "pt_BR": "A lista de amigos está cheia.@nTente novamente depois de@nliberar espaço na lista."
+      "pt_BR": "Sua lista de amigos tá cheia.@nAbra espaço e tente de novo."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:103",
@@ -75564,25 +75564,25 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:105",
       "key": 233,
       "en": "Found @! from@n@# Ranch.@nDo you want to exchange@nfriend codes with this person?",
-      "pt_BR": "Encontramos @! da@nFazenda @#.@nQuer trocar códigos de amigo@ncom essa pessoa?"
+      "pt_BR": "Achei @! da@nFazenda @#.@nQuer trocar códigos de amigo?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:106",
       "key": 234,
       "en": "Confirming that the other@nperson wants to exchange@nfriend codes.@nPlease wait a moment.",
-      "pt_BR": "Confirmando se a outra pessoa@nquer trocar códigos de amigo.@nAguarde um momento."
+      "pt_BR": "Vendo se a outra pessoa aceita@ntrocar os códigos. Aguarde."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:107",
       "key": 235,
       "en": "You exchanged friend codes@nwith @!.",
-      "pt_BR": "Você trocou códigos de amigo@ncom @!."
+      "pt_BR": "Você trocou códigos com@n@!."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:108",
       "key": 236,
       "en": "Registration of @!'s@nfriend code failed. This@nfriend code is already in your@nfriend roster, or your@nfriend roster is full.",
-      "pt_BR": "Falha ao registrar o código@nde @!. Esse código@njá está na sua lista ou@na lista está cheia."
+      "pt_BR": "Não deu pra salvar o código de@n@!. O código já tá na@nlista ou sua lista tá cheia."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:109",
@@ -75600,19 +75600,19 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:111",
       "key": 239,
       "en": "Waiting for someone@nwho is searching...",
-      "pt_BR": "Aguardando alguém que@nesteja procurando..."
+      "pt_BR": "Aguardando alguém que esteja@nprocurando..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:112",
       "key": 240,
       "en": "Searching for someone@nwho is waiting...",
-      "pt_BR": "Procurando alguém que@nesteja aguardando..."
+      "pt_BR": "Procurando alguém que esteja@nesperando..."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:113",
       "key": 250,
       "en": "Cannot add any more friends.@nIf you want to add friends,@nplease delete existing ones.@w",
-      "pt_BR": "Não dá para adicionar amigos.@nPara adicionar novos amigos,@nexclua os existentes.@w"
+      "pt_BR": "A lista tá cheia. Remova@nalguém pra adicionar mais@namigos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:114",
@@ -75630,7 +75630,7 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:116",
       "key": 253,
       "en": "Delete an entry from the@nfriend roster first.@w",
-      "pt_BR": "Exclua um amigo da lista@nprimeiro.@w"
+      "pt_BR": "Primeiro remova alguém da@nlista de amigos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:117",
@@ -75654,115 +75654,115 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:120",
       "key": 300,
       "en": "There are 2 kinds of Rankings:@nFixed Rankings and@nWeekly Rankings.@nThe Fixed Rankings are always@nthe same, and are updated@nevery time you select @n\"Register/Update Rankings.\"",
-      "pt_BR": "Há dois tipos de ranking:@nrankings permanentes e@nrankings semanais.@nOs permanentes não mudam e@nsão atualizados toda vez que@nvocê escolhe@n\"Registrar/Atualizar ranking\"."
+      "pt_BR": "Há rankings permanentes e@nsemanais. Os permanentes têm@nsempre as mesmas categorias.@nPra atualizá-los, escolha@n\"Inscrever/Atualizar ranking\"."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:121",
       "key": 301,
       "en": "The Weekly Rankings, on the@nother hand, change every week.@nThey may involve things you've@naccomplished in a day, a week,@na season, or even over your@nentire ranching career@n(cumulative ranks).",
-      "pt_BR": "Já os rankings semanais@nmudam toda semana.@nPodem envolver suas conquistas@nem um dia, semana, estação ou@nmesmo toda sua carreira como@nfazendeiro@n(rankings acumulados)."
+      "pt_BR": "Os rankings semanais mudam a@ncada semana. Podem contar o@nque você fez num dia, numa@nsemana, numa estação ou desde@nque começou na fazenda. Estes@núltimos são os acumulados."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:122",
       "key": 302,
       "en": "To participate in any@nrankings, you first have to@nregister by selecting@n\"Register/Update Rankings.\"@nThen when you want to submit@nyour records for the Weekly@nand Fixed rankings, select@n\"Submit My Records.\"",
-      "pt_BR": "Para participar de um ranking,@nprimeiro deve se registrar@ncom a opção@n\"Registrar/Atualizar ranking\".@nQuando quiser enviar recordes@ndos rankings semanais ou@npermanentes, selecione@n\"Enviar meus recordes\"."
+      "pt_BR": "Pra entrar nos rankings, use@n\"Inscrever/Atualizar ranking\".@nDepois, escolha@n\"Enviar meus recordes\"@npra mandar seus resultados."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:123",
       "key": 303,
       "en": "If you get a better record@nlater in the week and want to@nre-submit your records, that's@nfine. Just select \"Submit My@nRecords\" again.@nRemember, though, that you@ncan only re-submit your@nrecords once per day.",
-      "pt_BR": "Se conseguir um recorde melhor@nna semana e quiser reenviá-lo,@ntudo bem. Selecione de novo@n\"Enviar meus recordes\".@nMas lembre-se: só pode@nreenviar seus recordes@numa vez ao dia."
+      "pt_BR": "Bateu seu recorde durante a@nsemana? Pode mandar de novo@ncom a opção@n\"Enviar meus recordes\".@nDá pra fazer isso uma vez por@ndia."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:124",
       "key": 304,
       "en": "The Weekly Rankings are@ncalculated at the end of every@nweek. This takes about 8@nhours. While it is happening,@nyou won't be able to submit@nany new records for the@nrankings.",
-      "pt_BR": "Os rankings semanais são@ncalculados no fim da semana.@nIsso leva cerca de 8 horas.@nDurante esse processo,@nnão é possível enviar@nnovos recordes para os@nrankings."
+      "pt_BR": "No fim de cada semana, o jogo@nleva cerca de oito horas pra@nfechar os rankings. Nesse@nperíodo, não dá pra mandar@nrecordes novos."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:125",
       "key": 305,
       "en": "Once the Weekly Rankings@nare calculated, you'll want@nto select \"Register/Update@nRankings\" again to update@nyour ranking information.@nThen select \"View Rankings\" to@nsee how you did!",
-      "pt_BR": "Quando os rankings semanais@nforem calculados, selecione@n\"Registrar/Atualizar ranking\"@nnovamente para atualizar@nas informações do ranking.@nDepois vá em \"Ver rankings\"@npara conferir sua colocação!"
+      "pt_BR": "Quando saírem os resultados,@nuse@n\"Inscrever/Atualizar ranking\".@nDepois, vá em \"Ver rankings\"@npra ver sua colocação!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:126",
       "key": 306,
       "en": "Rank high enough and you may@neven get a great prize!@nWhen you update your ranking@ninformation at the end of the@nweek, you'll also get the@ninformation for the next@nweek's Weekly Rankings!",
-      "pt_BR": "Se tiver uma boa colocação,@npoderá ganhar um ótimo prêmio!@nAo atualizar os rankings@nno final da semana, receberá@ntambém as informações dos@nrankings da próxima semana!"
+      "pt_BR": "Uma boa colocação pode render@num prêmio! Ao atualizar no fim@nda semana, você já descobre@nquais serão os rankings novos."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:127",
       "key": 307,
       "en": "A lot of Weekly Rankings@ninvolve competing for@nweekly goals such as who@ncan ship the most turnips in a@nweek or who can ship the most@nfish.",
-      "pt_BR": "Muitos rankings semanais@nenvolvem metas como@nver quem envia mais nabos@nem uma semana ou quem envia@nmais peixes."
+      "pt_BR": "Muitos rankings da semana têm@nmetas, como enviar mais nabos@nou peixes que os outros."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:128",
       "key": 308,
       "en": "For these types of rankings,@nit will start counting after@nyou select@n\"Register/Update Rankings.\"",
-      "pt_BR": "Esses tipos de ranking@ncomeçam a contar depois@nque você escolhe@n\"Registrar/Atualizar ranking\"."
+      "pt_BR": "Nesses rankings, a contagem só@ncomeça depois que você usa@n\"Inscrever/Atualizar ranking\"."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:129",
       "key": 309,
       "en": "So you're much better off@nregistering and updating@nyour rankings early in the@nweek. This will give you@nthe most time to compete@nfor weekly goals!",
-      "pt_BR": "Por isso, é melhor registrar@ne atualizar os rankings no@ncomeço da semana. Assim@nterá mais tempo para atingir@nas metas semanais!"
+      "pt_BR": "Inscreva-se e atualize logo no@ncomeço da semana. Assim você@ntem mais tempo pra competir!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:130",
       "key": 310,
       "en": "For example, if you ship 300@nturnips on Tuesday,@nbut don't register until@nWednesday, none of those@nturnips that you shipped on@nTuesday will count towards@nthe Weekly Rankings!",
-      "pt_BR": "Por exemplo, se enviar 300@nnabos na terça-feira, mas só@nse registrar na quarta-feira,@nnenhum dos nabos enviados@nna terça será contado nos@nrankings semanais!"
+      "pt_BR": "Por exemplo, se enviar 300@nnabos na terça e só entrar no@nranking na quarta, nada do que@nenviou na terça vai contar."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:131",
       "key": 311,
       "en": "Also, if you haven't selected@n\"Register/Update Rankings\" in@na week, then your current@nranking listings will be out@nof date. So remember to select@n\"Register/Update Rankings\"@nbefore you start trying to win@nthose Weekly Rankings!",
-      "pt_BR": "Além disso, se não escolher@n\"Registrar/Atualizar ranking\"@ndurante uma semana, seus@nrankings ficarão antigos.@nLembre-se de selecionar@n\"Registrar/Atualizar ranking\"@nantes de disputar esses@nrankings semanais!"
+      "pt_BR": "Se passar uma semana sem@natualizar, sua lista fica@ndesatualizada. Antes de@ndisputar os rankings, escolha@n\"Inscrever/Atualizar ranking\"."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:132",
       "key": 1000,
       "en": "You can't use the phone while@nyou're holding something.@w",
-      "pt_BR": "Não dá para usar o telefone@nsegurando alguma coisa.@w"
+      "pt_BR": "Não dá pra usar o telefone com@nas mãos ocupadas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:0",
       "key": 1,
       "en": "Your Nintendo Wi-Fi Connection@nUser Information may have been@nerased. Check your connection@nsettings. For help, visit@nsupport.nintendo.com.",
-      "pt_BR": "Seus dados da conexão@nWi-Fi da Nintendo podem ter@nsido apagados. Confira as@nconfigurações da conexão.@nAjuda: support.nintendo.com."
+      "pt_BR": "Os dados da Nintendo WFC podem@nter sido apagados. Confira as@nconfigurações da conexão.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:1",
       "key": 2,
       "en": "Connect to Nintendo@nWi-Fi Connection?",
-      "pt_BR": "Conectar à Conexão@nWi-Fi da Nintendo?"
+      "pt_BR": "Conectar à Nintendo WFC?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:2",
       "key": 3,
       "en": "Nintendo WFC treats your@nNintendo DS Game Card and@nNintendo DS as a set. Save@nthis Nintendo DS system's@nNintendo WFC User Information@nto this Game Card and connect@nto Nintendo WFC?",
-      "pt_BR": "A CWF da Nintendo trata o@ncartucho e o Nintendo DS@ncomo um conjunto. Salvar@nos dados de usuário da CWF@ndeste Nintendo DS no@ncartucho e conectar à CWF@nda Nintendo?"
+      "pt_BR": "A Nintendo WFC usa o console e@no cartucho como um par. Salvar@nos dados da conexão deste@nNintendo DS no cartucho e@nconectar à Nintendo WFC?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:3",
       "key": 4,
       "en": "Nintendo WFC User Information@nfor this Nintendo DS has been @nsaved to the Game Card. From@nnow on, please use this@nNintendo DS to connect to@nNintendo WFC.",
-      "pt_BR": "Os dados de usuário da CWF@ndeste Nintendo DS foram@nsalvos no cartucho.@nDe agora em diante, use este@nNintendo DS para se conectar@nà CWF da Nintendo."
+      "pt_BR": "Os dados da Nintendo WFC deste@nconsole foram salvos no@ncartucho. De agora em diante,@nuse este DS pra se conectar."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:4",
       "key": 5,
       "en": "Unable to connect to Nintendo@nWFC because the Nintendo WFC@nUser Information from the@nNintendo DS and the Game Card@ndo not match.",
-      "pt_BR": "Não foi possível conectar à@nCWF da Nintendo. Os dados@nde usuário da CWF do@nNintendo DS são diferentes@ndos dados do cartucho."
+      "pt_BR": "Falha ao conectar. Os dados da@nNintendo WFC no console são@ndiferentes dos dados no@ncartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:5",
       "key": 6,
       "en": "Update Nintendo WFC User@nInformation saved on the Game@nCard? When you update your@nNintendo WFC User Information,@nyou will lose all data that@nwas used to connect to@nNintendo WFC.",
-      "pt_BR": "Atualizar os dados de usuário@nda CWF salvos no cartucho?@nAo atualizar esses dados,@nvocê perderá todos os dados@nusados para se conectar à@nCWF da Nintendo."
+      "pt_BR": "Atualizar os dados da Nintendo@nWFC no cartucho? Isso apaga os@ndados usados antes pra se@nconectar."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:6",
@@ -75774,37 +75774,37 @@
       "id": "rom/mes/MessageDataUS.bin!126!text:7",
       "key": 8,
       "en": "Connecting to Nintendo WFC...@nPlease wait a moment...",
-      "pt_BR": "Conectando à CWF...@nAguarde um momento..."
+      "pt_BR": "Conectando à Nintendo WFC...@nAguarde."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:8",
       "key": 9,
       "en": "You cannot access Nintendo WFC@nusing this user name. Please@nchange your user name and@ntry again.",
-      "pt_BR": "Não é possível acessar a CWF@ncom este nome de usuário.@nMude seu nome de usuário e@ntente novamente."
+      "pt_BR": "Esse nome de usuário não é@naceito pela Nintendo WFC.@nEscolha outro e tente de novo."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:9",
       "key": 10,
       "en": "OK to disconnect from@nNintendo WFC?",
-      "pt_BR": "Desconectar da CWF@n da Nintendo?"
+      "pt_BR": "Desconectar da Nintendo WFC?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:10",
       "key": 11,
       "en": "Disconnecting from@nNintendo WFC.",
-      "pt_BR": "Desconectando da@nCWF da Nintendo."
+      "pt_BR": "Desconectando da Nintendo WFC."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:11",
       "key": 12,
       "en": "You have been disconnected@nfrom Nintendo WFC.",
-      "pt_BR": "Você foi desconectado da@nCWF da Nintendo."
+      "pt_BR": "Você saiu da Nintendo WFC."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:12",
       "key": 20,
       "en": "Cannot connect to Nintendo@nWFC because Wi-Fi User@nInformation on the Game@nCard is corrupted.@n",
-      "pt_BR": "Não foi possível conectar à@nCWF da Nintendo. Os dados@nde usuário da conexão Wi-Fi@ndo cartucho estão corrompidos.@n"
+      "pt_BR": "Não deu pra conectar. Os dados@nda Nintendo WFC no cartucho@nestão corrompidos.@n"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:13",
@@ -75828,7 +75828,7 @@
       "id": "rom/mes/MessageDataUS.bin!126!text:16",
       "key": 24,
       "en": "Data is subject to change@nwithout notice during@nconnection mode. Don't turn@npower OFF while connecting.",
-      "pt_BR": "Os dados podem mudar sem aviso@ndurante o modo de conexão.@nNão desligue o console@nenquanto estiver conectado."
+      "pt_BR": "Os dados da conexão podem@nmudar sem aviso. Enquanto a@nconexão estiver ativa, não@ndesligue o console."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:17",
@@ -75840,19 +75840,19 @@
       "id": "rom/mes/MessageDataUS.bin!126!text:18",
       "key": 26,
       "en": "Cannot write data.@nPlease turn power OFF@nand reinsert Game Card.",
-      "pt_BR": "Não foi possível salvar dados.@nDesligue o console e@nreinsira o cartucho."
+      "pt_BR": "Não deu pra salvar os dados.@nDesligue o console e recoloque@no cartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:19",
       "key": 27,
       "en": "Unable to read data.@nPlease turn power OFF@nand reinsert Game Card.",
-      "pt_BR": "Não foi possível ler dados.@nDesligue o console e@nreinsira o cartucho."
+      "pt_BR": "Não deu pra ler os dados.@nDesligue o console e recoloque@no cartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:20",
       "key": 28,
       "en": "Confirming rank.@nPlease wait.",
-      "pt_BR": "Confirmando classificação.@nAguarde."
+      "pt_BR": "Conferindo a colocação.@nAguarde."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:21",
@@ -75864,79 +75864,79 @@
       "id": "rom/mes/MessageDataUS.bin!126!text:22",
       "key": 30,
       "en": "Friend roster successfully@ntransferred. However, your@nfriend code has changed. Your@nfriends will need to enter@nyour new friend code before@nyou can connect to them.",
-      "pt_BR": "Lista de amigos transferida@ncom sucesso. Porém, seu código@nde amigo mudou. Seus amigos@nprecisam registrar seu novo@ncódigo antes de você poder@nse conectar a eles."
+      "pt_BR": "A lista de amigos foi copiada,@nmas o seu código mudou. Seus@namigos precisam salvar o@ncódigo novo pra jogar com@nvocê."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:23",
       "key": 31,
       "en": "Wi-Fi User Information, Rank,@nand friend roster need to be@ninitialized. Connect to@nNintendo WFC and@ninitialize data?",
-      "pt_BR": "Os dados da conexão Wi-Fi,@nos rankings e a lista de@namigos precisam ser iniciados.@nConectar à CWF da Nintendo e@niniciar os dados?"
+      "pt_BR": "A conexão Wi-Fi, os rankings e@na lista de amigos precisam ser@npreparados. Conectar à@nNintendo WFC e preparar os@ndados?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:24",
       "key": 100,
       "en": "Unable to connect to Nintendo@nWFC. For help, check the@nsoftware Instruction Booklet,@nor visit support.nintendo.com.",
-      "pt_BR": "Não foi possível conectar à@nCWF da Nintendo. Para ajuda,@nconsulte o manual do jogo ou@nacesse support.nintendo.com."
+      "pt_BR": "Não deu pra conectar à@nNintendo WFC. Veja o manual do@njogo ou acesse@nsupport.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:25",
       "key": 101,
       "en": "Either Nintendo WFC is@nexperiencing high traffic@nvolumes or the service is@ndown. Please try again later.@nFor help, visit@nsupport.nintendo.com.",
-      "pt_BR": "A CWF da Nintendo está@ncongestionada ou fora do ar.@nTente novamente mais tarde.@nPara obter ajuda, acesse@nsupport.nintendo.com."
+      "pt_BR": "A Nintendo WFC pode estar@nocupada ou fora do ar. Tente@nmais tarde.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:26",
       "key": 102,
       "en": "This Nintendo WFC ID was@nremoved because it was@ninactive for a long time.@nFor help, visit@nsupport.nintendo.com.",
-      "pt_BR": "Este ID da CWF da Nintendo foi@nremovido por ficar inativo@ndurante muito tempo.@nPara obter ajuda, acesse@nsupport.nintendo.com."
+      "pt_BR": "Seu ID da Nintendo WFC foi@nremovido por inatividade.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:27",
       "key": 103,
       "en": "Nintendo WFC service for@nthis software has been @ndiscontinued. Visit@nsupport.nintendo.com for a@nlist of current Nintendo WFC-@ncompatible software.",
-      "pt_BR": "O serviço CWF da Nintendo@nfoi descontinuado neste jogo.@nAcesse support.nintendo.com@npara ver a lista atual de@njogos compatíveis com a CWF@nda Nintendo."
+      "pt_BR": "A Nintendo WFC foi encerrada@npra este jogo. Confira os@njogos compatíveis em@nsupport.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:28",
       "key": 104,
       "en": "The access point is busy. You@ncannot connect. Try again@nlater. For help, visit@nsupport.nintendo.com.",
-      "pt_BR": "O ponto de acesso está ocupado@nNão dá para se conectar.@nTente mais tarde.@nAjuda: support.nintendo.com."
+      "pt_BR": "O ponto de acesso tá ocupado.@nTente se conectar mais tarde.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:29",
       "key": 105,
       "en": "No access point in range.@nPlease try again when closer@nto an access point. For help,@nvisit support.nintendo.com.",
-      "pt_BR": "Nenhum ponto de acesso ao@nalcance. Aproxime-se de um@ne tente de novo. Ajuda:@nsupport.nintendo.com."
+      "pt_BR": "Nenhum ponto de acesso por@nperto. Aproxime-se de um e@ntente de novo.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:30",
       "key": 106,
       "en": "No compatible access point in@nrange. Check your connection@nsettings and try again.@nFor help, visit@nsupport.nintendo.com.",
-      "pt_BR": "Nenhum ponto de acesso@ncompatível ao alcance.@nConfira as configurações@ne tente de novo. Ajuda:@nsupport.nintendo.com."
+      "pt_BR": "Nenhum ponto de acesso@ncompatível por perto. Confira@nas configurações e tente de@nnovo.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:31",
       "key": 107,
       "en": "Unable to connect to the@nNintendo Wi-Fi USB Connector.@nConfirm connection settings@nin the Nintendo WFC setup.@nFor help, visit@nsupport.nintendo.com.",
-      "pt_BR": "Não foi possível conectar ao@nUSB Wi-Fi da Nintendo.@nConfira as configurações de@nconexão na tela da CWF.@nPara obter ajuda, acesse@nsupport.nintendo.com."
+      "pt_BR": "Não deu pra conectar ao@nadaptador USB Wi-Fi da@nNintendo. Confira as opções de@nconexão da Nintendo WFC.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:32",
       "key": 108,
       "en": "Unable to connect to@nNintendo WFC. Confirm@nconnection settings and access@npoint settings. For help,@nvisit support.nintendo.com.",
-      "pt_BR": "Não foi possível conectar à@nCWF da Nintendo. Confira as@nconfigurações da conexão e@ndo ponto de acesso. Ajuda:@nsupport.nintendo.com."
+      "pt_BR": "Não deu pra conectar à@nNintendo WFC. Confira as@nopções de conexão e do ponto@nde acesso.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:33",
       "key": 109,
       "en": "There is no response. Either@nthe player is not connected@nto Nintendo WFC or you have@nbeen removed from the@nplayer's friend roster.",
-      "pt_BR": "Sem resposta. O jogador não@nestá conectado à CWF da@nNintendo ou removeu você@nda lista de amigos."
+      "pt_BR": "Sem resposta. O jogador tá@nfora da Nintendo WFC ou@nremoveu você da lista de@namigos."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:34",
       "key": 110,
       "en": "Communication error. You have@nbeen disconnected from@nNintendo WFC. For help, visit@nsupport.nintendo.com.",
-      "pt_BR": "Erro de comunicação. Você foi@ndesconectado da CWF da@nNintendo. Para obter ajuda,@nacesse support.nintendo.com."
+      "pt_BR": "Erro de comunicação. Você saiu@nda Nintendo WFC.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!126!text:35",
@@ -77166,7 +77166,7 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:202",
       "key": 202,
       "en": "Make how many?",
-      "pt_BR": "Fazer quantos?"
+      "pt_BR": "Quantas porções?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:203",
@@ -77178,7 +77178,7 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:204",
       "key": 204,
       "en": "No saved data",
-      "pt_BR": "Nenhum dado salvo"
+      "pt_BR": "Sem jogo salvo"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:205",
@@ -77370,19 +77370,19 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:236",
       "key": 236,
       "en": "Unable to read data. Turn@npower OFF and reinsert@nthe Game Card.",
-      "pt_BR": "Não foi possível ler os dados.@nDesligue o console e@nreinsira o cartucho."
+      "pt_BR": "Não deu pra ler os dados.@nDesligue o console e recoloque@no cartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:237",
       "key": 237,
       "en": "Your Nintendo WFC User@nInformation may have been@nerased.",
-      "pt_BR": "Seus dados de usuário da CWF@nda Nintendo podem ter@nsido apagados."
+      "pt_BR": "Seus dados da Nintendo WFC@npodem ter sido apagados."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:238",
       "key": 238,
       "en": "Check your connection@nsettings. For help, visit@nsupport.nintendo.com.",
-      "pt_BR": "Confira as configurações@nda conexão. Para obter ajuda,@nacesse support.nintendo.com."
+      "pt_BR": "Confira as configurações da@nconexão.@nAjuda: support.nintendo.com."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:239",
@@ -77418,19 +77418,19 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:244",
       "key": 244,
       "en": "Are you sure you want to@ndelete @! from your@nfriend roster?",
-      "pt_BR": "Tem certeza de que quer@nremover @! da sua@nlista de amigos?"
+      "pt_BR": "Remover @! da sua@nlista de amigos?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:245",
       "key": 245,
       "en": "You must save your game to@nproceed. Save your game now?",
-      "pt_BR": "Você deve salvar o jogo para@ncontinuar. Salvar agora?"
+      "pt_BR": "Salve o jogo pra continuar.@nSalvar agora?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:246",
       "key": 246,
       "en": "Data will be saved without@nnotice during Nintendo@nWi-Fi Connection mode.@nDon't touch the DS Card@nor turn power OFF.",
-      "pt_BR": "Os dados serão salvos sem@naviso durante a conexão@nWi-Fi da Nintendo.@nNão toque no cartucho nem@ndesligue o console."
+      "pt_BR": "O jogo salva sem aviso durante@na conexão à Nintendo WFC. Não@ndesligue o console nem mexa no@ncartucho."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:247",
@@ -77466,7 +77466,7 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:252",
       "key": 252,
       "en": "Congratulations! You ranked@n#@# in the@n@!@nYou won a prize!",
-      "pt_BR": "Parabéns! Você ficou na@nposição #@# em@n@!@nVocê ganhou um prêmio!"
+      "pt_BR": "Parabéns! Você ficou em@n#@# no ranking@n@!.@nVocê ganhou um prêmio!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:253",
@@ -77478,13 +77478,13 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:254",
       "key": 254,
       "en": "Currently calculating this@nweek's rankings. Cannot submit@nnew records or update rankings@nat this time. @nRankings are calculated@nevery Saturday from@n6:00 a.m. to 2:00 p.m. (PST).",
-      "pt_BR": "Calculando os rankings@ndesta semana. Não dá para@nenviar recordes nem atualizar@nrankings neste momento.@nOs rankings são calculados@ntodo sábado, das 6h às 14h@n(horário do Pacífico)."
+      "pt_BR": "Os rankings fecham no sábado,@ndas 6h às 14h no horário do@nPacífico. Durante o cálculo,@nnão dá pra mandar recordes nem@natualizar o ranking."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:255",
       "key": 255,
       "en": "You have already submitted@nyour records once today.@nPlease wait until tomorrow to@nsubmit your records again.@nYou may only submit your@nrecords once per day.",
-      "pt_BR": "Você já enviou seus recordes@nhoje. Espere até amanhã@npara reenviar seus recordes.@nSó é possível enviar seus@nrecordes uma vez por dia."
+      "pt_BR": "Você já mandou seus recordes@nhoje. Dá pra mandar de novo@namanhã."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:256",
@@ -77502,7 +77502,7 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:258",
       "key": 258,
       "en": "Communication failed.@nPlease try again.",
-      "pt_BR": "Falha na comunicação.@nTente novamente."
+      "pt_BR": "Falha na comunicação. Tente de@nnovo."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:259",
