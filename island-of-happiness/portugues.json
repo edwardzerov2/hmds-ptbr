@@ -6,31 +6,31 @@
       "id": "rom/mes/MessageDataUS.bin!0!text:0",
       "key": 0,
       "en": "@! doesn't like it.@nI can't brush @!...@w",
-      "pt_BR": "@! não gostou.@nNão posso escovar @!...@w"
+      "pt_BR": "@! não gostou.@nMelhor parar de escovar@n@!...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!0!text:1",
       "key": 1,
       "en": "@! is pregnant.@nI should leave her@nalone for now.@w",
-      "pt_BR": "@! está prenhe.@nMelhor deixá-la quieta@npor enquanto.@w"
+      "pt_BR": "@! tá prenhe.@nMelhor não mexer com ela por@nenquanto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!1!text:0",
       "key": 0,
       "en": "@! is sick, so I'll@nlet her rest...@w",
-      "pt_BR": "@! está doente.@nVou deixá-la descansar...@w"
+      "pt_BR": "@! tá doente. Vou@ndeixar ela descansar...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!1!text:1",
       "key": 1,
       "en": "@! is pregnant.@nI'll leave her alone for now.@w",
-      "pt_BR": "@! está prenhe.@nVou deixá-la quieta por ora.@w"
+      "pt_BR": "@! tá prenhe.@nMelhor deixar ela quietinha.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!1!text:2",
       "key": 2,
       "en": "@! is still just a baby.@nWe can't shear her yet.@w",
-      "pt_BR": "@! ainda é filhote.@nNão posso tosquiá-la ainda.@w"
+      "pt_BR": "@! ainda é filhote.@nÉ cedo pra tosquiar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!1!text:3",
@@ -42,61 +42,61 @@
       "id": "rom/mes/MessageDataUS.bin!1!text:4",
       "key": 4,
       "en": "The Rucksack is full.@nThere is no room for wool.@w",
-      "pt_BR": "A mochila está cheia.@nNão há espaço para a lã.@w"
+      "pt_BR": "Mochila cheia.@nNão cabe mais lã.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!1!text:5",
       "key": 5,
       "en": "I can only shear sheep when@nthey're in the barn.@w",
-      "pt_BR": "Só posso tosquiar as ovelhas@nquando estão no celeiro.@w"
+      "pt_BR": "Só dá pra tosquiar as ovelhas@ndentro do celeiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!2!text:0",
       "key": 0,
       "en": "I can't take @!@noff the ranch...@w",
-      "pt_BR": "Não posso levar @!@npara fora da fazenda...@w"
+      "pt_BR": "Não dá pra sair da fazenda com@n@!...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!2!text:1",
       "key": 1,
       "en": "I can't bring @!@nin here....@w",
-      "pt_BR": "Não posso trazer @!@naqui para dentro....@w"
+      "pt_BR": "Não dá pra entrar aqui com@n@!...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!2!text:2",
       "key": 2,
       "en": "@! is resisting. I guess@n@! doesn't want to move.@w",
-      "pt_BR": "@! está resistindo.@nAcho que @! não quer ir.@w"
+      "pt_BR": "@! fincou os pés.@nParece que @! não quer@nsair do lugar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!2!text:3",
       "key": 3,
       "en": "I can't take @! to@nthe rice field...@w",
-      "pt_BR": "Não posso levar @!@nao arrozal...@w"
+      "pt_BR": "Não dá pra levar @!@npro arrozal...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!2!text:4",
       "key": 4,
       "en": "@! is still too young@nto graze.@w",
-      "pt_BR": "@! ainda é muito jovem@npara pastar.@w"
+      "pt_BR": "@! ainda é filhote.@nTá cedo pra sair pro pasto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!2!text:5",
       "key": 5,
       "en": "@! is resisting... Maybe@nit wants to stay in the barn.@w",
-      "pt_BR": "@! está resistindo...@nTalvez prefira o celeiro.@w"
+      "pt_BR": "@! não quer sair...@nDeve preferir o celeiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!3!text:0",
       "key": 0,
       "en": "@! has gotten well!@w",
-      "pt_BR": "@! ficou bem!@w"
+      "pt_BR": "@! já tá bem de novo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!3!text:1",
       "key": 1,
       "en": "@! isn't sick. There's@nno point in using this now.@w",
-      "pt_BR": "@! não está doente.@nNão adianta usar isso agora.@w"
+      "pt_BR": "@! não tá doente.@nMelhor guardar o remédio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!3!text:2",
@@ -108,43 +108,43 @@
       "id": "rom/mes/MessageDataUS.bin!4!text:0",
       "key": 0,
       "en": "@! is sick.@nI can't milk her...@n@w",
-      "pt_BR": "@! está doente.@nNão posso ordenhá-la...@n@w"
+      "pt_BR": "@! tá doente.@nMelhor não tirar leite agora.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!4!text:1",
       "key": 1,
       "en": "@! is pregnant.@nI'll just leave her alone@nfor now.@w",
-      "pt_BR": "@! está prenhe.@nVou deixá-la tranquila@npor enquanto.@w"
+      "pt_BR": "@! tá prenhe.@nMelhor deixar ela descansar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!4!text:2",
       "key": 2,
       "en": "@! is still a baby.@nI can't milk her yet.@w",
-      "pt_BR": "@! ainda é filhote.@nNão posso ordenhá-la ainda.@w"
+      "pt_BR": "@! ainda é filhote.@nÉ cedo pra tirar leite.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!4!text:3",
       "key": 3,
       "en": "@! doesn't have@nany more milk today.@w",
-      "pt_BR": "@! não tem mais leite@npara dar hoje.@w"
+      "pt_BR": "@! não dá mais leite@nhoje.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!4!text:4",
       "key": 4,
       "en": "My rucksack is full.@nI don't have anywhere@nto put milk.@w",
-      "pt_BR": "Minha mochila está cheia.@nNão tenho onde guardar leite.@w"
+      "pt_BR": "Minha mochila tá cheia.@nNão tenho onde pôr o leite.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:0",
       "key": 0,
       "en": "@! is now pregnant!@w",
-      "pt_BR": "@! está prenhe agora!@w"
+      "pt_BR": "@! ficou prenhe!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:1",
       "key": 1,
       "en": "@! is sick.@nI need to@nget her well first...@w",
-      "pt_BR": "@! está doente.@nPreciso curá-la primeiro...@w"
+      "pt_BR": "@! tá doente.@nPreciso cuidar dela@nprimeiro...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:2",
@@ -156,43 +156,43 @@
       "id": "rom/mes/MessageDataUS.bin!5!text:3",
       "key": 3,
       "en": "@! can't get pregnant@nyet. She's not old enough.@w",
-      "pt_BR": "@! ainda não pode ter@nfilhotes. É muito jovem.@w"
+      "pt_BR": "@! é muito nova pra@nter filhotes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:4",
       "key": 4,
       "en": "I shouldn't get her pregnant@nuntil her wool grows back.@w",
-      "pt_BR": "Não devo cruzá-la até que a@nlã cresça de novo.@w"
+      "pt_BR": "Melhor esperar a lã crescer de@nnovo antes de cruzar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:5",
       "key": 5,
       "en": "I can't get her pregnant.@nThere's no birthing pen.@w",
-      "pt_BR": "Não posso cruzá-la.@nNão há baia para o parto.@w"
+      "pt_BR": "Preciso de uma baia de parto@npra poder cruzar o animal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:6",
       "key": 6,
       "en": "I can't get her pregnant.@nThere aren't any available@nbirthing pens.@w",
-      "pt_BR": "Não posso cruzá-la.@nNão há baias de parto livres.@w"
+      "pt_BR": "Não tem baia de parto livre@npra cruzar mais um animal.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:7",
       "key": 7,
       "en": "I can't get her pregnant.@nThere aren't enough feeders@nfor another animal.@w",
-      "pt_BR": "Não posso cruzá-la.@nNão há comedouros suficientes@npara outro animal.@w"
+      "pt_BR": "Pra cruzar o animal, preciso@nde mais um comedouro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:8",
       "key": 8,
       "en": "The barns are full.@nI don't have room for any@nmore animals.@w",
-      "pt_BR": "Os celeiros estão cheios.@nNão há espaço para mais@nanimais.@w"
+      "pt_BR": "Não cabe mais nenhum animal@nnos celeiros.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:9",
       "key": 9,
       "en": "This is the wrong type of@nmiracle potion. I need to use@nthe one for this animal.@w",
-      "pt_BR": "É o tipo errado de poção@nmilagrosa. Preciso usar a@nadequada para este animal.@w"
+      "pt_BR": "Essa poção milagrosa é pra@noutro bicho. Preciso usar a@ncerta.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!5!text:10",
@@ -204,25 +204,25 @@
       "id": "rom/mes/MessageDataUS.bin!6!text:0",
       "key": 0,
       "en": "You're full of energy, @n@!!@w",
-      "pt_BR": "Você está cheio de energia,@n@!!@w"
+      "pt_BR": "Quanta energia, @!!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:1",
       "key": 1,
       "en": "@! looks well, but@nseems a bit out of sorts.@w",
-      "pt_BR": "@! parece bem, mas@nestá meio abatida.@w"
+      "pt_BR": "@! parece bem, mas tá@nmeio sem ânimo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:2",
       "key": 2,
       "en": "@! seems to be@nin a bad mood...@w",
-      "pt_BR": "@! parece estar de mau@nhumor...@w"
+      "pt_BR": "@! tá meio@nmal-humorada...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:3",
       "key": 3,
       "en": "@! looks really@ngrouchy...@w",
-      "pt_BR": "@! parece irritada...@w"
+      "pt_BR": "@! parece bem@nirritada...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:4",
@@ -234,55 +234,55 @@
       "id": "rom/mes/MessageDataUS.bin!6!text:5",
       "key": 5,
       "en": "@! looks very weak.@nI need to treat @!@nright away!@w",
-      "pt_BR": "@! parece muito fraca.@nPreciso tratar @!@nagora mesmo!@w"
+      "pt_BR": "@! tá muito fraca.@nPreciso cuidar de @!@njá!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:6",
       "key": 100,
       "en": "Looks like @! won't@nbe delivering anytime soon.@w@pTake good care of her, and@nmake sure she stays healthy!@w",
-      "pt_BR": "Parece que @! ainda vai@ndemorar para dar à luz.@w@pCuide bem dela e mantenha-na@nsaudável!@w"
+      "pt_BR": "Ainda falta um tempo pra@n@! ter o filhote.@w@pCuide bem dela pra que@ncontinue saudável!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:7",
       "key": 101,
       "en": "@!'s due date is getting@ncloser. Let's hope for a safe@ndelivery.@w",
-      "pt_BR": "@! logo dará à luz.@nTomara que corra tudo bem.@w"
+      "pt_BR": "O parto de @! tá@nchegando.@nTomara que dê tudo certo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:8",
       "key": 102,
       "en": "@! could give birth@nany time now. Time to start@npreparing for the arrival!@w",
-      "pt_BR": "@! pode dar à luz a@nqualquer momento. Hora de@npreparar tudo para a chegada!@w"
+      "pt_BR": "@! pode ter o filhote@na qualquer hora. Hora de@npreparar tudo!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:9",
       "key": 103,
       "en": "It seems @!@nis sick....@w@pThis definitely isn't good@nduring the pregnancy!@w",
-      "pt_BR": "Parece que @! está@ndoente....@w@pIsso não é nada bom durante@na gestação!@w"
+      "pt_BR": "Parece que @!@nadoeceu...@w@pBem na hora em que ela tá@nesperando um filhote...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:10",
       "key": 104,
       "en": "@! looks really weak...@w@pWe must get her well soon@nfor the sake of her baby.@w",
-      "pt_BR": "@! parece muito fraca...@w@pPrecisamos curá-la logo pelo@nbem do filhote.@w"
+      "pt_BR": "@! tá bem fraquinha...@w@pPreciso cuidar logo dela e do@nfilhote.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:11",
       "key": 201,
       "en": "I can't pet you.@nMy hands are full...@w",
-      "pt_BR": "Não posso fazer carinho.@nMinhas mãos estão ocupadas...@w"
+      "pt_BR": "Tô com as mãos ocupadas.@nNão dá pra fazer carinho...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!6!text:12",
       "key": 202,
       "en": "I can't ride a horse@nwhile my hands are full...@w",
-      "pt_BR": "Não posso montar a cavalo@ncom as mãos ocupadas...@w"
+      "pt_BR": "Não dá pra montar com as mãos@nocupadas...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:0",
       "key": 0,
       "en": "Rice Cake Festival@nA Rice Cake festival.@nAt the meadow at 10:00 a.m.@w",
-      "pt_BR": "Festival do Bolo de Arroz@nFestival de bolos de arroz.@nNo prado, às 10h.@w"
+      "pt_BR": "Festival do Bolo de Arroz@nDia de comer bolo de arroz.@nNo prado, às 10h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:1",
@@ -294,7 +294,7 @@
       "id": "rom/mes/MessageDataUS.bin!7!text:2",
       "key": 2,
       "en": "Spring Thanksgiving Festival@nA day for boys to give cookies@nto girls to show their@nappreciation.@w",
-      "pt_BR": "Gratidão de Primavera@nDia em que os rapazes dão@nbiscoitos às moças em sinal@nde carinho.@w"
+      "pt_BR": "Gratidão de Primavera@nOs rapazes dão biscoitos às@nmoças pra mostrar carinho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:3",
@@ -312,19 +312,19 @@
       "id": "rom/mes/MessageDataUS.bin!7!text:5",
       "key": 5,
       "en": "Crop Festival@nThe spring crop contest. At@nthe meadow at 10:00 a.m. This@nyear's theme: @!.@w",
-      "pt_BR": "Festival de Cultivos@nConcurso de cultivos de@nprimavera no prado, às 10h.@nTema deste ano: @!.@w"
+      "pt_BR": "Festival de Cultivos@nConcurso da primavera.@nNo prado, às 10h.@nTema: @!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:6",
       "key": 6,
       "en": "Chicken Festival@nA regional chicken show.@nAt the meadow at 10:00 a.m.@w",
-      "pt_BR": "Festival das Galinhas@nExposição local de galinhas.@nNo prado, às 10h.@w"
+      "pt_BR": "Festival das Galinhas@nExposição de galinhas da@nregião. No prado, às 10h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:7",
       "key": 7,
       "en": "Mining Festival@nA regional contest of valuable@nmined gems and ores.@nAt the meadow at 10:00 a.m.@w",
-      "pt_BR": "Festival de Mineração@nConcurso de gemas e minérios@nvaliosos da região.@nNo prado, às 10h.@w"
+      "pt_BR": "Festival de Mineração@nConcurso de pedras preciosas e@nminérios. No prado, às 10h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:8",
@@ -336,19 +336,19 @@
       "id": "rom/mes/MessageDataUS.bin!7!text:9",
       "key": 9,
       "en": "Fireworks Festival@nA nighttime display of@ndazzling fireworks.@nAt the meadow at 6 p.m.@w",
-      "pt_BR": "Festival de Fogos@nEspetáculo noturno de@nfogos de artifício.@nNo prado, às 18h.@w"
+      "pt_BR": "Festival de Fogos@nQueima de fogos à noite.@nNo prado, às 18h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:10",
       "key": 10,
       "en": "Crop Festival@nThe summer crop contest. At@nthe meadow at 10:00 a.m. This@nyear's theme: @!.@w",
-      "pt_BR": "Festival de Cultivos@nConcurso de cultivos de verão@nno prado, às 10h.@nTema deste ano: @!.@w"
+      "pt_BR": "Festival de Cultivos@nConcurso do verão.@nNo prado, às 10h.@nTema: @!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:11",
       "key": 11,
       "en": "Harvest Festival@nAn island potluck. Bring your@nbest crop to add to the stew.@nAt the meadow at 10:00 a.m.@w",
-      "pt_BR": "Festival da Colheita@nRefeição comunitária. Traga@nsua melhor colheita para o@nensopado. No prado, às 10h.@w"
+      "pt_BR": "Festival da Colheita@nLeve o melhor da colheita pro@nensopado de todo mundo.@nNo prado, às 10h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:12",
@@ -360,25 +360,25 @@
       "id": "rom/mes/MessageDataUS.bin!7!text:13",
       "key": 13,
       "en": "Rice Festival@nA festival to celebrate@ndelicious rice dishes.@nAt the meadow at 10:00 a.m.@w",
-      "pt_BR": "Festival do Arroz@nCelebração de deliciosos@npratos de arroz.@nNo prado, às 10h.@w"
+      "pt_BR": "Festival do Arroz@nDia de provar pratos feitos@ncom arroz. No prado, às 10h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:14",
       "key": 14,
       "en": "Crop Festival@nThe fall crop contest. At@nthe meadow at 10:00 a.m. This@nyear's theme: @!.@w",
-      "pt_BR": "Festival de Cultivos@nConcurso de cultivos de outono@nno prado, às 10h.@nTema deste ano: @!.@w"
+      "pt_BR": "Festival de Cultivos@nConcurso do outono.@nNo prado, às 10h.@nTema: @!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:15",
       "key": 15,
       "en": "Pumpkin Festival@nA day where children go door-@nto-door asking for candy.@w",
-      "pt_BR": "Festival da Abóbora@nDia em que crianças vão de@nporta em porta pedir doces.@w"
+      "pt_BR": "Festival da Abóbora@nAs crianças pedem doces de@nporta em porta.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:16",
       "key": 16,
       "en": "Snow Festival@nA festival where everybody@nmakes a snowman!@nAt the meadow at 10:00 a.m.@w",
-      "pt_BR": "Festival de Neve@nFestival em que todos fazem@num boneco de neve!@nNo prado, às 10h.@w"
+      "pt_BR": "Festival de Neve@nTodo mundo faz um boneco de@nneve! No prado, às 10h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:17",
@@ -390,7 +390,7 @@
       "id": "rom/mes/MessageDataUS.bin!7!text:18",
       "key": 18,
       "en": "Winter Thanksgiving Festival@nA day for girls to give@nchocolates to boys to show@ntheir appreciation.@w",
-      "pt_BR": "Festival de Gratidão Invernal@nDia em que as moças dão@nchocolates aos rapazes em@nsinal de carinho.@w"
+      "pt_BR": "Gratidão de Inverno@nAs moças dão chocolates aos@nrapazes pra mostrar carinho.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:19",
@@ -402,13 +402,13 @@
       "id": "rom/mes/MessageDataUS.bin!7!text:20",
       "key": 20,
       "en": "Starry Night Festival@nA night to gaze up at the@nstars in the winter sky.@w",
-      "pt_BR": "Festival da Noite Estrelada@nNoite para admirar as estrelas@nno céu de inverno.@w"
+      "pt_BR": "Festival da Noite Estrelada@nNoite de olhar as estrelas no@ncéu de inverno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:21",
       "key": 21,
       "en": "New Year's Eve Noodle Festival@nEat noodles to celebrate the@nnew year.@nAt the meadow at 6 p.m.@w",
-      "pt_BR": "Festival de Ano-Novo@nComa macarrão para celebrar@no ano-novo.@nNo prado, às 18h.@w"
+      "pt_BR": "Festival de Ano-Novo@nComa macarrão pra celebrar o@nano que chega.@nNo prado, às 18h.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!7!text:22",
@@ -444,31 +444,31 @@
       "id": "rom/mes/MessageDataUS.bin!8!text:0",
       "key": 0,
       "en": "Hi, I'm Megan.@nAre you @l?@w@pEveryone says your crops@nare the bomb-diggity!@nTee-hee.@w",
-      "pt_BR": "Oi, sou a Megan. Você é@n@l?@w@pDizem que suas colheitas são@ntudo de bom! Hihi.@w"
+      "pt_BR": "Oi, sou a Megan. Você é@n@l?@w@pDizem que o que você colhe é@nbom demais! Hihi!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:1",
       "key": 1,
       "en": "Hey hey, @l.@w",
-      "pt_BR": "E aí, @l.@w"
+      "pt_BR": "E aí, @l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:2",
       "key": 2,
       "en": "You don't need to water@nyour crops every day, you@nknow.@w",
-      "pt_BR": "Sabia que não precisa regar as@nplantas todos os dias?@w"
+      "pt_BR": "Você sabia que nem toda planta@nprecisa de água todo dia?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:3",
       "key": 3,
       "en": "If you water crops too much,@nthey can die. Too much water@nis as bad as not enough!@w",
-      "pt_BR": "Se regar demais, as plantas@npodem morrer. Água demais é@ntão ruim quanto de menos!@w"
+      "pt_BR": "Se regar demais, a planta pode@nmorrer. Excesso de água é tão@nruim quanto a falta!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:4",
       "key": 4,
       "en": "Different crops need different@namounts of watering. Learn@neach crop's needs.@w",
-      "pt_BR": "Cada planta precisa de uma@nquantidade de água. Saiba do@nque cada uma necessita.@w"
+      "pt_BR": "Tem planta que precisa de mais@nágua, tem planta que precisa@nde menos. Vá pegando o jeito.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:5",
@@ -480,7 +480,7 @@
       "id": "rom/mes/MessageDataUS.bin!8!text:6",
       "key": 101,
       "en": "This is great!@nYou're the man now, dawg!@w",
-      "pt_BR": "Que demais! Você é o cara!@w"
+      "pt_BR": "Que demais! Você arrasou!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:7",
@@ -492,25 +492,25 @@
       "id": "rom/mes/MessageDataUS.bin!8!text:8",
       "key": 103,
       "en": "It's sooo cute!@nTee-hee!@w",
-      "pt_BR": "Que coisinha fofa! Hihi!@w"
+      "pt_BR": "Ai, que coisinha mais fofa!@nHihi!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:9",
       "key": 104,
       "en": "Yowza! I don't think@nit likes me!@w",
-      "pt_BR": "Eita! Acho que ele não gosta@nde mim!@w"
+      "pt_BR": "Eita! Acho que não foi com a@nminha cara!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!8!text:10",
       "key": 105,
       "en": "Zowie! It's a blue feather!@nI'm jealous!@w",
-      "pt_BR": "Caramba! Uma pena azul! Que@ninveja!@w"
+      "pt_BR": "Caramba! Uma Pena Azul? Ai,@nque inveja!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:0",
       "key": 0,
       "en": "Are you @l?@nPleased to meet you.@nMy name is Tina.@w@pI've wanted to come here ever@nsince I tasted this island's@ndelicious crops. I made it!@w",
-      "pt_BR": "Você é @l? Prazer em te@nconhecer. Sou Tina.@w@pQueria vir aqui desde que@nprovei as deliciosas colheitas@nda ilha. Enfim cheguei!@w"
+      "pt_BR": "Você é @l? Muito@nprazer. Sou a Tina.@w@pDesde que provei o que vocês@ncolhem aqui, quis conhecer a@nilha. Até que enfim cheguei!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:1",
@@ -522,19 +522,19 @@
       "id": "rom/mes/MessageDataUS.bin!9!text:2",
       "key": 2,
       "en": "Crops need sunlight to@ngrow, you know.@w",
-      "pt_BR": "As plantas precisam de sol@npara crescer, sabia?@w"
+      "pt_BR": "Planta precisa de sol pra@ncrescer, sabia?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:3",
       "key": 3,
       "en": "Too much sunlight may kill@ncrops, you know.@w",
-      "pt_BR": "Sol demais pode matar as@nplantas, sabia?@w"
+      "pt_BR": "Sol demais também mata planta,@nsabia?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:4",
       "key": 4,
       "en": "Each crop needs a different@namount of sunlight, you know.@w",
-      "pt_BR": "Cada planta precisa de uma@nquantidade diferente de sol.@w"
+      "pt_BR": "Cada planta gosta de um tanto@nde sol.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:5",
@@ -546,13 +546,13 @@
       "id": "rom/mes/MessageDataUS.bin!9!text:6",
       "key": 101,
       "en": "Yippie! Thanks!@nI'm so happy.@w",
-      "pt_BR": "Eba! Obrigada! Estou tão@nfeliz.@w"
+      "pt_BR": "Eba! Obrigada! Que alegria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:7",
       "key": 102,
       "en": "This is...not so great.@w",
-      "pt_BR": "Isso... não é tão bom.@w"
+      "pt_BR": "Isso aqui... não é lá essas@ncoisas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:8",
@@ -564,7 +564,7 @@
       "id": "rom/mes/MessageDataUS.bin!9!text:9",
       "key": 104,
       "en": "Uhh...please take it away!@w",
-      "pt_BR": "Ah... tire isso daqui, por@nfavor!@w"
+      "pt_BR": "Ah... Tira isso daqui, por@nfavor!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!9!text:10",
@@ -576,49 +576,49 @@
       "id": "rom/mes/MessageDataUS.bin!10!text:0",
       "key": 0,
       "en": "This place is fantabulous!@nIt's peachy-keen!@nIT'S THE BEE'S KNEES!@w@pOh...umm...pardon me.@nI get a little overexcited@nsometimes. I'm Raquel.@w@pI work on a farm out by a@ncity, but I'm on vacation!@nAnd vacations are DYNAMITE!@w@pYou know what else is great?@nTURNIPS! Turnips are terrific!@nTHEY'RE OFF THE HOOK!@w@pOh...sorry. *ahem*@nAnyway, it's super-awesome@nto meet you.@w",
-      "pt_BR": "Este lugar é FANTÁSTICO! É@nDEMAIS! É TUDO DE BOM!@w@pAh... hm... desculpe. Às vezes@nfico animada demais. Sou@nRaquel.@w@pTrabalho numa fazenda perto da@ncidade, mas estou de férias! E@nFÉRIAS SÃO DEMAIS!@w@pSabe o que mais é ótimo?@nNABOS! Nabos são incríveis!@nSÃO SENSACIONAIS!@w@pAh... desculpe. *cof* Enfim, é@num SUPER prazer te conhecer.@w"
+      "pt_BR": "Essa ilha é LINDA! É DEMAIS! É@nBOA DEMAIS DA CONTA!@w@pAh... desculpa. Às vezes eu me@nempolgo. Sou a Raquel.@w@pTrabalho numa fazenda perto da@ncidade. Mas tirei férias!@nFÉRIAS SÃO DEMAIS!@w@pSabe o que mais é ótimo? NABO!@nNabo é bom demais! NABO É@nTUDO!@w@pAh, desculpa... Cof, cof. É um@nSUPER prazer conhecer você!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:1",
       "key": 1,
       "en": "Looks like a GREAT day for@nturnips, wouldn't you say,@n@l?@w",
-      "pt_BR": "Dia ÓTIMO para nabos, não@nacha, @l?@w"
+      "pt_BR": "Hoje o dia tá ÓTIMO pra nabo,@nné, @l?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:2",
       "key": 2,
       "en": "Turnips are a Spring crop.@nIsn't that AWESOME?!@w",
-      "pt_BR": "Nabos são da primavera. Não é@nINCRÍVEL?!@w"
+      "pt_BR": "Nabo dá na primavera. NÃO É O@nMÁXIMO?!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:3",
       "key": 3,
       "en": "Turnips are sooo easy to grow!@nYou've gotta try growing some!@nIT'S SUCH A RUSH!@w",
-      "pt_BR": "Nabos são FÁCEIS de cultivar!@nTem que tentar plantar! É@nEMOCIONANTE!@w"
+      "pt_BR": "É TÃO fácil plantar nabo! Você@ntem que tentar! É BOM DEMAIS!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:4",
       "key": 4,
       "en": "Turnips grow GREAT if you@nwater them once a day when@nit's sunny out! COOL, HUH?!@w",
-      "pt_BR": "Regue os nabos uma vez por dia@nde sol e eles crescem bem! NÃO@nÉ DEMAIS?!@w"
+      "pt_BR": "Quando fizer sol, regue o nabo@numa vez no dia. Cresce que é@numa beleza! NÃO É DEMAIS?!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:5",
       "key": 100,
       "en": "GIFTS ARE AWESOME!@nBut don't worry about me. I@ndon't need anything now.@w",
-      "pt_BR": "PRESENTES SÃO DEMAIS! Mas não@nse preocupe comigo. Não@npreciso de nada agora.@w"
+      "pt_BR": "PRESENTE É DEMAIS! Mas pode@nguardar. Tô bem por aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:6",
       "key": 101,
       "en": "This is KEEN! It's ACES!@nIT ROCKS THE HOUSE DOWN!@nThank you.@w",
-      "pt_BR": "QUE LEGAL! É DEMAIS! BOM@nDEMAIS DA CONTA! Obrigada.@w"
+      "pt_BR": "ADOREI! É DEMAIS! É O MELHOR@nPRESENTE DO MUNDO! Obrigada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:7",
       "key": 102,
       "en": "This is... For the first@ntime ever, I'm just not@nvery excited...@w",
-      "pt_BR": "Isso é... Pela primeira vez,@nnão estou muito animada...@w"
+      "pt_BR": "Isso é... Pela primeira vez,@neu nem tô tão animada...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:8",
@@ -630,19 +630,19 @@
       "id": "rom/mes/MessageDataUS.bin!10!text:9",
       "key": 104,
       "en": "YIKES! It's scaring the@nBEJEEBUS out of me!@w",
-      "pt_BR": "AI! Que susto TERRÍVEL!@w"
+      "pt_BR": "AI! LEVEI O MAIOR SUSTO!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!10!text:10",
       "key": 105,
       "en": "WOW! That's SWEET! It's@nSUPER-ULTRA-KEEN!@n...Umm... What is it?@w",
-      "pt_BR": "UAU! QUE MÁXIMO! É SUPER ULTRA@nDEMAIS! ...Hum... O que é@nisso?@w"
+      "pt_BR": "UAU! É DEMAIS! É O MÁXIMO DOS@nMÁXIMOS! Ahm... O que é isso?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:0",
       "key": 0,
       "en": "Hello. I'm Sachi, tomato@ndealer extraordinaire.@w@pThis island has been producing@nfantastic produce, and I hear@nit's all thanks to you.@w",
-      "pt_BR": "Olá. Sou Sachi, especialista@nem vender tomates.@w@pA ilha tem produzido colheitas@nfantásticas. Soube que é tudo@ngraças a você.@w"
+      "pt_BR": "Olá, sou a Sachi. Entendo tudo@nde vender tomate.@w@pA ilha anda dando coisa boa.@nPelo que me contaram, é tudo@ngraças a você.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:1",
@@ -654,19 +654,19 @@
       "id": "rom/mes/MessageDataUS.bin!11!text:2",
       "key": 2,
       "en": "You can harvest tomatoes@nover and over again. Try@ngrowing some!@w",
-      "pt_BR": "Dá para colher tomates várias@nvezes. Tente plantar alguns!@w"
+      "pt_BR": "Dá pra colher tomate do mesmo@npé várias vezes. Experimente@nplantar!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:3",
       "key": 3,
       "en": "You need a lot of sunlight@nto grow tomatoes.@w",
-      "pt_BR": "Tomates precisam de bastante@nsol para crescer.@w"
+      "pt_BR": "Pra crescer, tomate precisa de@nbastante sol.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:4",
       "key": 4,
       "en": "If you water tomatoes too@nmuch, they can die.@nBe careful.@w",
-      "pt_BR": "Se regar os tomates demais,@neles podem morrer. Cuidado.@w"
+      "pt_BR": "Cuidado com a rega. Água@ndemais pode matar o tomateiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:5",
@@ -684,7 +684,7 @@
       "id": "rom/mes/MessageDataUS.bin!11!text:7",
       "key": 102,
       "en": "...I don't like this at all...@w",
-      "pt_BR": "...Não gosto nadinha disso...@w"
+      "pt_BR": "Ah... Não gosto nem um pouco@ndisso...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:8",
@@ -696,19 +696,19 @@
       "id": "rom/mes/MessageDataUS.bin!11!text:9",
       "key": 104,
       "en": "Oh. It's...umm...@nkind of scary.@w",
-      "pt_BR": "Ah. É... hm... meio@nassustador.@w"
+      "pt_BR": "Ah... É meio assustador.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!11!text:10",
       "key": 105,
       "en": "Oh. You're going to propose to@nsomeone? How nice.@w",
-      "pt_BR": "Ah. Vai pedir alguém em@ncasamento? Que lindo.@w"
+      "pt_BR": "Ah, vai pedir alguém em@ncasamento? Que lindo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:0",
       "key": 0,
       "en": "Hi! I'm Amy. I came here to@nsee how you've been shipping@nsuch great fruit lately.@w@pMy real passion is yams,@nthough. I'm OBSESSED with@nthem. Is that weird?@w",
-      "pt_BR": "Oi! Sou Amy. Vim ver como anda@nenviando frutas tão boas.@w@pMinha paixão é batata-doce.@nSou OBCECADA por elas. É@nestranho?@w"
+      "pt_BR": "Oi! Sou a Amy. Vim ver como@nvocê consegue mandar frutas@ntão boas.@w@pMas minha paixão de verdade é@nbatata-doce. Eu SOU LOUCA por@nelas. É estranho?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:1",
@@ -720,31 +720,31 @@
       "id": "rom/mes/MessageDataUS.bin!12!text:2",
       "key": 2,
       "en": "Yams grow fast, and can be@nharvested many times. They@ndon't sell for a lot, though.@w",
-      "pt_BR": "Batatas-doces crescem rápido e@nrendem várias colheitas. Mas@nnão vendem por muito.@w"
+      "pt_BR": "Batata-doce cresce rápido e dá@npra colher várias vezes. Pena@nque vende por pouco.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:3",
       "key": 3,
       "en": "Yams need more sunlight@nthan most other crops.@w",
-      "pt_BR": "Batata-doce precisa de mais@nsol que a maioria das plantas.@w"
+      "pt_BR": "Batata-doce pede mais sol do@nque a maioria das plantas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:4",
       "key": 4,
       "en": "Yams don't need much water.@nPretty fascinating, huh?@w",
-      "pt_BR": "Batata-doce não precisa de@nmuita água. Fascinante, né?@w"
+      "pt_BR": "Batata-doce se vira com pouca@nágua. Interessante, né?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:5",
       "key": 100,
       "en": "Oh, I don't need anything.@nThank you, though.@w",
-      "pt_BR": "Ah, não preciso de nada. Mas@nobrigada.@w"
+      "pt_BR": "Ah, não precisa. Obrigada@nmesmo assim.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:6",
       "key": 101,
       "en": "Are you sure???@nThanks a lot!@w",
-      "pt_BR": "Tem certeza??? Muito obrigada!@w"
+      "pt_BR": "Sério? Muito obrigada!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:7",
@@ -762,19 +762,19 @@
       "id": "rom/mes/MessageDataUS.bin!12!text:9",
       "key": 104,
       "en": "Hey! Keep that thing@non a leash!@w",
-      "pt_BR": "Ei! Bote uma coleira nisso!@w"
+      "pt_BR": "Ei! Põe uma coleira nisso aí!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!12!text:10",
       "key": 105,
       "en": "Oooh! A blue feather!@nBest of luck!@w",
-      "pt_BR": "Oooh! Uma pena azul! Boa@nsorte!@w"
+      "pt_BR": "Opa, uma Pena Azul! Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:0",
       "key": 0,
       "en": "Hi, I'm Tess.@nNice to meet you.@w@pI've heard so much about this@nisland! I can't wait to check@nit out.@w",
-      "pt_BR": "Oi, sou Tess. Prazer!@w@pOuvi tanto sobre esta ilha!@nMal posso esperar para@nconhecer tudo.@w"
+      "pt_BR": "Oi, sou a Tess. Prazer!@w@pJá ouvi tanto falar da ilha!@nNão vejo a hora de andar por@naí.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:1",
@@ -786,19 +786,19 @@
       "id": "rom/mes/MessageDataUS.bin!13!text:2",
       "key": 2,
       "en": "Start with normal crops first,@nsince slow-growing crops@ncan be hard for novices.@w",
-      "pt_BR": "Comece com plantas comuns. As@nde crescimento lento são@ndifíceis para iniciantes.@w"
+      "pt_BR": "Comece pelo que cresce rápido.@nAs plantas mais lentas dão@nmais trabalho no começo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:3",
       "key": 3,
       "en": "Pay great attention to the@namount of water and light@neach of your crops needs.@w",
-      "pt_BR": "Preste muita atenção à@nquantidade de água e sol que@ncada planta precisa.@w"
+      "pt_BR": "Fique de olho no tanto de água@ne de sol que cada planta pede.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:4",
       "key": 4,
       "en": "To get top-quality crops, grow@nthem with just the right@namount of water and light.@w",
-      "pt_BR": "Para obter ótimas colheitas,@nuse a quantidade certa de água@ne sol.@w"
+      "pt_BR": "Pra colher coisa boa, dê pra@ncada planta água e sol na@nmedida certa.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:5",
@@ -810,13 +810,13 @@
       "id": "rom/mes/MessageDataUS.bin!13!text:6",
       "key": 101,
       "en": "Thanks a lot!@nI appreciate it!@w",
-      "pt_BR": "Muito obrigada! Agradeço@nmesmo!@w"
+      "pt_BR": "Puxa, muito obrigada!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:7",
       "key": 102,
       "en": "Is this for me?@nI'd rather have something that@nI like.@w",
-      "pt_BR": "É para mim? Prefiro algo de@nque eu goste.@w"
+      "pt_BR": "É pra mim? Preferia algo que@neu gostasse...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:8",
@@ -828,19 +828,19 @@
       "id": "rom/mes/MessageDataUS.bin!13!text:9",
       "key": 104,
       "en": "Whoa, it scared me!@w",
-      "pt_BR": "Uau, que susto!@w"
+      "pt_BR": "Ai, que susto!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:10",
       "key": 105,
       "en": "A Blue Feather? I wish you@nthe best of luck.@w",
-      "pt_BR": "Uma pena azul? Desejo muita@nsorte.@w"
+      "pt_BR": "Uma Pena Azul? Torço por você!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!14!text:0",
       "key": 0,
       "en": "You grow rice here, right?@nHow unusual... The climate@nhere seems harsh for it.@w@pOh, my name is Rebecca.@nNice meeting you.@w",
-      "pt_BR": "Você planta arroz aqui, não é?@nQue curioso... Parece que o@nclima é difícil para ele.@w@pAh, sou Rebecca. Prazer em te@nconhecer.@w"
+      "pt_BR": "Vocês plantam arroz aqui, né?@nQue curioso... O clima não@nparece dos melhores pra isso.@w@pAh, eu sou a Rebecca. Prazer@nem te conhecer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!14!text:1",
@@ -852,19 +852,19 @@
       "id": "rom/mes/MessageDataUS.bin!14!text:2",
       "key": 2,
       "en": "If you grow a crop to harvest@nrepeatedly, its early growth@nis crucial to its quality.@w",
-      "pt_BR": "Nas plantas que dão várias@ncolheitas, o crescimento@ninicial define a qualidade.@w"
+      "pt_BR": "Se a planta dá mais de uma@ncolheita, é no começo que se@nganha qualidade.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!14!text:3",
       "key": 3,
       "en": "If you harvest soybeans@nyoung, you get edamame.@n@w",
-      "pt_BR": "Se colher a soja ainda jovem,@nobtém edamame.@n@w"
+      "pt_BR": "Se colher a soja cedo, dá@nedamame.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!14!text:4",
       "key": 4,
       "en": "Harvest crops at just the@nright time to get the best@nquality.@w",
-      "pt_BR": "Colha as plantas no momento@ncerto para ter ótima@nqualidade.@w"
+      "pt_BR": "Quer colher coisa boa? Espere@no ponto certo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!14!text:5",
