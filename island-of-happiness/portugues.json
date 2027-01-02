@@ -786,7 +786,7 @@
       "id": "rom/mes/MessageDataUS.bin!13!text:2",
       "key": 2,
       "en": "Start with normal crops first,@nsince slow-growing crops@ncan be hard for novices.@w",
-      "pt_BR": "Comece pelo que cresce rápido.@nAs plantas mais lentas dão@nmais trabalho no começo.@w"
+      "pt_BR": "Comece com plantas comuns. As@nque crescem devagar dão mais@ntrabalho no começo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!13!text:3",
@@ -1110,7 +1110,7 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:1",
       "key": 1,
       "en": "Do you need to see my parents,@n@l?@w",
-      "pt_BR": "Quer ver meus pais, @l?@w"
+      "pt_BR": "Quer ver o papai e a mamãe,@n@l?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:2",
@@ -1122,7 +1122,7 @@
       "id": "rom/mes/MessageDataUS.bin!18!text:3",
       "key": 3,
       "en": "Dad wants me to be a cook,@nbut it looks really hard.@w",
-      "pt_BR": "Papai quer que eu cresça e@nvire cozinheiro. Parece tão@ndifícil...@w"
+      "pt_BR": "Papai quer que eu seja@ncozinheira. Parece tão@ndifícil...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!18!text:4",
@@ -1392,7 +1392,7 @@
       "id": "rom/mes/MessageDataUS.bin!22!text:3",
       "key": 3,
       "en": "I caught a @!@nat the beach. You should@ntry fishing there!@w",
-      "pt_BR": "Pesquei @! na praia.@nTente lá também!@w"
+      "pt_BR": "Lá na praia eu pesquei@n@!.@nExperimente lá também!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!22!text:4",
@@ -1452,19 +1452,19 @@
       "id": "rom/mes/MessageDataUS.bin!23!text:2",
       "key": 2,
       "en": "Did you know that you@ncan catch @!@nat the beach?@w",
-      "pt_BR": "Sabia que na praia dá pra@npescar @!?@w"
+      "pt_BR": "Você sabia que na praia dá pra@npescar@n@!?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:3",
       "key": 3,
       "en": "I heard you can catch@n@! at the@nbeach.@w@pBoy, this island has an@namazing variety of fish!@w",
-      "pt_BR": "Soube que na praia dá pra@npegar @!.@w@pNunca vi tanto tipo de peixe@nnuma ilha só!@w"
+      "pt_BR": "Soube que na praia dá pra@npescar@n@!.@w@pNunca vi tanto tipo de peixe@nnuma ilha só!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:4",
       "key": 4,
       "en": "@l, did you know@nyou can catch@n@! at the beach?@w@pThey say that he's the@nbeach's King Fish.@w",
-      "pt_BR": "@l, sabia que na praia@ndá pra pescar @!?@w@pDizem que é o peixe-rei da@npraia.@w"
+      "pt_BR": "@l, sabia que na praia@ndá pra pescar@n@!?@w@pDizem que é o peixe-rei da@npraia.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!23!text:5",
@@ -1584,13 +1584,13 @@
       "id": "rom/mes/MessageDataUS.bin!25!text:2",
       "key": 2,
       "en": "I heard you can catch@n@! on the@nwest side of town.@w",
-      "pt_BR": "Dizem que na Vila Oeste dá pra@npescar @!.@w"
+      "pt_BR": "Dizem que na Vila Oeste dá pra@npescar@n@!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:3",
       "key": 3,
       "en": "I also caught @!@nin West Town.@nIt was quite lively.@w",
-      "pt_BR": "Também tirei @! da@nágua na Vila Oeste. Deu@ntrabalho pra segurar!@w"
+      "pt_BR": "Também pesquei@n@!@nna Vila Oeste. Deu briga!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!25!text:4",
@@ -1716,13 +1716,13 @@
       "id": "rom/mes/MessageDataUS.bin!27!text:2",
       "key": 2,
       "en": "Didja know you can catch@n@! in the@nriver by your ranch?@w",
-      "pt_BR": "Sabia que tem @! no@nrio que passa pela sua@nfazenda?@w"
+      "pt_BR": "Sabia que no rio da fazenda dá@npra pescar@n@!?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:3",
       "key": 3,
       "en": "I hear you can catch@n@! in the@nriver near your ranch.@w@pI haven't yet caught one@nmyself, though. I don't@nknow what the deal is...@w",
-      "pt_BR": "Soube que dá pra pescar@n@! no rio perto da sua@nfazenda.@w@pAté hoje não peguei nenhum.@nVai entender...@w"
+      "pt_BR": "Soube que no rio da fazenda dá@npra pescar@n@!.@w@pAté hoje não peguei nenhum.@nVai entender...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!27!text:4",
@@ -1782,7 +1782,7 @@
       "id": "rom/mes/MessageDataUS.bin!28!text:2",
       "key": 2,
       "en": "Did you know you can@ncatch @!@nin the Jungle?@w",
-      "pt_BR": "Sabia que dá para pescar@n@! na selva?@w"
+      "pt_BR": "Sabia que na selva dá pra@npescar@n@!?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!28!text:3",
@@ -1872,73 +1872,73 @@
       "id": "rom/mes/MessageDataUS.bin!29!text:6",
       "key": 7066,
       "en": "Congratulations!@nYou've shipped @!@nover 1,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já mandou @!@nmais de 1.000 vezes!@w@pContinue mandando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Você enviou@n@!@nmais de 1.000 vezes!@w@pContinue enviando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:7",
       "key": 7067,
       "en": "Congratulations!@nYou've shipped @!@nover 2,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já mandou @!@nmais de 2.000 vezes!@w@pContinue mandando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Você enviou@n@!@nmais de 2.000 vezes!@w@pContinue enviando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:8",
       "key": 7068,
       "en": "Congratulations!@nYou've shipped @!@nover 4,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já mandou @!@nmais de 4.000 vezes!@w@pContinue mandando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Você enviou@n@!@nmais de 4.000 vezes!@w@pContinue enviando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:9",
       "key": 7069,
       "en": "Congratulations!@nYou've shipped @!@nover 6,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já mandou @!@nmais de 6.000 vezes!@w@pContinue mandando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Você enviou@n@!@nmais de 6.000 vezes!@w@pContinue enviando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:10",
       "key": 7070,
       "en": "Congratulations!@nYou've shipped @!@nover 8,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já mandou @!@nmais de 8.000 vezes!@w@pContinue mandando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Você enviou@n@!@nmais de 8.000 vezes!@w@pContinue enviando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:11",
       "key": 7071,
       "en": "Congratulations!@nYou've shipped @!@nover 10,000 times!@w@pKeep shipping, and good luck!@w",
-      "pt_BR": "Parabéns! Já mandou @!@nmais de 10.000 vezes!@w@pContinue mandando. Boa sorte!@w"
+      "pt_BR": "Parabéns! Você enviou@n@!@nmais de 10.000 vezes!@w@pContinue enviando. Boa sorte!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:12",
       "key": 7072,
       "en": "Congratulations!@nYou've caught @!@nover 100 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 100 vezes!@w@pBoa sorte na próxima pescaria!@w"
+      "pt_BR": "Parabéns! Você pescou@n@!@nmais de 100 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:13",
       "key": 7073,
       "en": "Congratulations!@nYou've caught @!@nover 200 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 200 vezes!@w@pBoa sorte na próxima pescaria!@w"
+      "pt_BR": "Parabéns! Você pescou@n@!@nmais de 200 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:14",
       "key": 7074,
       "en": "Congratulations!@nYou've caught @!@nover 400 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 400 vezes!@w@pBoa sorte na próxima pescaria!@w"
+      "pt_BR": "Parabéns! Você pescou@n@!@nmais de 400 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:15",
       "key": 7075,
       "en": "Congratulations!@nYou've caught @!@nover 600 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 600 vezes!@w@pBoa sorte na próxima pescaria!@w"
+      "pt_BR": "Parabéns! Você pescou@n@!@nmais de 600 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:16",
       "key": 7076,
       "en": "Congratulations!@nYou've caught @!@nover 800 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 800 vezes!@w@pBoa sorte na próxima pescaria!@w"
+      "pt_BR": "Parabéns! Você pescou@n@!@nmais de 800 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:17",
       "key": 7077,
       "en": "Congratulations!@nYou've caught @!@nover 1,000 times!@w@pKeep fishing, and good luck!@w",
-      "pt_BR": "Parabéns! Já pescou @!@nmais de 1.000 vezes!@w@pBoa sorte na próxima pescaria!@w"
+      "pt_BR": "Parabéns! Você pescou@n@!@nmais de 1.000 vezes!@w@pBoa sorte na próxima pescaria!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:18",
@@ -2022,7 +2022,7 @@
       "id": "rom/mes/MessageDataUS.bin!29!text:31",
       "key": 7106,
       "en": "Keep up the good work.@nWe'll watch out for you.@w@pSee you later.@w",
-      "pt_BR": "Continue assim. A gente vai@ncuidar de você.@w@pAté mais!@w"
+      "pt_BR": "Continue firme. A gente fica@nde olho pra te ajudar.@w@pAté mais!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!29!text:32",
@@ -2586,7 +2586,7 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:5",
       "key": 1005,
       "en": "Okay! I made@n@!.@w",
-      "pt_BR": "Pronto! Fiz @!.@w"
+      "pt_BR": "Prontinho! Fiz@n@!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:6",
@@ -2640,7 +2640,7 @@
       "id": "rom/mes/MessageDataUS.bin!36!text:14",
       "key": 1014,
       "en": "@!? That'll@nbe @#G. Okay?",
-      "pt_BR": "@!? Fica @#G.@nPode ser?"
+      "pt_BR": "@!?@nFica @#G. Pode ser?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!36!text:15",
@@ -3588,7 +3588,7 @@
       "id": "rom/mes/MessageDataUS.bin!50!text:3",
       "key": 3,
       "en": "I feel as though@nyou're my grandkid.@w",
-      "pt_BR": "Já considero você da família.@nÉ como ter mais um neto.@w"
+      "pt_BR": "Pra mim, você já é da família.@nÉ como ter mais um neto.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!50!text:4",
@@ -3774,7 +3774,7 @@
       "id": "rom/mes/MessageDataUS.bin!52!text:8",
       "key": 103,
       "en": "What a fascinatingly@npleasant creature...@w",
-      "pt_BR": "Que criatura curiosa... E tão@nagradável.@w"
+      "pt_BR": "Nossa... Que bichinho curioso@ne tão simpático.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!52!text:9",
@@ -4086,7 +4086,7 @@
       "id": "rom/mes/MessageDataUS.bin!57!text:5",
       "key": 1005,
       "en": "Here you are. I made@n@!.@w",
-      "pt_BR": "Aqui está. Fiz @!.@w"
+      "pt_BR": "Prontinho! Fiz@n@!.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!57!text:6",
@@ -4140,7 +4140,7 @@
       "id": "rom/mes/MessageDataUS.bin!57!text:14",
       "key": 1014,
       "en": "The @! is@n@#G. Is that all right?",
-      "pt_BR": "@! fica @#G.@nPode ser?"
+      "pt_BR": "@!@nFica @#G. Pode ser?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!57!text:15",
@@ -4620,7 +4620,7 @@
       "id": "rom/mes/MessageDataUS.bin!64!text:4",
       "key": 4,
       "en": "You can't have a proper ranch@nwithout good ranch animals.@nTreat 'em right.@w",
-      "pt_BR": "Uma fazenda boa precisa de@nbicho bem tratado. Cuide bem@ndos seus.@w"
+      "pt_BR": "Fazenda boa precisa de bicho@nbem tratado. Cuide bem dos@nseus.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!64!text:5",
@@ -5160,7 +5160,7 @@
       "id": "rom/mes/MessageDataUS.bin!72!text:6",
       "key": 101,
       "en": "Wow, thank you very much,@n@l!@w",
-      "pt_BR": "Uau, muito obrigada, @l!@w"
+      "pt_BR": "Puxa, obrigada, @l!@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!72!text:7",
@@ -5220,7 +5220,7 @@
       "id": "rom/mes/MessageDataUS.bin!73!text:1",
       "key": 1,
       "en": "Hi, @l.@nIs something the matter?@w",
-      "pt_BR": "Oi, @l. Aconteceu algo?@w"
+      "pt_BR": "Oi, @l. Tudo bem?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!73!text:2",
@@ -7716,7 +7716,7 @@
       "id": "rom/mes/MessageDataUS.bin!85!text:196",
       "key": 1712,
       "en": "But people won't like you.",
-      "pt_BR": "Mas vão acabar antipatizando@ncom você."
+      "pt_BR": "Mas o pessoal vai pegar birra."
     },
     {
       "id": "rom/mes/MessageDataUS.bin!85!text:197",
@@ -15390,7 +15390,7 @@
       "id": "rom/mes/MessageDataUS.bin!91!text:238",
       "key": 238,
       "en": "Finest Curry@nThe best authentic curry.@w",
-      "pt_BR": "Curry supremo@nO melhor dos curries@nautênticos.@w"
+      "pt_BR": "Curry supremo@nO melhor que um curry@nautêntico pode ser.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!91!text:239",
@@ -56736,7 +56736,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:71",
       "key": 708,
       "en": "Store this @!@nin the supply shed?",
-      "pt_BR": "Guardar @!@nno depósito de materiais?"
+      "pt_BR": "Guardar no depósito?@n@!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:72",
@@ -56832,7 +56832,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:87",
       "key": 815,
       "en": "You made: @n@! (@#).@w",
-      "pt_BR": "Fez:@n@! (@#).@w"
+      "pt_BR": "Fez:@n@!@n(@#).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:88",
@@ -56880,19 +56880,19 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:95",
       "key": 823,
       "en": "Put @! in the@nseed maker?",
-      "pt_BR": "Colocar @! na@nmáquina de sementes?"
+      "pt_BR": "Na máquina de sementes:@n@!@nColocar?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:96",
       "key": 824,
       "en": "Put @! in the@nthresher?",
-      "pt_BR": "Colocar @! na@ndebulhadora?"
+      "pt_BR": "Na debulhadora:@n@!@nColocar?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:97",
       "key": 825,
       "en": "Put @! in the@nflour mill?",
-      "pt_BR": "Colocar @! no@nmoinho de farinha?"
+      "pt_BR": "No moinho de farinha:@n@!@nColocar?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:98",
@@ -57048,13 +57048,13 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:123",
       "key": 1301,
       "en": "You caught a @!!@nIt's the King Fish around@nhere, so you'll let it go.@w",
-      "pt_BR": "Você pescou @!!@nÉ o peixe-rei daqui. Vai ter@nque soltar.@w"
+      "pt_BR": "Pescou@n@!!@nÉ o peixe-rei. Solte de novo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:124",
       "key": 1302,
       "en": "You caught a(n)@n@!.@nIt measures @# m, @$ cm.@w",
-      "pt_BR": "Pescou @!.@nTamanho: @# m e@n@$ cm.@w"
+      "pt_BR": "Pescou:@n@!.@n@# m, @$ cm.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:125",
@@ -57072,7 +57072,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:127",
       "key": 1305,
       "en": "You caught a @!.@n@n@w",
-      "pt_BR": "Pescou @!.@n@n@w"
+      "pt_BR": "Pescou:@n@!.@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:128",
@@ -57084,13 +57084,13 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:129",
       "key": 1307,
       "en": "You caught a(n)@n@!.@nIt measures @# m, @$ cm.@w",
-      "pt_BR": "Pescou @!.@nTamanho: @# m e@n@$ cm.@w"
+      "pt_BR": "Pescou:@n@!.@n@# m, @$ cm.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:130",
       "key": 1308,
       "en": "You caught a(n)@n@!.@nIt measures @# cm.@w",
-      "pt_BR": "Pescou @!.@nTamanho: @# cm.@w"
+      "pt_BR": "Pescou:@n@!.@nTamanho: @# cm.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:131",
@@ -57204,7 +57204,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:149",
       "key": 1602,
       "en": "Would you like to make@n@!?",
-      "pt_BR": "Preparar @!?"
+      "pt_BR": "Quer preparar@n@!?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:150",
@@ -57282,7 +57282,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:162",
       "key": 1615,
       "en": "You made@n@! (@#).@w",
-      "pt_BR": "Você fez@n@! (@#).@w"
+      "pt_BR": "Você fez@n@!@n(@#).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:163",
@@ -75234,13 +75234,13 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:50",
       "key": 113,
       "en": "Top Shipper Rank: @!@nCompete to ship the most@n@! in a week.",
-      "pt_BR": "Envios: @!@nQuem envia mais @!@nnuma semana?"
+      "pt_BR": "Envios: @!@nQuem envia mais numa semana?@n@!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:51",
       "key": 114,
       "en": "Quality Ran: @!k@nWho can ship the highest-@nquality @!@nthis week?",
-      "pt_BR": "Qualidade: @!@nQuem envia @! da@nmelhor qualidade nesta semana?"
+      "pt_BR": "Qualidade: @!@nQuem envia o melhor da semana?@n@!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:52",
@@ -75384,7 +75384,7 @@
       "id": "rom/mes/MessageDataUS.bin!125!text:75",
       "key": 138,
       "en": "@! Weekly Rank Result",
-      "pt_BR": "Ranking semanal: @!"
+      "pt_BR": "Ranking semanal:@n@!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!125!text:76",
@@ -77472,7 +77472,7 @@
       "id": "rom/mes/MessageDataUS.bin!127!text:253",
       "key": 253,
       "en": "Congratulations! You received@n@! (@#)!",
-      "pt_BR": "Parabéns! Você recebeu@n@! (@#)!"
+      "pt_BR": "Parabéns! Você recebeu@n@!@n(@#)!"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!127!text:254",
