@@ -9504,7 +9504,7 @@
       "id": "rom/mes/MessageDataUS.bin!87!text:0",
       "key": 0,
       "en": "Hi! What would you like@nto learn about?@w",
-      "pt_BR": "Oi! Sobre o que gostaria@nde aprender?@w"
+      "pt_BR": "Oi! O que você quer aprender?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!87!text:1",
@@ -9558,7 +9558,7 @@
       "id": "rom/mes/MessageDataUS.bin!87!text:9",
       "key": 103,
       "en": "Getting Materials",
-      "pt_BR": "Obtenção de materiais"
+      "pt_BR": "Como conseguir materiais"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!87!text:10",
@@ -56322,43 +56322,43 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:2",
       "key": 2,
       "en": "That storm is too vicious!@nI can't go out today.@w",
-      "pt_BR": "Que tempestade violenta!@nNão posso sair hoje.@w"
+      "pt_BR": "Que tempestade! Hoje não dá@npra sair.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:3",
       "key": 3,
       "en": "You can't move here right now.@w",
-      "pt_BR": "Não posso passar aqui agora.@w"
+      "pt_BR": "Não dá pra passar por aqui@nagora.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:4",
       "key": 4,
       "en": "You can't carry any more.@w",
-      "pt_BR": "Não pode carregar mais nada.@w"
+      "pt_BR": "Não dá pra carregar mais nada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:5",
       "key": 5,
       "en": "You can't put that in there.@w",
-      "pt_BR": "Não pode colocar isso aí.@w"
+      "pt_BR": "Não dá pra pôr isso aí.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:6",
       "key": 6,
       "en": "This sign is too faded@nto read.@w",
-      "pt_BR": "A placa está muito apagada@npara ler.@w"
+      "pt_BR": "A placa tá tão apagada que não@ndá pra ler.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:7",
       "key": 7,
       "en": "Looks like there isn't@nanything to pick...@w",
-      "pt_BR": "Parece que não há nada@npara colher...@w"
+      "pt_BR": "Não parece ter nada pra@ncolher...@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:8",
       "key": 8,
       "en": "You cannot open your diary@nwhile carrying something.@w",
-      "pt_BR": "Não pode abrir o diário@ncarregando algo.@w"
+      "pt_BR": "Não dá pra abrir o diário com@nas mãos ocupadas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:9",
@@ -56370,103 +56370,103 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:10",
       "key": 10,
       "en": "You can't place that there.@w",
-      "pt_BR": "Não pode colocar isso aí.@w"
+      "pt_BR": "Não dá pra pôr isso aí.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:11",
       "key": 11,
       "en": "Something is already here.@nI can't add anything else.@w",
-      "pt_BR": "Já tem algo aqui.@nNão posso colocar mais nada.@w"
+      "pt_BR": "Já tem uma coisa aqui. Não@ncabe mais nada.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:12",
       "key": 100,
       "en": "River@nRefill your watering can@nor go fishing here.@w",
-      "pt_BR": "Rio@nEncha o regador ou pesque@naqui.@w"
+      "pt_BR": "Rio@nDá pra pescar e encher o@nregador aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:13",
       "key": 101,
       "en": "Shipping Bin@nPut items in here to ship@nand sell them.@w",
-      "pt_BR": "Caixa de envios@nColoque itens aqui para@nenviar e vender.@w"
+      "pt_BR": "Caixa de envios@nPonha aqui o que quiser@nvender.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:14",
       "key": 102,
       "en": "Put this item in the@nshipping bin?",
-      "pt_BR": "Colocar este item na@ncaixa de envios?"
+      "pt_BR": "Colocar na caixa de envios?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:15",
       "key": 200,
       "en": "Mushroom Logs@nSow mushroom seeds here to@ngrow mushrooms.@w",
-      "pt_BR": "Troncos de cogumelo@nPlante sementes de cogumelo@npara cultivá-los.@w"
+      "pt_BR": "Troncos de cogumelo@nPlante aqui as sementes de@ncogumelo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:16",
       "key": 201,
       "en": "There are already shiitake@nseeds sown here.@w",
-      "pt_BR": "Já plantou sementes de@nshiitake aqui.@w"
+      "pt_BR": "Já tem semente de shiitake@naqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:17",
       "key": 202,
       "en": "There are already toadstool@nseeds sown here.@n@w",
-      "pt_BR": "Já plantou sementes de@ncogumelo venenoso aqui.@n@w"
+      "pt_BR": "Já tem semente de cogumelo@nvenenoso aqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:18",
       "key": 203,
       "en": "There are already matsutake@nseeds sown here.@n@w",
-      "pt_BR": "Já plantou sementes de@nmatsutake aqui.@n@w"
+      "pt_BR": "Já tem semente de matsutake@naqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:19",
       "key": 204,
       "en": "You cannot use this.@nThis seed must be planted@non a mushroom log.@w",
-      "pt_BR": "Não pode usar isso.@nA semente deve ser plantada@nnum tronco de cogumelo.@w"
+      "pt_BR": "Não dá pra plantar aqui.@nA semente precisa de um tronco@nde cogumelo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:20",
       "key": 205,
       "en": "You can't harvest any more...@n@n@w",
-      "pt_BR": "Não pode colher mais...@n@n@w"
+      "pt_BR": "Não dá pra colher mais...@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:21",
       "key": 206,
       "en": "You can harvest shiitake@nhere.@n@w",
-      "pt_BR": "Pode colher shiitake aqui.@n@n@w"
+      "pt_BR": "O shiitake já dá pra colher.@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:22",
       "key": 207,
       "en": "You can harvest toadstool@nhere.@n@w",
-      "pt_BR": "Pode colher cogumelo@nvenenoso aqui.@n@w"
+      "pt_BR": "O cogumelo venenoso já dá pra@ncolher.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:23",
       "key": 208,
       "en": "You can harvest matsutake@nhere.@n@w",
-      "pt_BR": "Pode colher matsutake aqui.@n@n@w"
+      "pt_BR": "O matsutake já dá pra colher.@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:24",
       "key": 209,
       "en": "Shiitake seeds are sown on@nmushroom logs.@n@w",
-      "pt_BR": "Sementes de shiitake são@nplantadas nos troncos.@n@w"
+      "pt_BR": "Plante a semente de shiitake@nnos troncos.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:25",
       "key": 210,
       "en": "Toadstool seeds are@nsown on mushroom logs.@n@w",
-      "pt_BR": "Sementes de cogumelo venenoso@nsão plantadas nos troncos.@n@w"
+      "pt_BR": "Plante nos troncos a semente@nde cogumelo venenoso.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:26",
       "key": 211,
       "en": "Matsutake seeds are sown on@nmushroom logs.@n@w",
-      "pt_BR": "Sementes de matsutake são@nplantadas nos troncos.@n@w"
+      "pt_BR": "Plante a semente de matsutake@nnos troncos.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:27",
@@ -56478,79 +56478,79 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:28",
       "key": 301,
       "en": "Stable@nA building for dogs@nand horses.@w",
-      "pt_BR": "Estábulo@nConstrução para cachorros@ne cavalos.@w"
+      "pt_BR": "Estábulo@nAqui ficam os cachorros e o@ncavalo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:29",
       "key": 302,
       "en": "Animal Barn@nA barn for cows and sheep.@w",
-      "pt_BR": "Celeiro@nLugar para vacas e ovelhas.@w"
+      "pt_BR": "Celeiro@nAqui ficam as vacas e as@novelhas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:30",
       "key": 303,
       "en": "Chicken Coop@nA building for your@nchickens to live in.@w",
-      "pt_BR": "Galinheiro@nConstrução onde suas@ngalinhas moram.@w"
+      "pt_BR": "Galinheiro@nAqui ficam as galinhas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:31",
       "key": 304,
       "en": "Maker Shed@nA shed to store all of your@nmakers.@w",
-      "pt_BR": "Galpão de máquinas@nGalpão para guardar todas@nas suas máquinas.@w"
+      "pt_BR": "Galpão de máquinas@nGuarde as máquinas aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:32",
       "key": 305,
       "en": "Greenhouse@nLets you grow crops@nfrom any season.@w",
-      "pt_BR": "Estufa@nPermite cultivar plantas@nde qualquer estação.@w"
+      "pt_BR": "Estufa@nDá pra plantar aqui em@nqualquer estação.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:33",
       "key": 306,
       "en": "Rice Paddy@nYou can grow rice here.@w",
-      "pt_BR": "Arrozal@nVocê pode plantar arroz aqui.@w"
+      "pt_BR": "Arrozal@nPlante arroz aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:34",
       "key": 307,
       "en": "Large Rock@nYou won't be able to break it@nwith a regular hammer.@w",
-      "pt_BR": "Rocha grande@nNão é possível quebrá-la@ncom um martelo comum.@w"
+      "pt_BR": "Rocha grande@nUm martelo comum não dá conta.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:35",
       "key": 400,
       "en": "Feed Dispenser@nTo store and collect pet food.@n@w",
-      "pt_BR": "Dispensador de ração@nGuarde e retire ração de pets.@n@w"
+      "pt_BR": "Dispensador de ração@nGuarde ou retire ração dos@nbichos.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:36",
       "key": 401,
       "en": "Feed Dispenser@nYou don't have any pet food@nleft.@w",
-      "pt_BR": "Dispensador de ração@nNão resta ração para pets.@n@w"
+      "pt_BR": "Dispensador de ração@nA ração dos bichos acabou.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:37",
       "key": 402,
       "en": "Feed Dispenser@nYou have @! pieces of@npet food left.@w",
-      "pt_BR": "Dispensador de ração@nRestam @! porções@nde ração para pets.@w"
+      "pt_BR": "Dispensador de ração@nRação dos bichos: @!@nporções.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:38",
       "key": 403,
       "en": "Feeder@nPut pet food here.@w",
-      "pt_BR": "Comedouro@nColoque ração para pets aqui.@w"
+      "pt_BR": "Comedouro@nPonha aqui a ração dos bichos.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:39",
       "key": 404,
       "en": "Feeder@nIt's got pet food@nin it.@w",
-      "pt_BR": "Comedouro@nContém ração para pets.@w"
+      "pt_BR": "Comedouro@nJá tem ração aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:40",
       "key": 405,
       "en": "Put the pet food in@nthe feed dispenser?",
-      "pt_BR": "Colocar ração para pets@nno dispensador?"
+      "pt_BR": "Guardar a ração dos bichos no@ndispensador?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:41",
@@ -56562,19 +56562,19 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:42",
       "key": 500,
       "en": "Feed Dispenser@nTake out fodder from here.@n@w",
-      "pt_BR": "Dispensador de ração@nRetire forragem daqui.@n@w"
+      "pt_BR": "Dispensador de ração@nRetire a forragem aqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:43",
       "key": 501,
       "en": "Feed Dispenser@nYou don't have any@nfodder left.@w",
-      "pt_BR": "Dispensador de ração@nNão resta forragem.@n@w"
+      "pt_BR": "Dispensador de ração@nA forragem acabou.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:44",
       "key": 502,
       "en": "Feed Dispenser@nYou have @!@npieces of fodder left.@w",
-      "pt_BR": "Dispensador de ração@nRestam @! porções@nde forragem.@w"
+      "pt_BR": "Dispensador de ração@nForragem: @! porções.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:45",
@@ -56586,19 +56586,19 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:46",
       "key": 504,
       "en": "Feeder@nIt has fodder in it.@w",
-      "pt_BR": "Comedouro@nContém forragem.@w"
+      "pt_BR": "Comedouro@nJá tem forragem aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:47",
       "key": 505,
       "en": "Birthing Pen@nA special pen for@npregnant animals.@w",
-      "pt_BR": "Baia de parto@nBaia especial para animais@nprenhes.@w"
+      "pt_BR": "Baia de parto@nAqui ficam os animais prenhes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:48",
       "key": 506,
       "en": "Put the fodder in@nthe feed dispenser?",
-      "pt_BR": "Colocar a forragem@nno dispensador?"
+      "pt_BR": "Guardar a forragem no@ndispensador?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:49",
@@ -56610,25 +56610,25 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:50",
       "key": 508,
       "en": "You can't leave any animals@nhere unless they are pregnant.@w",
-      "pt_BR": "Só pode deixar animais@nprenhes aqui.@w"
+      "pt_BR": "Aqui só dá pra deixar animais@nprenhes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:51",
       "key": 600,
       "en": "Feed Dispenser@nTake out bird feed from@nhere.@w",
-      "pt_BR": "Dispensador de ração@nRetire ração de aves daqui.@n@w"
+      "pt_BR": "Dispensador de ração@nRetire a ração de aves aqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:52",
       "key": 601,
       "en": "Feed Dispenser@nYou have no bird feed@nleft.@w",
-      "pt_BR": "Dispensador de ração@nNão resta ração de aves.@n@w"
+      "pt_BR": "Dispensador de ração@nA ração de aves acabou.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:53",
       "key": 602,
       "en": "Feed Dispenser@nYou have @! pieces of@nbird feed left.@w",
-      "pt_BR": "Dispensador de ração@nRestam @! porções@nde ração de aves.@w"
+      "pt_BR": "Dispensador de ração@nRação de aves: @!@nporções.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:54",
@@ -56640,19 +56640,19 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:55",
       "key": 604,
       "en": "Feeder@nIt already has feed@nin it.@w",
-      "pt_BR": "Comedouro@nJá contém ração.@w"
+      "pt_BR": "Comedouro@nJá tem ração aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:56",
       "key": 605,
       "en": "Incubator@nThe egg should hatch in about@n@! day(s).@w",
-      "pt_BR": "Incubadora@nO ovo deve chocar em cerca@nde @! dia(s).@w"
+      "pt_BR": "Incubadora@nO ovo deve chocar em cerca de@n@! dia(s).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:57",
       "key": 606,
       "en": "Incubator@nEggs placed in here will hatch@ninto chicks in about 3 days.@w",
-      "pt_BR": "Incubadora@nOs ovos colocados aqui viram@npintinhos em cerca de 3 dias.@w"
+      "pt_BR": "Incubadora@nOs pintinhos nascem em cerca@nde três dias.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:58",
@@ -56676,13 +56676,13 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:61",
       "key": 610,
       "en": "You don't have enough feeders@nto have any more chickens.@w",
-      "pt_BR": "Não há comedouros suficientes@npara mais galinhas.@w"
+      "pt_BR": "Falta comedouro pra criar mais@ngalinhas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:62",
       "key": 611,
       "en": "The chicken coop is full. You@ncan't have any more chickens.@w",
-      "pt_BR": "O galinheiro está cheio.@nNão pode ter mais galinhas.@w"
+      "pt_BR": "Não cabem mais galinhas aqui.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:63",
@@ -56694,13 +56694,13 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:64",
       "key": 701,
       "en": "Supply Shed@nYou have nothing in storage.@n@w",
-      "pt_BR": "Depósito de materiais@nNão há nada guardado.@n@w"
+      "pt_BR": "Depósito de materiais@nTá vazio.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:65",
       "key": 702,
       "en": "Choose a material to take out.",
-      "pt_BR": "Escolha o material a retirar."
+      "pt_BR": "Qual material você quer tirar?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:66",
@@ -56742,49 +56742,49 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:72",
       "key": 800,
       "en": "Mayonnaise Maker@nMake mayonnaise by throwing@nin eggs.@w",
-      "pt_BR": "Máquina de maionese@nColoque ovos para fazer@nmaionese.@w"
+      "pt_BR": "Máquina de maionese@nPonha ovos pra fazer maionese.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:73",
       "key": 801,
       "en": "Cheese Maker@nMake Cheese by throwing in@nmilk.@w",
-      "pt_BR": "Máquina de queijo@nColoque leite para fazer@nqueijo.@w"
+      "pt_BR": "Máquina de queijo@nPonha leite pra fazer queijo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:74",
       "key": 802,
       "en": "Yogurt Maker@nMake yogurt by throwing in@nmilk.@w",
-      "pt_BR": "Máquina de iogurte@nColoque leite para fazer@niogurte.@w"
+      "pt_BR": "Máquina de iogurte@nPonha leite pra fazer iogurte.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:75",
       "key": 803,
       "en": "Butter Maker@nMake butter by throwing in@nmilk.@w",
-      "pt_BR": "Máquina de manteiga@nColoque leite para fazer@nmanteiga.@w"
+      "pt_BR": "Máquina de manteiga@nPonha leite pra fazer@nmanteiga.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:76",
       "key": 804,
       "en": "Yarn Maker@nMake yarn by throwing@nin raw wool.@w",
-      "pt_BR": "Máquina de fios@nColoque lã bruta para@nproduzir fios.@w"
+      "pt_BR": "Máquina de fios@nPonha lã bruta pra fazer fio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:77",
       "key": 805,
       "en": "Seed Maker@nMake seeds by throwing in@nyour crops.@w",
-      "pt_BR": "Máquina de sementes@nColoque cultivos para@nfazer sementes.@w"
+      "pt_BR": "Máquina de sementes@nPonha o que colheu pra fazer@nsementes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:78",
       "key": 806,
       "en": "Thresher@nThresh certain crops you@nreaped.@w",
-      "pt_BR": "Debulhadora@nDebulhe certos cultivos@nque colheu.@w"
+      "pt_BR": "Debulhadora@nServe pra separar os grãos de@nalgumas plantas da colheita.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:79",
       "key": 807,
       "en": "Flour Mill@nYou can mill your crops@nwith this.@w",
-      "pt_BR": "Moinho de farinha@nMoa seus cultivos nesta@nmáquina.@w"
+      "pt_BR": "Moinho de farinha@nMoa aqui o que colheu.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:80",
@@ -56802,37 +56802,37 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:82",
       "key": 810,
       "en": "You made: @nMayonnaise (@!).@w",
-      "pt_BR": "Produziu:@nMaionese (@!).@w"
+      "pt_BR": "Fez:@nMaionese (@!).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:83",
       "key": 811,
       "en": "You made: @nCheese (@!).@w",
-      "pt_BR": "Produziu:@nQueijo (@!).@w"
+      "pt_BR": "Fez:@nQueijo (@!).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:84",
       "key": 812,
       "en": "You made: @nYogurt (@!).@w",
-      "pt_BR": "Produziu:@nIogurte (@!).@w"
+      "pt_BR": "Fez:@nIogurte (@!).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:85",
       "key": 813,
       "en": "You made: @nButter (@!).@w",
-      "pt_BR": "Produziu:@nManteiga (@!).@w"
+      "pt_BR": "Fez:@nManteiga (@!).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:86",
       "key": 814,
       "en": "You made: @nYarn (@!).@w",
-      "pt_BR": "Produziu:@nFio (@!).@w"
+      "pt_BR": "Fez:@nFio (@!).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:87",
       "key": 815,
       "en": "You made: @n@! (@#).@w",
-      "pt_BR": "Produziu:@n@! (@#).@w"
+      "pt_BR": "Fez:@n@! (@#).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:88",
@@ -56898,73 +56898,73 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:98",
       "key": 900,
       "en": "There is no space in your@nrucksack, so you can't put@nthis there.@w",
-      "pt_BR": "Não há espaço na mochila.@nNão pode colocar isso aí.@w"
+      "pt_BR": "Não dá pra pôr isso aí.@nA mochila tá cheia.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:99",
       "key": 901,
       "en": "All of the slots are full.@nRemove some items to@nmake room.@w",
-      "pt_BR": "Todos os espaços estão cheios.@nRetire itens para liberar@nespaço.@w"
+      "pt_BR": "Não cabe mais nada.@nTire algum item pra abrir@nespaço.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:100",
       "key": 902,
       "en": "You cannot put this@nin the quality improver.@n@w",
-      "pt_BR": "Não pode colocar isso@nnesta máquina de qualidade.@n@w"
+      "pt_BR": "Esta máquina não aceita esse@nitem.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:101",
       "key": 903,
       "en": "You cannot move this@nhere.@n@w",
-      "pt_BR": "Não pode mover isso@npara cá.@n@w"
+      "pt_BR": "Não dá pra mover isso pra cá.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:102",
       "key": 904,
       "en": "You can't pick this up. Your@nrucksack and equip slots are@nfull.@w",
-      "pt_BR": "Não pode pegar isto.@nA mochila e os espaços de@nequipamento estão cheios.@w"
+      "pt_BR": "Não dá pra pegar. A mochila e@nos espaços de equipamento@nestão cheios.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:103",
       "key": 905,
       "en": "You can't harvest this. Your@nrucksack and equip slots are@nfull.@w",
-      "pt_BR": "Não pode colher isto.@nA mochila e os espaços de@nequipamento estão cheios.@w"
+      "pt_BR": "Não dá pra colher. A mochila e@nos espaços de equipamento@nestão cheios.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:104",
       "key": 1000,
       "en": "Right now, the Spring sun@nis placed here, so you can@ngrow Spring crops.@w",
-      "pt_BR": "O sol de primavera está aqui,@nentão pode plantar cultivos@nde primavera.@w"
+      "pt_BR": "Com o sol de primavera aqui,@ndá pra plantar o que cresce na@nprimavera.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:105",
       "key": 1001,
       "en": "Right now, the Summer sun@nis placed here, so you can@ngrow Summer crops.@w",
-      "pt_BR": "O sol de verão está aqui,@nentão pode plantar cultivos@nde verão.@w"
+      "pt_BR": "Com o sol de verão aqui, dá@npra plantar o que cresce no@nverão.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:106",
       "key": 1002,
       "en": "Right now, the Fall sun@nis placed here, so you can@ngrow Fall crops.@w",
-      "pt_BR": "O sol de outono está aqui,@nentão pode plantar cultivos@nde outono.@w"
+      "pt_BR": "Com o sol de outono aqui, dá@npra plantar o que cresce no@noutono.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:107",
       "key": 1003,
       "en": "Right now, the Winter sun@nis placed here, so you can@ngrow Winter crops.@w",
-      "pt_BR": "O sol de inverno está aqui,@nentão pode plantar cultivos@nde inverno.@w"
+      "pt_BR": "Com o sol de inverno aqui, dá@npra plantar o que cresce no@ninverno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:108",
       "key": 1004,
       "en": "There is no sun placed here@nnow, so you cannot grow any@ncrops.@w",
-      "pt_BR": "Não há sol aqui agora,@nentão não pode cultivar nada.@w"
+      "pt_BR": "Sem um sol aqui, nada vai@ncrescer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:109",
       "key": 1005,
       "en": "If you remove the sun, all@ncrops currently growing will@ndisappear.@w",
-      "pt_BR": "Ao retirar o sol, todos os@ncultivos em crescimento@ndesaparecerão.@w"
+      "pt_BR": "Se tirar o sol, vai perder@ntudo que estiver plantado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:110",
@@ -57018,7 +57018,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:118",
       "key": 1201,
       "en": "It's dawn... I should go home.@n@n@w",
-      "pt_BR": "Já amanheceu... Vou para casa.@n@n@w"
+      "pt_BR": "Já amanheceu... Melhor ir pra@ncasa.@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:119",
@@ -57036,7 +57036,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:121",
       "key": 1205,
       "en": "Uh oh! A pitfall!@n@w",
-      "pt_BR": "Puxa! Um buraco!@n@w"
+      "pt_BR": "Eita! Um buraco!@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:122",
@@ -57048,19 +57048,19 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:123",
       "key": 1301,
       "en": "You caught a @!!@nIt's the King Fish around@nhere, so you'll let it go.@w",
-      "pt_BR": "Pescou @!!@nÉ o Peixe Rei daqui,@nentão vai soltá-lo.@w"
+      "pt_BR": "Você pescou @!!@nÉ o peixe-rei daqui. Vai ter@nque soltar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:124",
       "key": 1302,
       "en": "You caught a(n)@n@!.@nIt measures @# m, @$ cm.@w",
-      "pt_BR": "Pescou:@n@!.@nMede @# m e @$ cm.@w"
+      "pt_BR": "Pescou @!.@nTamanho: @# m e@n@$ cm.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:125",
       "key": 1303,
       "en": "I haven't caught this@nbefore...@n@w",
-      "pt_BR": "Nunca pesquei este antes...@n@n@w"
+      "pt_BR": "Nunca tinha pescado esse...@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:126",
@@ -57078,151 +57078,151 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:128",
       "key": 1306,
       "en": "But your Rucksack is full,@nso you'll have to let it go.@w",
-      "pt_BR": "Mas sua mochila está cheia,@nentão terá que soltá-lo.@w"
+      "pt_BR": "Mochila cheia. O peixe vai ter@nque voltar pra água.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:129",
       "key": 1307,
       "en": "You caught a(n)@n@!.@nIt measures @# m, @$ cm.@w",
-      "pt_BR": "Pescou:@n@!.@nMede @# m e @$ cm.@w"
+      "pt_BR": "Pescou @!.@nTamanho: @# m e@n@$ cm.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:130",
       "key": 1308,
       "en": "You caught a(n)@n@!.@nIt measures @# cm.@w",
-      "pt_BR": "Pescou:@n@!.@nMede @# cm.@w"
+      "pt_BR": "Pescou @!.@nTamanho: @# cm.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:131",
       "key": 1400,
       "en": "This is not edible.@w",
-      "pt_BR": "Isto não é comestível.@w"
+      "pt_BR": "Isso não dá pra comer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:132",
       "key": 1401,
       "en": "Choose what to eat first.@w",
-      "pt_BR": "Escolha o que comer primeiro.@w"
+      "pt_BR": "Escolha primeiro o que quer@ncomer.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:133",
       "key": 1402,
       "en": "You can't throw this away.@w",
-      "pt_BR": "Não pode jogar isto fora.@w"
+      "pt_BR": "Não dá pra jogar isso fora.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:134",
       "key": 1403,
       "en": "Choose what to discard first.@w",
-      "pt_BR": "Escolha o que jogar fora.@w"
+      "pt_BR": "Escolha primeiro o que quer@njogar fora.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:135",
       "key": 1500,
       "en": "There's no room to move this@nto your rucksack.@w",
-      "pt_BR": "Não há espaço para guardar@nisto na mochila.@w"
+      "pt_BR": "A mochila não tem espaço.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:136",
       "key": 1501,
       "en": "There's no room to move this@nto the tool box.@w",
-      "pt_BR": "Não há espaço para guardar@nisto na caixa de ferramentas.@w"
+      "pt_BR": "A caixa de ferramentas tá@ncheia.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:137",
       "key": 1502,
       "en": "There's no room to move this@nto the cabinet.@w",
-      "pt_BR": "Não há espaço para guardar@nisto no armário.@w"
+      "pt_BR": "O armário tá cheio.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:138",
       "key": 1503,
       "en": "There's no room to move this@nto the refrigerator.@w",
-      "pt_BR": "Não há espaço para guardar@nisto na geladeira.@w"
+      "pt_BR": "A geladeira tá cheia.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:139",
       "key": 1504,
       "en": "There's no room to move this@nto the beauty box.@w",
-      "pt_BR": "Não há espaço para guardar@nisto na caixa de acessórios.@w"
+      "pt_BR": "A caixa de acessórios tá@ncheia.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:140",
       "key": 1505,
       "en": "You cannot put this@nin your rucksack.@w",
-      "pt_BR": "Não pode guardar isto@nna mochila.@w"
+      "pt_BR": "Isso não pode ir na mochila.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:141",
       "key": 1506,
       "en": "You cannot put this@nin the tool box.@w",
-      "pt_BR": "Não pode guardar isto@nna caixa de ferramentas.@w"
+      "pt_BR": "Isso não pode ir na caixa de@nferramentas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:142",
       "key": 1507,
       "en": "You cannot put this@nin the cabinet.@w",
-      "pt_BR": "Não pode guardar isto@nno armário.@w"
+      "pt_BR": "Isso não pode ir no armário.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:143",
       "key": 1508,
       "en": "You cannot put this@nin the refrigerator.@w",
-      "pt_BR": "Não pode guardar isto@nna geladeira.@w"
+      "pt_BR": "Isso não pode ir na geladeira.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:144",
       "key": 1509,
       "en": "You cannot put this@nin the beauty box.@w",
-      "pt_BR": "Não pode guardar isto@nna caixa de acessórios.@w"
+      "pt_BR": "Isso não pode ir na caixa de@nacessórios.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:145",
       "key": 1510,
       "en": "You can't put this here.@n@w",
-      "pt_BR": "Não pode colocar isto aqui.@n@w"
+      "pt_BR": "Não dá pra pôr isso aqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:146",
       "key": 1511,
       "en": "Your equip slots are full,@nso you can't move it.@w",
-      "pt_BR": "Os espaços de equipamento@nestão cheios. Não pode mover.@w"
+      "pt_BR": "Os espaços de equipamento@nestão cheios. Não dá pra@nmover.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:147",
       "key": 1600,
       "en": "You don't know how to@nmake anything. Learn@na recipe first.@w",
-      "pt_BR": "Não sabe cozinhar nada.@nAprenda uma receita primeiro.@w"
+      "pt_BR": "Você ainda não sabe cozinhar@nnenhum prato. Aprenda uma@nreceita primeiro.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:148",
       "key": 1601,
       "en": "Your rucksack is full, so you@ncan't carry any more food.@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais comida.@w"
+      "pt_BR": "A mochila tá cheia. Não cabe@nmais comida.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:149",
       "key": 1602,
       "en": "Would you like to make@n@!?",
-      "pt_BR": "Gostaria de preparar@n@!?"
+      "pt_BR": "Preparar @!?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:150",
       "key": 1603,
       "en": "Make best recipe.@w",
-      "pt_BR": "Fazer a melhor receita.@w"
+      "pt_BR": "Fazer a melhor versão@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:151",
       "key": 1604,
       "en": "Make basic recipe.@w",
-      "pt_BR": "Fazer a receita básica.@w"
+      "pt_BR": "Fazer a receita básica@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:152",
       "key": 1605,
       "en": "Make some alterations.@w",
-      "pt_BR": "Fazer algumas alterações.@w"
+      "pt_BR": "Mudar alguns ingredientes@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:153",
@@ -57234,25 +57234,25 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:154",
       "key": 1607,
       "en": "Use high-quality ingredients.@w",
-      "pt_BR": "Usar ingredientes de qualidade@w"
+      "pt_BR": "Usar ingredientes melhores@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:155",
       "key": 1608,
       "en": "Use big ingredients.@w",
-      "pt_BR": "Usar ingredientes grandes.@w"
+      "pt_BR": "Usar ingredientes maiores@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:156",
       "key": 1609,
       "en": "Use very fresh ingredients.@w",
-      "pt_BR": "Usar ingredientes bem frescos.@w"
+      "pt_BR": "Usar os mais frescos@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:157",
       "key": 1610,
       "en": "Use random ingredients.@w",
-      "pt_BR": "Usar ingredientes aleatórios.@w"
+      "pt_BR": "Escolher ao acaso@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:158",
@@ -57264,67 +57264,67 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:159",
       "key": 1612,
       "en": "There aren't enough@ningredients to continue.@w",
-      "pt_BR": "Não há ingredientes@nsuficientes para continuar.@w"
+      "pt_BR": "Não tem ingrediente suficiente@npra continuar.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:160",
       "key": 1613,
       "en": "Make how many?@w",
-      "pt_BR": "Quantos deseja fazer?@w"
+      "pt_BR": "Quantas porções?@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:161",
       "key": 1614,
       "en": "This is what you will make.@nDo you want to continue?",
-      "pt_BR": "Isto é o que vai preparar.@nDeseja continuar?"
+      "pt_BR": "Vai ficar assim. Quer@ncontinuar?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:162",
       "key": 1615,
       "en": "You made@n@! (@#).@w",
-      "pt_BR": "Preparou@n@! (@#).@w"
+      "pt_BR": "Você fez@n@! (@#).@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:163",
       "key": 1616,
       "en": "Let's write this recipe down@nin the recipe book.@w",
-      "pt_BR": "Vou anotar esta receita@nno livro de receitas.@w"
+      "pt_BR": "Vou anotar isso no meu livro@nde receitas.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:164",
       "key": 1617,
       "en": "Overwrite recipe?",
-      "pt_BR": "Sobrescrever a receita?"
+      "pt_BR": "Trocar a receita salva?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:165",
       "key": 1618,
       "en": "Let's overwrite the recipe.@w",
-      "pt_BR": "Vamos sobrescrever a receita.@w"
+      "pt_BR": "Salvar a receita nova@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:166",
       "key": 1619,
       "en": "Let's leave the recipe as is.@w",
-      "pt_BR": "Vamos deixar a receita assim.@w"
+      "pt_BR": "Manter a receita antiga@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:167",
       "key": 1620,
       "en": "You can't add any more@ningredients to this recipe.@w",
-      "pt_BR": "Não pode acrescentar mais@ningredientes à receita.@w"
+      "pt_BR": "A receita já tem o máximo de@ningredientes.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:168",
       "key": 1621,
       "en": "You don't have the ingredients@nyou need to make that.@w",
-      "pt_BR": "Não tem os ingredientes@nnecessários para fazer isto.@w"
+      "pt_BR": "Falta ingrediente pra fazer@nesse prato.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:169",
       "key": 1622,
       "en": "Compared to the basic recipe,@nthis restores @! Stamina@nand @# Fullness.@w",
-      "pt_BR": "Em relação à receita básica,@nrecupera @! Energia@ne @# Saciedade.@w"
+      "pt_BR": "Em relação à receita básica:@n@! Energia@ne @# Saciedade.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:170",
@@ -57348,25 +57348,25 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:173",
       "key": 1626,
       "en": "You can't use this@nin a recipe.@w",
-      "pt_BR": "Não pode usar isto@nnuma receita.@w"
+      "pt_BR": "Esse item não serve pra@nreceita.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:174",
       "key": 1700,
       "en": "Do you want to sleep now?",
-      "pt_BR": "Deseja dormir agora?"
+      "pt_BR": "Dormir agora?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:175",
       "key": 1701,
       "en": "Bed@nStand to the right of the bed@nand touch it to go to sleep.@w",
-      "pt_BR": "Cama@nFique à direita da cama e@ntoque nela para dormir.@w"
+      "pt_BR": "Cama@nVá pro lado direito da cama e@ntoque nela pra dormir.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:176",
       "key": 1710,
       "en": "You can't throw that away.@n@n@w",
-      "pt_BR": "Não pode jogar isso fora.@n@n@w"
+      "pt_BR": "Não dá pra jogar isso fora.@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:177",
@@ -57378,7 +57378,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:178",
       "key": 1720,
       "en": "Kitchen@nThis is where you cook.@n@w",
-      "pt_BR": "Cozinha@nÉ aqui que você cozinha.@n@w"
+      "pt_BR": "Cozinha@nPrepare as receitas aqui.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:179",
@@ -57480,7 +57480,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:195",
       "key": 2007,
       "en": "Luke's Diner@n@n@w",
-      "pt_BR": "Lanchonete do Luke@n@n@w"
+      "pt_BR": "Restaurante do Luke@n@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:196",
@@ -57492,19 +57492,19 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:197",
       "key": 2009,
       "en": "Large Rock@nYou won't be able to break it@nwith a regular hammer.@w",
-      "pt_BR": "Rocha grande@nNão é possível quebrá-la@ncom um martelo comum.@w"
+      "pt_BR": "Rocha grande@nUm martelo comum não dá conta.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:198",
       "key": 2010,
       "en": "Large Rock@nIt looks indestructible.@n@w",
-      "pt_BR": "Rocha grande@nParece indestrutível.@n@w"
+      "pt_BR": "Rocha grande@nNão parece dar pra quebrar.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:199",
       "key": 2011,
       "en": "Throw item(s) away?@n",
-      "pt_BR": "Jogar item(ns) fora?@n"
+      "pt_BR": "Jogar fora o que escolheu?@n"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:200",
@@ -57528,7 +57528,7 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:203",
       "key": 8021,
       "en": "Sex: @!     Name: @l@nBirthday: @# @$@nIs this correct?",
-      "pt_BR": "Sexo: @! Nome: @l@nAniversário: @# @$@nEstá correto?"
+      "pt_BR": "@! - @l@nNasc.: @# @$@nTudo certo?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:204",
@@ -57570,85 +57570,85 @@
       "id": "rom/mes/MessageDataUS.bin!114!text:210",
       "key": 8028,
       "en": "Are you sure about@nthe name @! Ranch?",
-      "pt_BR": "Tem certeza do nome@nFazenda @!?"
+      "pt_BR": "Chamar de Fazenda @!?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:211",
       "key": 8029,
       "en": "Are you sure about@nthe name @! Island?",
-      "pt_BR": "Tem certeza do nome@nIlha @!?"
+      "pt_BR": "Chamar de Ilha @!?"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:212",
       "key": 9000,
       "en": "Your rucksack is full, so you@ncan't carry any more.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode carregar mais nada.@n@w"
+      "pt_BR": "Minha mochila tá cheia. Não@ncabe mais nada.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:213",
       "key": 9001,
       "en": "You cannot reap it without@ncharging your strength.@n@w",
-      "pt_BR": "Não pode colher sem@ncarregar sua força.@n@w"
+      "pt_BR": "Carregue o golpe antes de@ncolher.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:214",
       "key": 9002,
       "en": "Your rucksack is full, so you@ncannot carry any more rice.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais arroz.@n@w"
+      "pt_BR": "Mochila cheia. Não cabe mais@narroz.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:215",
       "key": 9003,
       "en": "Your rucksack is full, so you@ncannot carry any more wheat.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais trigo.@n@w"
+      "pt_BR": "Mochila cheia. Não cabe mais@ntrigo.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:216",
       "key": 9004,
       "en": "Your rucksack is full, so you@ncan't carry any more soybeans.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais soja.@n@w"
+      "pt_BR": "Mochila cheia. Não cabe mais@nsoja.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:217",
       "key": 9005,
       "en": "Your rucksack is full, so you@ncan't carry anymore buckwheat.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais@ntrigo-sarraceno.@w"
+      "pt_BR": "Mochila cheia. Não cabe mais@ntrigo-sarraceno.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:218",
       "key": 9006,
       "en": "You can't reap this without@na sickle enhanced with@na yellow wonderful.@w",
-      "pt_BR": "Não pode colher isto sem@numa foice com uma pedra@nmaravilhosa amarela.@w"
+      "pt_BR": "Pra colher isso, é preciso pôr@numa Maravilha amarela na@nfoice.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:219",
       "key": 9007,
       "en": "You can't chop this without@nan axe enhanced with@na yellow wonderful.@w",
-      "pt_BR": "Não pode cortar isto sem@num machado com uma pedra@nmaravilhosa amarela.@w"
+      "pt_BR": "Pra cortar isso, é preciso pôr@numa Maravilha amarela no@nmachado.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:220",
       "key": 9008,
       "en": "You can't crush this without@na hammer enhanced with@na yellow wonderful.@w",
-      "pt_BR": "Não pode esmagar isto sem@num martelo com uma pedra@nmaravilhosa amarela.@w"
+      "pt_BR": "Pra quebrar isso, é preciso@npôr uma Maravilha amarela no@nmartelo.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:221",
       "key": 9009,
       "en": "Your Rucksack is full, so you@ncan't carry any more@nmaterial stone.@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais pedras@nde construção.@w"
+      "pt_BR": "Mochila cheia. Não cabem mais@npedras de construção.@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:222",
       "key": 9010,
       "en": "Your Rucksack is full, so you@ncan't carry any more lumber.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode levar mais madeira.@n@w"
+      "pt_BR": "Mochila cheia. Não cabe mais@nmadeira.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!114!text:223",
       "key": 9011,
       "en": "Your Rucksack is full, so you@ncan't carry any more.@n@w",
-      "pt_BR": "Sua mochila está cheia.@nNão pode carregar mais nada.@n@w"
+      "pt_BR": "Minha mochila tá cheia. Não@ncabe mais nada.@n@w"
     },
     {
       "id": "rom/mes/MessageDataUS.bin!115!text:0",
